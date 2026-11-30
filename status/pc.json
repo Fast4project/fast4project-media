@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-11-28T17:30:17+07:00",
+ "diperbarui": "2026-11-30T09:10:55+07:00",
  "jalan": "lanjut A1 rombak v3 carousel nilai-usaha Sab 28 Nov 16.00",
  "item": [
   {
@@ -27,9 +27,9 @@
    "versi": "final",
    "caption": "video/2026-11-30-target-porsi/caption.txt",
    "caption_tiktok": "video/2026-11-30-target-porsi/caption-tiktok.txt",
-   "qc": "ukur-retensi 6/6 (G1 0,81x); cek-format 10/11 (F2 durasi 31,9); freeze 0; -14,0 LUFS LRA 4,0 TP -2,7; cek-tulisan-manusia KRITIS 0; kata terlarang 0; CTA follow ada; penutup universal 'Mau untung dari usahamu?'; label karangan/ilustratif terlihat",
+   "qc": "ukur-retensi 6/6; cek-format 9/11 (F2 durasi 31,9; V4 LRA 1,7 sengaja, volume rata); freeze 0; -13,5 LUFS TP -3,1; profil loudness per 4 dtk rata (-13,2 sampai -14,2); cek-tulisan-manusia KRITIS 0",
    "copy": "opsi 1 'Bisa nggak sih' (Felix 28 Nov) + penutup 'Mau untung dari usahamu? Mau tahu targetnya?' (koreksi Felix 28 Nov); penawaran TARGET harus nyata sebelum tayang",
-   "felix": "v3 (penutup 'Mau untung dari usahamu?') Cocok, 28 Nov. Menunggu penawaran TARGET nyata + kata 'unggah'; usul tayang Sen 30 Nov 12.00"
+   "felix": "v3 Cocok (28 Nov); volume diratakan 30 Nov, menunggu didengar + kata 'unggah'; tayang usul Sen 30 Nov 12.00"
   }
  ],
  "rombak": [
@@ -738,14 +738,14 @@
    "slug": "2026-11-30-target-porsi",
    "format": "reels",
    "status": "selesai-L7-cocok",
-   "diperbarui": "2026-11-28T11:24:07+07:00",
+   "diperbarui": "2026-11-30T09:10:55+07:00",
    "dokumen": "claude/produksi-2026-11-28-target-porsi-dan-carousel-naik-harga.md (bagian A)",
    "referensi": "video/2026-11-27-titik-impas/final-v2.mp4 (arahan B24 L1)",
    "bedah": "video/2026-11-27-titik-impas/peta-referensi.md (dipakai ulang, sesuai arahan L2)",
    "berkas": "video/2026-11-30-target-porsi/final.mp4",
-   "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/dce09a67a2a3b0f4cbeaf5f6afab91565c8f0234/reels-30-nov-target-porsi/final.mp4",
-   "md5": "4b8e10df7b51d33b75d721606809ef95",
-   "byte": 13738595,
+   "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/ea2a9fb848a0d09355ba80f25f7595d390918133/reels-30-nov-target-porsi/final.mp4",
+   "md5": "0927377accc7cf2ab8ccde980bfac4e2",
+   "byte": 13737974,
    "catatan_bahan": "dasar-tanpa-suara.mp4 cloud tidak ada di perangkat; visual dibangun ulang. v2: VO baru dari API ElevenLabs (kunci PC), waktu kata dari alignment API.",
    "tahap": [
     "L1 referensi titik-impas final-v2",
@@ -790,7 +790,8 @@
     {
      "ukuran": "LUFS/LRA/TP",
      "ref_titik_impas_v2": "-13.9/3.4/-3.1",
-     "hasil": "-14.0/4.0/-2.7"
+     "hasil": "-13.5/1.7/-3.1",
+     "catatan": "LRA sengaja rendah: suara rata (Felix 30 Nov); V4 gagal"
     },
     {
      "ukuran": "hook_dtk",
@@ -817,7 +818,7 @@
     {
      "ukuran": "cek_format",
      "ref_titik_impas_v2": "10/11 (F2)",
-     "hasil": "10/11 (F2 durasi 31,9)"
+     "hasil": "9/11 (F2 durasi 31,9; V4 LRA 1,7)"
     },
     {
      "ukuran": "jumlah_adegan_G4",
@@ -833,9 +834,9 @@
    "catatan_jujur": [
     "cek-posisi-tengah: PERINGATAN mepet kiri/kanan dan pita atas 3-7% berasal dari latar (sinar, garis waktu), sama dengan titik-impas; frame 7,0 dtk 26% isi di luar pita tengah (maks 25%) karena judul",
     "Baris 'rumus: (biaya tetap + target untung) ÷ sisa per porsi ÷ hari buka' di layar penutup adalah teks layar baru (bukan kata VO); diturunkan dari kalimat VO/caption",
-    "G1 hanya 0,81x (lolos min 0,80x, target 1,10x belum); sempat gagal 0,76x, diperbaiki dengan dorongan kamera hook 14%; freeze 0,8 dtk di 19,6 diperbaiki dengan denyut kotak 40 porsi; LRA suara 2,8 diperbaiki dengan kontras gain per baris",
     "Lafal VO v2 belum didengar manusia; transkrip mesin tidak dijalankan ulang (alignment API cocok dengan naskah)",
-    "Chip subtitle disusun dari kata VO"
+    "Chip subtitle disusun dari kata VO",
+    "V4 (LRA >= 3) gagal sejak volume diratakan atas permintaan Felix 30 Nov; cek-format 9/11. Variasi suara memang dikorbankan agar tengah tidak mengecil."
    ],
    "caption": "video/2026-11-30-target-porsi/caption.txt",
    "caption_tiktok": "video/2026-11-30-target-porsi/caption-tiktok.txt",
@@ -874,6 +875,12 @@
      "ubah": "baris VO penutup jadi 'Mau untung dari usahamu? Mau tahu targetnya? Tulis TARGET di komentar.' Suara SiYanto ditarik ulang satu tarikan penuh (naskah penuh, bukan sambungan); judul penutup, subtitle, SFX, caption IG/TikTok diperbarui. Angka dan isi hitungan tidak berubah.",
      "prosedur": "aturan masuk claude/aturan-permanen.md (3 entri 28 Nov), claude/prosedur-manager-agent6-video.md (A.4 butir 6, A.3b butir 2, daftar periksa), claude/format-video-titik-impas.md",
      "versi_lama": "video/2026-11-30-target-porsi/v2-warungmu/"
+    },
+    {
+     "tanggal": "2026-11-30",
+     "dari": "Felix: volume audio mengecil di tengah video, jangan dibuat rendah",
+     "ubah": "gain per baris VO diratakan (sebelumnya -3/-2/-2 dB di baris tengah, sekarang 0 sampai +1 dB); target loudness -13,5 LUFS. Profil M per 4 dtk sebelum: 4-8 -15,0 · 8-12 -16,3 · 12-16 -16,1 · 16-20 -15,7 vs hook -12,9; sesudah: -13,8 / -14,2 / -13,4 / -13,6 / -13,2 / -13,9 / -14,0. Suara tidak dibuat ulang; video gambar tidak dirender ulang.",
+     "versi_lama": "video/2026-11-30-target-porsi/v2-warungmu/final-v3-volume-lama.mp4"
     }
    ],
    "dokumen_catatan": "Topik v2 menggantikan 'Warungmu harus jual berapa porsi sehari, supaya untung 2 juta sebulan?' dari dokumen produksi cloud; dokumen cloud tidak diubah",
