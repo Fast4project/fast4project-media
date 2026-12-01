@@ -1056,10 +1056,10 @@
    "cek_kata": "cek-tulisan-manusia VO dan caption: KRITIS 0 (2 SARAN ritme)",
    "transkrip": "faster-whisper cocok dengan naskah; 'gelas' terdengar 'glass' dan 'tujuh ratus, tujuh puluh persen' menyatu -> perlu telinga Felix",
    "pertanyaan_felix": [
-    "L7: Mirip referensi? Ya / Sebagian / Tidak",
     "Durasi 37,2 dtk (target 27-31): terima / buat ulang VO lebih cepat (makan kuota ElevenLabs)"
    ],
-   "unggah": "TIDAK diunggah (perintah Felix: jangan unggah)"
+   "unggah": "TIDAK diunggah (perintah Felix: jangan unggah)",
+   "l7": "Ya, mirip referensi (Felix 1 Des)"
   }
  ],
  "catatan": [
