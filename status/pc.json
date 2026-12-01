@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-11-30T09:10:55+07:00",
+ "diperbarui": "2026-12-01T15:10:48+07:00",
  "jalan": "lanjut A1 rombak v3 carousel nilai-usaha Sab 28 Nov 16.00",
  "item": [
   {
@@ -963,6 +963,103 @@
    "slot": "Sen 30 Nov 16.00 (keputusan Felix 28 Nov: menggantikan naik-harga). Tayang tetap butuh kata unggah Felix untuk v4 persis.",
    "catatan_slide4": "kata 'harga' diganti 'nilai' atas pilihan Felix 28 Nov (dok v4 butir 5 berbeda satu kata)",
    "slot_geser": "carousel naik-harga lepas dari Sen 30 16.00, perlu slot baru (Sel 2 Des 16.00 usulan), dipilih Manager cloud/Felix"
+  },
+  {
+   "slug": "2026-12-02-cara-pilih-andalan",
+   "format": "reels",
+   "status": "selesai",
+   "diperbarui": "2026-12-01T15:10:48+07:00",
+   "seri": "S-D",
+   "dokumen": "claude/rombak-2026-12-01-cara-pilih-andalan.md",
+   "referensi": "video/2026-12-01-menu-andalan/final-v2.mp4",
+   "dari": "dasar-cloud.mp4 (adegan.html tidak ditimpa); dirakit ulang di adegan-vo.html dengan waktu kata VO",
+   "folder_media": "reels-02-des-cara-pilih-andalan",
+   "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/6bee7bcd802fd872ee511b2899b1d979ee662aa5/reels-02-des-cara-pilih-andalan/final.mp4",
+   "md5_final": "efdbb89ae9bf8ad95005f7a33c3dca34",
+   "bukti": "video/2026-12-02-cara-pilih-andalan/final-retensi.jpg",
+   "vo": "ElevenLabs SiYanto erExAgyOw4s9G388S84z, eleven_multilingual_v2, speed 0,90 stab 0,30 style 0,65, SATU pembuatan (586 karakter), vo/v1/",
+   "bab": "6 bab: pertanyaan -> bahan -> hitung (langkah 1, langkah 2, 8 teratas, pembagian) -> nama+menurutku -> follow -> penawaran; 8 adegan dasar dipecah jadi 12",
+   "tabel_selisih": [
+    {
+     "ukuran": "Durasi (dtk)",
+     "referensi": 34.8,
+     "target": "27-31",
+     "hasil": 37.2,
+     "catatan": "VO satu tarikan 35,8 dtk pada speed 0,90; jeda antarkalimat sudah minimal (0,25-0,58); tidak diregang (dilarang). Perlu keputusan Felix"
+    },
+    {
+     "ukuran": "Perubahan besar per 10 dtk",
+     "referensi": 4.6,
+     "target": ">=4",
+     "hasil": 4.3
+    },
+    {
+     "ukuran": "Diam terlama (dtk)",
+     "referensi": 0.0,
+     "target": "<=1,5",
+     "hasil": "0,0 campuran / 0,58 VO"
+    },
+    {
+     "ukuran": "Isi layar (% piksel)",
+     "referensi": 14.5,
+     "target": "-",
+     "hasil": 17.2
+    },
+    {
+     "ukuran": "LUFS",
+     "referensi": -13.4,
+     "target": "-14 +-1",
+     "hasil": -14.0
+    },
+    {
+     "ukuran": "True peak (dB)",
+     "referensi": -3.0,
+     "target": "<=-1,5",
+     "hasil": -3.7
+    },
+    {
+     "ukuran": "LRA (LU)",
+     "referensi": 1.7,
+     "target": ">=3 (V4)",
+     "hasil": 2.2,
+     "catatan": "narator tidak diturunkan demi LRA (aturan 30 Nov)"
+    },
+    {
+     "ukuran": "Retensi G1-G6",
+     "referensi": "6/6",
+     "target": "6/6",
+     "hasil": "6/6"
+    },
+    {
+     "ukuran": "cek-format",
+     "referensi": "9/11",
+     "target": "11/11",
+     "hasil": "9/11 (F2 durasi, V4 LRA)"
+    },
+    {
+     "ukuran": "Tabrakan/terpotong",
+     "referensi": 0,
+     "target": 0,
+     "hasil": 0
+    },
+    {
+     "ukuran": "Kata dan angka naskah berubah",
+     "referensi": "-",
+     "target": 0,
+     "hasil": 0
+    }
+   ],
+   "perbaikan_teknis": "font Poppins/Inter dimuat (render awal jatuh ke serif) · huruf hari S-M terpotong di tabung (bawaan dasar) dibuka · Kedai Kopi/Senja bertumpuk -> jarak baris · beku 2,9 dtk dan penutup diam -> latar berputar, kartu mengambang, gelembung komentar · adegan 4,6/5,1 dtk dipecah",
+   "cta_follow": "kata Follow 31,28 dtk, tombol ditekan +0,2 dtk, ding + kartu kuning; caption IG dan TikTok memuat ajakan",
+   "sfx": 29,
+   "musik": "beat-pelan buatan kode, ducking 4 dB",
+   "cek_kata": "cek-tulisan-manusia VO dan caption: KRITIS 0 (2 SARAN ritme)",
+   "transkrip": "faster-whisper cocok dengan naskah; 'gelas' terdengar 'glass' dan 'tujuh ratus, tujuh puluh persen' menyatu -> perlu telinga Felix",
+   "pertanyaan_felix": [
+    "L7: Mirip referensi? Ya / Sebagian / Tidak",
+    "Durasi 37,2 dtk (target 27-31): terima / buat ulang VO lebih cepat (makan kuota ElevenLabs)"
+   ],
+   "unggah": "TIDAK diunggah (perintah Felix: jangan unggah)"
   }
  ],
  "catatan": [
@@ -995,6 +1092,12 @@
    "agent": "A6",
    "tugas": "rombak video target-porsi (sambungan titik-impas, tayang Sen 30 Nov 12.00)",
    "bukti": "video/2026-11-30-target-porsi/STATUS.md",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "rombak Reels cara-pilih-andalan (VO SiYanto, final.mp4)",
+   "bukti": "video/2026-12-02-cara-pilih-andalan/final.mp4",
    "status": "selesai"
   }
  ],
