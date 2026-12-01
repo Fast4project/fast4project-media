@@ -1055,11 +1055,10 @@
    "musik": "beat-pelan buatan kode, ducking 4 dB",
    "cek_kata": "cek-tulisan-manusia VO dan caption: KRITIS 0 (2 SARAN ritme)",
    "transkrip": "faster-whisper cocok dengan naskah; 'gelas' terdengar 'glass' dan 'tujuh ratus, tujuh puluh persen' menyatu -> perlu telinga Felix",
-   "pertanyaan_felix": [
-    "Durasi 37,2 dtk (target 27-31): terima / buat ulang VO lebih cepat (makan kuota ElevenLabs)"
-   ],
+   "pertanyaan_felix": [],
    "unggah": "TIDAK diunggah (perintah Felix: jangan unggah)",
-   "l7": "Ya, mirip referensi (Felix 1 Des)"
+   "l7": "Ya, mirip referensi (Felix 1 Des)",
+   "durasi_keputusan": "Terima 37,2 dtk (Felix 1 Des); F2 pengecualian diterima"
   }
  ],
  "catatan": [
