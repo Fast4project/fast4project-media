@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-01T15:10:48+07:00",
+ "diperbarui": "2026-12-01T15:33:12+07:00",
  "jalan": "lanjut A1 rombak v3 carousel nilai-usaha Sab 28 Nov 16.00",
  "item": [
   {
@@ -967,7 +967,7 @@
   {
    "slug": "2026-12-02-cara-pilih-andalan",
    "format": "reels",
-   "status": "selesai",
+   "status": "tayang",
    "diperbarui": "2026-12-01T15:10:48+07:00",
    "seri": "S-D",
    "dokumen": "claude/rombak-2026-12-01-cara-pilih-andalan.md",
@@ -1056,9 +1056,19 @@
    "cek_kata": "cek-tulisan-manusia VO dan caption: KRITIS 0 (2 SARAN ritme)",
    "transkrip": "faster-whisper cocok dengan naskah; 'gelas' terdengar 'glass' dan 'tujuh ratus, tujuh puluh persen' menyatu -> perlu telinga Felix",
    "pertanyaan_felix": [],
-   "unggah": "TIDAK diunggah (perintah Felix: jangan unggah)",
+   "unggah": "Felix: unggah sekarang ke semua platform (1 Des 2026 sekitar 15.30 WIB)",
    "l7": "Ya, mirip referensi (Felix 1 Des)",
-   "durasi_keputusan": "Terima 37,2 dtk (Felix 1 Des); F2 pengecualian diterima"
+   "durasi_keputusan": "Terima 37,2 dtk (Felix 1 Des); F2 pengecualian diterima",
+   "tayang": {
+    "instagram": {
+     "media_id": "18119019560106326"
+    },
+    "youtube": "https://www.youtube.com/watch?v=UDRaoCY9kTQ",
+    "tiktok": "https://www.tiktok.com/@fast4project/video/7714249124433939733",
+    "postId_vidiq": "f78a6cb6-be2d-4cbe-94cf-fa2774318a5c",
+    "jam": "2026-12-01T15:33:12+07:00"
+   },
+   "hipotesis": "sambungan dalam 72 jam menjaga reach > 500 dan memancing >= 1 komentar ANDALAN; cek 24 jam: 2 Des sekitar 15.30 WIB"
   }
  ],
  "catatan": [
