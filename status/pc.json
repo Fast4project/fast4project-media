@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-02T18:08:45+07:00",
+ "diperbarui": "2026-12-02T18:12:34+07:00",
  "jalan": "lanjut A1 rombak v3 carousel nilai-usaha Sab 28 Nov 16.00",
  "item": [
   {
@@ -1232,8 +1232,8 @@
    "seri": "S-B",
    "dokumen": "claude/rombak-2026-12-03-balik-modal.md",
    "referensi": "video/2026-11-27-titik-impas/final-v2.mp4",
-   "status": "selesai-menunggu-L7",
-   "diperbarui": "2026-12-02T18:08:45+07:00",
+   "status": "selesai-L7-ya",
+   "diperbarui": "2026-12-02T18:12:34+07:00",
    "dari": "dasar-cloud.mp4 (adegan-dasar.html tidak ditimpa); dirakit ulang di adegan.html dengan waktu kata VO",
    "tahap": {
     "L1": {
@@ -1261,8 +1261,8 @@
      "bukti": "video/2026-12-03-balik-modal/final.mp4 · qc/frame-final.jpg · final-retensi.jpg · cek-tabrakan BERSIH"
     },
     "L7": {
-     "status": "menunggu",
-     "hasil": null
+     "status": "selesai",
+     "hasil": "Ya, mirip referensi (Felix 2 Des)"
     }
    },
    "tabel_selisih": [
@@ -1382,7 +1382,7 @@
     "Figur garis polos tanpa wajah, tidak berbicara, bukan testimoni",
     "Balasan nyata untuk komentar MODAL belum disiapkan (dokumen rombak: Felix siapkan sebelum tayang)"
    ],
-   "pertanyaan": "Mirip referensi? Ya / Sebagian / Tidak. Belum diunggah."
+   "pertanyaan": "Belum diunggah. Menunggu Felix dengar lafal (Senja, omzet, modalmu), balasan komentar MODAL, dan kata unggah."
   }
  ],
  "catatan": [
