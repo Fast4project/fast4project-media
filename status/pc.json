@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-02T16:51:07+07:00",
+ "diperbarui": "2026-12-02T18:08:45+07:00",
  "jalan": "lanjut A1 rombak v3 carousel nilai-usaha Sab 28 Nov 16.00",
  "item": [
   {
@@ -1225,6 +1225,164 @@
     "figur garis polos tanpa wajah, tidak berbicara, bukan testimoni",
     "diunggah atas perintah Felix 'unggah' + pilihan 'Unggah semua sekarang' (F2 diterima Felix)"
    ]
+  },
+  {
+   "slug": "2026-12-03-balik-modal",
+   "format": "reels",
+   "seri": "S-B",
+   "dokumen": "claude/rombak-2026-12-03-balik-modal.md",
+   "referensi": "video/2026-11-27-titik-impas/final-v2.mp4",
+   "status": "selesai-menunggu-L7",
+   "diperbarui": "2026-12-02T18:08:45+07:00",
+   "dari": "dasar-cloud.mp4 (adegan-dasar.html tidak ditimpa); dirakit ulang di adegan.html dengan waktu kata VO",
+   "tahap": {
+    "L1": {
+     "status": "selesai",
+     "bukti": "titik-impas final-v2 diukur ulang (kolom ref tabel_selisih)"
+    },
+    "L2": {
+     "status": "selesai",
+     "bukti": "video/2026-11-27-titik-impas/peta-referensi.md + ukur-retensi/cek-format/ebur128"
+    },
+    "L3": {
+     "status": "selesai",
+     "bukti": "video/2026-12-03-balik-modal/adegan.html: 8 bab dasar -> 6 bab titik-impas (pertanyaan, bahan, hitung, balik modal, follow, giliranmu); kata, angka, ledger tidak berubah"
+    },
+    "L4": {
+     "status": "selesai",
+     "bukti": "claude/pelajaran-agent6.md + rekap diskon 2 Des: maks 4 unsur, figur bertransaksi, satu batang angka berubah bentuk, kartu >=70% lebar, penutup tidak beku"
+    },
+    "L5": {
+     "status": "selesai",
+     "bukti": "video/2026-12-03-balik-modal/vo/vo-penuh.mp3 (SiYanto, satu pembuatan) · waktu.js · sub.js · campur.py · sfx-cue.csv"
+    },
+    "L6": {
+     "status": "selesai",
+     "bukti": "video/2026-12-03-balik-modal/final.mp4 · qc/frame-final.jpg · final-retensi.jpg · cek-tabrakan BERSIH"
+    },
+    "L7": {
+     "status": "menunggu",
+     "hasil": null
+    }
+   },
+   "tabel_selisih": [
+    {
+     "ukuran": "durasi_dtk",
+     "ref": 30.8,
+     "lama": 33.0,
+     "baru": 35.9,
+     "target": "28–34 (arahan) / 28–36 (batas Felix 2 Des, menang)"
+    },
+    {
+     "ukuran": "diam_terlama_dtk",
+     "ref": 0.0,
+     "lama": 2.9,
+     "baru": 0.5,
+     "target": "≤ 1,5"
+    },
+    {
+     "ukuran": "perubahan_per_10_dtk",
+     "ref": 4.5,
+     "lama": 1.5,
+     "baru": 5.0,
+     "target": "≥ 4"
+    },
+    {
+     "ukuran": "retensi_gerbang",
+     "ref": "6/6",
+     "lama": "1/6",
+     "baru": "6/6",
+     "target": "6/6"
+    },
+    {
+     "ukuran": "rata_gerak",
+     "ref": 2.3,
+     "lama": 0.6,
+     "baru": 2.7,
+     "target": null
+    },
+    {
+     "ukuran": "g1_tenaga_hook_x",
+     "ref": 1.14,
+     "lama": 0.36,
+     "baru": 1.31,
+     "target": null
+    },
+    {
+     "ukuran": "g3_detik_mati_persen",
+     "ref": 26,
+     "lama": 73,
+     "baru": 25,
+     "target": null
+    },
+    {
+     "ukuran": "g5_gerak_penutup",
+     "ref": 1.0,
+     "lama": 0.1,
+     "baru": 1.8,
+     "target": null
+    },
+    {
+     "ukuran": "lufs",
+     "ref": -13.9,
+     "lama": -70.0,
+     "baru": -13.5,
+     "target": "-14 ±1"
+    },
+    {
+     "ukuran": "true_peak_db",
+     "ref": -3.1,
+     "lama": null,
+     "baru": -3.4,
+     "target": "≤ -1,5"
+    },
+    {
+     "ukuran": "lra",
+     "ref": 3.4,
+     "lama": 0.0,
+     "baru": 1.5,
+     "target": null
+    },
+    {
+     "ukuran": "cek_format",
+     "ref": "11/11",
+     "lama": "7/11",
+     "baru": "10/11",
+     "target": null
+    }
+   ],
+   "final": {
+    "berkas": "video/2026-12-03-balik-modal/final.mp4",
+    "md5": "9868677df47d29ce0ecb9b37f51a8694",
+    "byte": 17250748,
+    "durasi": 35.9,
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/3cf15dbafae6184ecff63e485728c173baf48dcc/reels-03-des-balik-modal/final.mp4",
+    "folder_media": "reels-03-des-balik-modal"
+   },
+   "vo": {
+    "suara": "SiYanto erExAgyOw4s9G388S84z",
+    "model": "eleven_multilingual_v2",
+    "setelan": "speed 0,95 stab 0,30 sim 0,75 style 0,65",
+    "pembuatan": 1,
+    "mp3": "video/2026-12-03-balik-modal/vo/vo-penuh.mp3",
+    "byte": 533776,
+    "didengar_felix": false
+   },
+   "musik": "semangat buatan kode, energi >300 Hz 39%, narator 16,5 dB di atas musik (1-4 kHz), profil 4 dtk selisih 1,3 LU",
+   "sfx": 52,
+   "caption": "video/2026-12-03-balik-modal/caption.txt",
+   "caption_tiktok": "video/2026-12-03-balik-modal/caption-tiktok.txt",
+   "cek_kata": "cek-tulisan-manusia VO, caption IG, caption TikTok: KRITIS 0 (2 SARAN ritme)",
+   "catatan_jujur": [
+    "Speed 0,95 (resep 30 Nov 0,90): naskah terkunci 581 karakter, 0,90 diperkirakan 37,7 dtk > batas 36. Jeda antarbaris dirapatkan 0,20-0,35 (take 37,5 -> 35,99 dtk), ucapan tidak diregang",
+    "Transkrip mesin (faster-whisper): angka dan istilah cocok; 'Senja,' terbaca 'senjata', 'omzet' terbaca 'omz', 'modalmu' terbaca 'modal mau' -> perlu telinga Felix",
+    "V4 LRA 1,5 gagal: suara sengaja rata (aturan 30 Nov), narator tidak diturunkan",
+    "cek-posisi-tengah: PERINGATAN mepet kiri/kanan dan pita atas dari latar (sinar, blob, garis waktu), sama dengan diskon v4 yang tayang; titik berat 42-46%",
+    "MODAL diketik di layar sejak awal baris terakhir (sebelum kata 'modal' diucapkan) supaya tahan >= 3 dtk dalam batas 36 dtk",
+    "Figur garis polos tanpa wajah, tidak berbicara, bukan testimoni",
+    "Balasan nyata untuk komentar MODAL belum disiapkan (dokumen rombak: Felix siapkan sebelum tayang)"
+   ],
+   "pertanyaan": "Mirip referensi? Ya / Sebagian / Tidak. Belum diunggah."
   }
  ],
  "catatan": [
@@ -1263,6 +1421,12 @@
    "agent": "A6",
    "tugas": "rombak Reels cara-pilih-andalan (VO SiYanto, final.mp4)",
    "bukti": "video/2026-12-02-cara-pilih-andalan/final.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "rombak Reels balik-modal (VO SiYanto, final.mp4)",
+   "bukti": "video/2026-12-03-balik-modal/final.mp4",
    "status": "selesai"
   }
  ],
