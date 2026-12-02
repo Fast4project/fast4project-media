@@ -1073,7 +1073,7 @@
   {
    "slug": "2026-12-02-diskon-20-persen",
    "referensi": "video/2026-12-01-menu-andalan/final-v2.mp4",
-   "status": "menunggu-felix",
+   "status": "selesai",
    "diperbarui": "2026-12-02T13:13:26+07:00",
    "tahap": {
     "L1": {
@@ -1101,8 +1101,8 @@
      "bukti": "video/2026-12-02-diskon-20-persen/final.mp4 · qc/frame-final.jpg · final-retensi.jpg"
     },
     "L7": {
-     "status": "menunggu",
-     "bukti": "pertanyaan ke Felix: Mirip referensi? Ya / Sebagian / Tidak"
+     "status": "selesai",
+     "bukti": "Felix: Ya, mirip referensi (2 Des)"
     }
    },
    "tabel_selisih": [
