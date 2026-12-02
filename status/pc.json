@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-02T16:45:07+07:00",
+ "diperbarui": "2026-12-02T16:51:07+07:00",
  "jalan": "lanjut A1 rombak v3 carousel nilai-usaha Sab 28 Nov 16.00",
  "item": [
   {
@@ -1073,11 +1073,17 @@
   {
    "slug": "2026-12-02-diskon-20-persen",
    "referensi": "video/2026-12-01-menu-andalan/final-v2.mp4",
-   "status": "menunggu-felix",
+   "status": "tayang",
+   "tayang": {
+    "jam": "2026-12-02 ~16.50 WIB",
+    "instagram_media_id": "18123112160064837",
+    "youtube": "https://www.youtube.com/watch?v=R6RmdUEz3Ls",
+    "tiktok": "https://www.tiktok.com/@fast4project/video/7714641555436424455"
+   },
    "versi": "v4",
    "ganti_dari": "final-v3.mp4 (arsip/v3/)",
    "alasan_revisi": "Felix 2 Des: v4 demonstrasi lebih jelas dan simple, tetap animasi orang (satu penjual, satu pembeli, papan harga, batang uang MODAL/UNTUNG, deret gelas 100->200). v3 sebelumnya: diorama Kedai Kopi Senja dengan figur garis tanpa wajah (barista, pembeli antre), koin ke toples UNTUNG, spanduk diskon, papan harga 20 -> 16, gelembung pikiran angka. Suara, musik, naskah v2 tetap",
-   "diperbarui": "2026-12-02T16:45:07+07:00",
+   "diperbarui": "2026-12-02T16:51:07+07:00",
    "tahap": {
     "L1": {
      "status": "selesai",
@@ -1217,7 +1223,7 @@
     "transkrip take 2: 'Kedai kopi senja, jual' benar",
     "L7 v1 dijawab Ya; v2 dikoreksi Felix (hook dan konsep); v3 dikoreksi Felix (kurang jelas, terlalu ramai); v4 dinilai Felix sudah jelas",
     "figur garis polos tanpa wajah, tidak berbicara, bukan testimoni",
-    "tidak diunggah ke platform mana pun"
+    "diunggah atas perintah Felix 'unggah' + pilihan 'Unggah semua sekarang' (F2 diterima Felix)"
    ]
   }
  ],
