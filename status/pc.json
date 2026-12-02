@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-02T14:41:09+07:00",
+ "diperbarui": "2026-12-02T16:45:07+07:00",
  "jalan": "lanjut A1 rombak v3 carousel nilai-usaha Sab 28 Nov 16.00",
  "item": [
   {
@@ -1077,7 +1077,7 @@
    "versi": "v4",
    "ganti_dari": "final-v3.mp4 (arsip/v3/)",
    "alasan_revisi": "Felix 2 Des: v4 demonstrasi lebih jelas dan simple, tetap animasi orang (satu penjual, satu pembeli, papan harga, batang uang MODAL/UNTUNG, deret gelas 100->200). v3 sebelumnya: diorama Kedai Kopi Senja dengan figur garis tanpa wajah (barista, pembeli antre), koin ke toples UNTUNG, spanduk diskon, papan harga 20 -> 16, gelembung pikiran angka. Suara, musik, naskah v2 tetap",
-   "diperbarui": "2026-12-02T14:41:09+07:00",
+   "diperbarui": "2026-12-02T16:45:07+07:00",
    "tahap": {
     "L1": {
      "status": "selesai",
@@ -1104,8 +1104,8 @@
      "bukti": "video/2026-12-02-diskon-20-persen/final-v4.mp4 · qc/frame-final-v4.jpg · final-v4-retensi.jpg · cek-tabrakan BERSIH"
     },
     "L7": {
-     "status": "menunggu",
-     "bukti": "v4 menunggu penilaian Felix"
+     "status": "selesai",
+     "bukti": "Felix menilai v4: sudah jelas (2 Des); durasi 35,9 dtk diterima"
     }
    },
    "tabel_selisih": [
@@ -1215,7 +1215,7 @@
    "catatan": [
     "F2 durasi 35,9 dtk > target arahan 28–33 (suara 0,90 sesuai rekap VO; perlu diterima Felix)",
     "transkrip take 2: 'Kedai kopi senja, jual' benar",
-    "L7 v1 dijawab Ya; v2 dikoreksi Felix (hook dan konsep); v3 dikoreksi Felix (kurang jelas, terlalu ramai); v4 belum dinilai",
+    "L7 v1 dijawab Ya; v2 dikoreksi Felix (hook dan konsep); v3 dikoreksi Felix (kurang jelas, terlalu ramai); v4 dinilai Felix sudah jelas",
     "figur garis polos tanpa wajah, tidak berbicara, bukan testimoni",
     "tidak diunggah ke platform mana pun"
    ]
