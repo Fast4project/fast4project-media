@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-02T14:23:47+07:00",
+ "diperbarui": "2026-12-02T14:41:09+07:00",
  "jalan": "lanjut A1 rombak v3 carousel nilai-usaha Sab 28 Nov 16.00",
  "item": [
   {
@@ -1074,10 +1074,10 @@
    "slug": "2026-12-02-diskon-20-persen",
    "referensi": "video/2026-12-01-menu-andalan/final-v2.mp4",
    "status": "menunggu-felix",
-   "versi": "v3",
-   "ganti_dari": "final-v2.mp4 (arsip/v2/)",
-   "alasan_revisi": "Felix 2 Des: perbaiki animasi hook dan ganti konsep berdasarkan referensi: diorama Kedai Kopi Senja dengan figur garis tanpa wajah (barista, pembeli antre), koin ke toples UNTUNG, spanduk diskon, papan harga 20 -> 16, gelembung pikiran angka. Suara, musik, naskah v2 tetap",
-   "diperbarui": "2026-12-02T14:23:47+07:00",
+   "versi": "v4",
+   "ganti_dari": "final-v3.mp4 (arsip/v3/)",
+   "alasan_revisi": "Felix 2 Des: v4 demonstrasi lebih jelas dan simple, tetap animasi orang (satu penjual, satu pembeli, papan harga, batang uang MODAL/UNTUNG, deret gelas 100->200). v3 sebelumnya: diorama Kedai Kopi Senja dengan figur garis tanpa wajah (barista, pembeli antre), koin ke toples UNTUNG, spanduk diskon, papan harga 20 -> 16, gelembung pikiran angka. Suara, musik, naskah v2 tetap",
+   "diperbarui": "2026-12-02T14:41:09+07:00",
    "tahap": {
     "L1": {
      "status": "selesai",
@@ -1089,7 +1089,7 @@
     },
     "L3": {
      "status": "selesai",
-     "bukti": "video/2026-12-02-diskon-20-persen/adegan-v3.html (diorama kedai; 7 bab dasar -> 6 bab template; kata, angka, ledger tidak berubah)"
+     "bukti": "video/2026-12-02-diskon-20-persen/adegan-v4.html (demonstrasi sederhana; 7 bab dasar -> 6 bab template; kata, angka, ledger tidak berubah)"
     },
     "L4": {
      "status": "selesai",
@@ -1101,11 +1101,11 @@
     },
     "L6": {
      "status": "selesai",
-     "bukti": "video/2026-12-02-diskon-20-persen/final-v3.mp4 · qc/frame-final-v3.jpg · final-v3-retensi.jpg · cek-tabrakan BERSIH"
+     "bukti": "video/2026-12-02-diskon-20-persen/final-v4.mp4 · qc/frame-final-v4.jpg · final-v4-retensi.jpg · cek-tabrakan BERSIH"
     },
     "L7": {
      "status": "menunggu",
-     "bukti": "v3 menunggu penilaian Felix"
+     "bukti": "v4 menunggu penilaian Felix"
     }
    },
    "tabel_selisih": [
@@ -1120,14 +1120,14 @@
      "ukuran": "diam_terlama_dtk",
      "ref": 0.0,
      "lama": 3.9,
-     "baru": 0.2,
+     "baru": 0.6,
      "target": "≤ 1,5"
     },
     {
      "ukuran": "perubahan_per_10_dtk",
      "ref": 4.6,
      "lama": 1.9,
-     "baru": 5.0,
+     "baru": 5.6,
      "target": "≥ 4"
     },
     {
@@ -1141,21 +1141,21 @@
      "ukuran": "rata_gerak",
      "ref": 2.5,
      "lama": 0.6,
-     "baru": 2.9,
+     "baru": 3.1,
      "target": null
     },
     {
      "ukuran": "g1_tenaga_hook_x",
      "ref": 1.78,
      "lama": 0.8,
-     "baru": 1.16,
+     "baru": 0.9,
      "target": null
     },
     {
      "ukuran": "g3_detik_mati_persen",
      "ref": 26,
      "lama": 74,
-     "baru": 8,
+     "baru": 19,
      "target": null
     },
     {
@@ -1195,10 +1195,10 @@
     }
    ],
    "final": {
-    "berkas": "video/2026-12-02-diskon-20-persen/final-v3.mp4",
-    "md5": "a4601a5d59a6153dfdee759c2b322fbf",
+    "berkas": "video/2026-12-02-diskon-20-persen/final-v4.mp4",
+    "md5": "c3a27a0a3ff790a8da337599ff5ad77b",
     "durasi": 35.9,
-    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/b731c234fd86194e8493e192d9b3924ccc90697f/reels-02-des-diskon-20-persen/final-v3.mp4",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/c0a1146399a1b8a5219e576f705350fe0939812e/reels-02-des-diskon-20-persen/final-v4.mp4",
     "folder_media": "reels-02-des-diskon-20-persen"
    },
    "mp3_vo": [
@@ -1215,7 +1215,7 @@
    "catatan": [
     "F2 durasi 35,9 dtk > target arahan 28–33 (suara 0,90 sesuai rekap VO; perlu diterima Felix)",
     "transkrip take 2: 'Kedai kopi senja, jual' benar",
-    "L7 v1 dijawab Ya; v2 dikoreksi Felix (hook dan konsep); v3 belum dinilai",
+    "L7 v1 dijawab Ya; v2 dikoreksi Felix (hook dan konsep); v3 dikoreksi Felix (kurang jelas, terlalu ramai); v4 belum dinilai",
     "figur garis polos tanpa wajah, tidak berbicara, bukan testimoni",
     "tidak diunggah ke platform mana pun"
    ]
