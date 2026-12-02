@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-01T15:33:12+07:00",
+ "diperbarui": "2026-12-02T13:13:26+07:00",
  "jalan": "lanjut A1 rombak v3 carousel nilai-usaha Sab 28 Nov 16.00",
  "item": [
   {
@@ -1069,6 +1069,151 @@
     "jam": "2026-12-01T15:33:12+07:00"
    },
    "hipotesis": "sambungan dalam 72 jam menjaga reach > 500 dan memancing >= 1 komentar ANDALAN; cek 24 jam: 2 Des sekitar 15.30 WIB"
+  },
+  {
+   "slug": "2026-12-02-diskon-20-persen",
+   "referensi": "video/2026-12-01-menu-andalan/final-v2.mp4",
+   "status": "menunggu-felix",
+   "diperbarui": "2026-12-02T13:13:26+07:00",
+   "tahap": {
+    "L1": {
+     "status": "selesai",
+     "bukti": "referensi menu-andalan final-v2 diukur (tabel_selisih kolom ref)"
+    },
+    "L2": {
+     "status": "selesai",
+     "bukti": "video/2026-12-01-menu-andalan/STATUS.md + ukur-retensi/cek-format/ebur128"
+    },
+    "L3": {
+     "status": "selesai",
+     "bukti": "video/2026-12-02-diskon-20-persen/adegan.html (7 bab dasar -> 6 bab template; kata, angka, ledger tidak berubah)"
+    },
+    "L4": {
+     "status": "selesai",
+     "bukti": "claude/pelajaran-agent6.md: kartu ≥70% lebar, separuh bawah tidak kosong, penutup tidak beku"
+    },
+    "L5": {
+     "status": "selesai",
+     "bukti": "video/2026-12-02-diskon-20-persen/vo/vo-penuh.mp3 (SiYanto, satu pembuatan) · waktu.js · sub.js · campur.py · sfx-cue.csv"
+    },
+    "L6": {
+     "status": "selesai",
+     "bukti": "video/2026-12-02-diskon-20-persen/final.mp4 · qc/frame-final.jpg · final-retensi.jpg"
+    },
+    "L7": {
+     "status": "menunggu",
+     "bukti": "pertanyaan ke Felix: Mirip referensi? Ya / Sebagian / Tidak"
+    }
+   },
+   "tabel_selisih": [
+    {
+     "ukuran": "durasi_dtk",
+     "ref": 34.8,
+     "lama": 31.0,
+     "baru": 31.6,
+     "target": "28–33"
+    },
+    {
+     "ukuran": "diam_terlama_dtk",
+     "ref": 0.0,
+     "lama": 3.9,
+     "baru": 0.6,
+     "target": "≤ 1,5"
+    },
+    {
+     "ukuran": "perubahan_per_10_dtk",
+     "ref": 4.6,
+     "lama": 1.9,
+     "baru": 6.0,
+     "target": "≥ 4"
+    },
+    {
+     "ukuran": "retensi_gerbang",
+     "ref": "6/6",
+     "lama": "1/6",
+     "baru": "6/6",
+     "target": "6/6"
+    },
+    {
+     "ukuran": "rata_gerak",
+     "ref": 2.5,
+     "lama": 0.6,
+     "baru": 2.8,
+     "target": null
+    },
+    {
+     "ukuran": "g1_tenaga_hook_x",
+     "ref": 1.78,
+     "lama": 0.8,
+     "baru": 1.0,
+     "target": null
+    },
+    {
+     "ukuran": "g3_detik_mati_persen",
+     "ref": 26,
+     "lama": 74,
+     "baru": 12,
+     "target": null
+    },
+    {
+     "ukuran": "g5_gerak_penutup",
+     "ref": 0.7,
+     "lama": 0.1,
+     "baru": 1.8,
+     "target": null
+    },
+    {
+     "ukuran": "lufs",
+     "ref": -13.4,
+     "lama": -70.0,
+     "baru": -14.0,
+     "target": "-14 ±1"
+    },
+    {
+     "ukuran": "true_peak_db",
+     "ref": -3.0,
+     "lama": null,
+     "baru": -3.2,
+     "target": "≤ -1,5"
+    },
+    {
+     "ukuran": "lra",
+     "ref": 1.7,
+     "lama": 0.0,
+     "baru": 2.5,
+     "target": null
+    },
+    {
+     "ukuran": "cek_format",
+     "ref": "9/11",
+     "lama": "6/11",
+     "baru": "9/11",
+     "target": null
+    }
+   ],
+   "final": {
+    "berkas": "video/2026-12-02-diskon-20-persen/final.mp4",
+    "md5": "a4c21d44365f713afcaa1e9aa87d3716",
+    "durasi": 31.6,
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/8ff72abe0024b6b6bf880ba8d65673fe4f2f54f9/reels-02-des-diskon-20-persen/final.mp4",
+    "folder_media": "reels-02-des-diskon-20-persen"
+   },
+   "mp3_vo": [
+    {
+     "berkas": "video/2026-12-02-diskon-20-persen/vo/vo-penuh.mp3",
+     "byte": 448931,
+     "voice_id": "erExAgyOw4s9G388S84z",
+     "pembuatan": 1
+    }
+   ],
+   "musik": "penasaran (beat-pelan sudah 2 Reels berturut-turut)",
+   "catatan": [
+    "F2 durasi 31,6 > 28 alat, tetapi dalam target arahan 28–33",
+    "V4 LRA di bawah 3 sengaja (narator tidak diturunkan)",
+    "transkrip whisper: 'Senja jual' terdengar 'senjata' -> perlu didengar Felix",
+    "jsdelivr 403 sesaat setelah push; raw 200",
+    "tidak diunggah ke platform mana pun"
+   ]
   }
  ],
  "catatan": [
