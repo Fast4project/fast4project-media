@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-03T16:37:16+07:00",
+ "diperbarui": "2026-12-03T18:39:53+07:00",
  "jalan": "lanjut A1 rombak v3 carousel nilai-usaha Sab 28 Nov 16.00",
  "item": [
   {
@@ -1396,8 +1396,8 @@
    "seri": "S-D",
    "dokumen": "claude/rombak-2026-12-03-konversi-katalog.md",
    "referensi": "video/2026-11-27-titik-impas/final-v2.mp4",
-   "status": "selesai-disetujui-belum-diunggah",
-   "diperbarui": "2026-12-03T16:37:16+07:00",
+   "status": "tayang",
+   "diperbarui": "2026-12-03T18:39:53+07:00",
    "dari": "dasar-cloud.mp4 (adegan-dasar.html tidak ditimpa); dirakit ulang di adegan.html dengan waktu kata VO",
    "tahap": {
     "L1": {
@@ -1547,7 +1547,29 @@
     "Transkrip mesin cocok; pergi tanpa terbaca pergitan tanpa -> perlu telinga Felix",
     "Caption IG dan TikTok diperbarui mengikuti hook baru"
    ],
-   "pertanyaan": "v4 disetujui Felix. Unggah menunggu konfirmasi Felix."
+   "pertanyaan": null,
+   "tayang": {
+    "waktu_wib": "2026-12-03 18:36",
+    "instagram": {
+     "media_id": "18245687053320571",
+     "url": "https://www.instagram.com/reel/DgfCWF6IcFh/"
+    },
+    "youtube": {
+     "video_id": "Y60_0ZK7eJw",
+     "url": "https://www.youtube.com/watch?v=Y60_0ZK7eJw"
+    },
+    "tiktok": {
+     "post_id": "7715040448913493256",
+     "url": "https://www.tiktok.com/@fast4project/video/7715040448913493256",
+     "catatan": "terkirim; Felix cek publik di aplikasi"
+    },
+    "vidiq_post_id": "05b8c067-7525-4f9b-80c6-cad42f721a9c",
+    "perintah": "Felix 3 Des: unggah sekarang ke YouTube, IG, TikTok tanpa konfirmasi",
+    "pengecualian_gerbang": "cek-format 10/11 (V4 LRA 2,0, suara sengaja rata)",
+    "variabel_uji": "hook angka: DARI 200 ORANG, CUMA 6 YANG PESAN",
+    "hipotesis": "skip 3 dtk < 46% dan simpan >= 1% reach dalam 24 jam",
+    "cek_24_jam": "2026-12-04 18:36 WIB"
+   }
   }
  ],
  "catatan": [
