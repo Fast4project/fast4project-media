@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-03T16:21:17+07:00",
+ "diperbarui": "2026-12-03T16:30:48+07:00",
  "jalan": "lanjut A1 rombak v3 carousel nilai-usaha Sab 28 Nov 16.00",
  "item": [
   {
@@ -1397,7 +1397,7 @@
    "dokumen": "claude/rombak-2026-12-03-konversi-katalog.md",
    "referensi": "video/2026-11-27-titik-impas/final-v2.mp4",
    "status": "selesai-menunggu-L7",
-   "diperbarui": "2026-12-03T16:21:17+07:00",
+   "diperbarui": "2026-12-03T16:30:48+07:00",
    "dari": "dasar-cloud.mp4 (adegan-dasar.html tidak ditimpa); dirakit ulang di adegan.html dengan waktu kata VO",
    "tahap": {
     "L1": {
@@ -1422,7 +1422,7 @@
     },
     "L6": {
      "status": "selesai",
-     "bukti": "video/2026-12-03-konversi-katalog/final.mp4 · qc/frame-final-v2.jpg · qc/uji-v2a..g.jpg · final-v2-retensi.jpg · cek-tabrakan BERSIH (359 titik)"
+     "bukti": "video/2026-12-03-konversi-katalog/final.mp4 · qc/frame-final-v3.jpg · qc/uji-v3a..c.jpg · final-v3-retensi.jpg · cek-tabrakan BERSIH (359 titik)"
     },
     "L7": {
      "status": "menunggu",
@@ -1434,21 +1434,21 @@
      "ukuran": "durasi_dtk",
      "ref": 30.8,
      "lama": 33.5,
-     "baru": 35.8,
+     "baru": 30.9,
      "target": "28–36"
     },
     {
      "ukuran": "diam_terlama_dtk",
      "ref": 0.0,
      "lama": 4.8,
-     "baru": 0.8,
+     "baru": 1.0,
      "target": "≤ 1,5"
     },
     {
      "ukuran": "perubahan_per_10_dtk",
      "ref": 4.5,
      "lama": 2.4,
-     "baru": 5.9,
+     "baru": 5.8,
      "target": "≥ 4"
     },
     {
@@ -1462,28 +1462,28 @@
      "ukuran": "rata_gerak",
      "ref": 2.3,
      "lama": 5.9,
-     "baru": 2.5,
+     "baru": 3.1,
      "target": null
     },
     {
      "ukuran": "g1_tenaga_hook_x",
      "ref": 1.14,
      "lama": 0.28,
-     "baru": 1.52,
+     "baru": 1.84,
      "target": null
     },
     {
      "ukuran": "g3_detik_mati_persen",
      "ref": 26,
      "lama": 56,
-     "baru": 22,
+     "baru": 16,
      "target": null
     },
     {
      "ukuran": "g5_gerak_penutup",
      "ref": 1.0,
      "lama": 0.2,
-     "baru": 1.2,
+     "baru": 2.4,
      "target": null
     },
     {
@@ -1497,14 +1497,14 @@
      "ukuran": "true_peak_db",
      "ref": -3.1,
      "lama": null,
-     "baru": -3.4,
+     "baru": -3.1,
      "target": "≤ -1,5"
     },
     {
      "ukuran": "lra",
      "ref": 3.4,
      "lama": 0.0,
-     "baru": 1.9,
+     "baru": 2.0,
      "target": null
     },
     {
@@ -1516,37 +1516,35 @@
     }
    ],
    "final": {
-    "berkas": "video/2026-12-03-konversi-katalog/final-v2.mp4",
-    "versi": "v2 (v1 di arsip/v1, url.json)",
-    "md5": "f0b76919c606fad5a6650b64146b902c",
-    "byte": 12919937,
-    "durasi": 35.8,
-    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/c09cbf7de32a0451f167b82f49491dac2ac824d2/reels-04-des-konversi-katalog/final-v2.mp4",
+    "berkas": "video/2026-12-03-konversi-katalog/final-v3.mp4",
+    "versi": "v3 (v1 arsip/v1, v2 arsip/v2)",
+    "md5": "b268770401ca7fa846327c0423f62d02",
+    "byte": 12162057,
+    "durasi": 30.9,
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/bb6086d2b81beed7d8e4956be4e5e2453ce452d1/reels-04-des-konversi-katalog/final-v3.mp4",
     "folder_media": "reels-04-des-konversi-katalog"
    },
    "vo": {
     "suara": "SiYanto erExAgyOw4s9G388S84z",
     "model": "eleven_multilingual_v2",
-    "setelan": "speed 1,0 stab 0,30 sim 0,75 style 0,65; v2 tanpa regang tempo (aturan 30 Nov), frasa Padahal ada jalan lain dipotong dari audio, jeda antarbaris 0,10-0,15",
-    "pembuatan": 1,
-    "mp3": "video/2026-12-03-konversi-katalog/vo/vo-penuh.mp3",
-    "byte": 572647,
+    "setelan": "v3: speed 0,92 stab 0,30 sim 0,75 style 0,65; tanpa regang tempo; jeda antarbaris 0,50 dan di dalam kalimat 0,26 diseragamkan",
+    "pembuatan": 2,
+    "mp3": "video/2026-12-03-konversi-katalog/vo/v3/vo-penuh.mp3",
+    "byte": 438064,
     "didengar_felix": false
    },
-   "musik": "beat-pelan buatan kode (bukan 'semangat' yang dipakai 2 Reels terakhir), energi >300 Hz 38%, narator 18,8 dB di atas musik (1-4 kHz), profil 4 dtk selisih 1,3 LU",
-   "sfx": 47,
+   "musik": "beat-pelan buatan kode (bukan 'semangat' yang dipakai 2 Reels terakhir), energi >300 Hz 38%, narator 18,8 dB di atas musik (1-4 kHz), profil 4 dtk selisih 1,7 LU",
+   "sfx": 51,
    "caption": "video/2026-12-03-konversi-katalog/caption-unggah.txt",
    "caption_tiktok": "video/2026-12-03-konversi-katalog/caption-tiktok-unggah.txt",
    "cek_kata": "cek-tulisan-manusia VO, caption IG, caption TikTok: KRITIS 0 (SARAN ritme saja)",
    "catatan_jujur": [
-    "Naskah cloud tanpa CTA follow (wajib 27 Nov). Felix memilih 3 Des: tambah 'Mau tahu selengkapnya, dan yang lain? Follow ya.' + pangkas 'tiap minggu' dan 'pemilik usaha'. naskah-vo.txt cloud tidak ditimpa; bahan suara vo/bahan-suara.txt",
-    "Take SiYanto 37,62 dtk > batas 36. v1 memakai atempo 1,041 (melanggar aturan 30 Nov). v2: tempo asli, frasa isi Padahal ada jalan lain dipotong dari MP3 yang sama + jeda dirapatkan -> 35,93 dtk, API tidak dipanggil lagi",
-    "v1 tanpa orang (penghitung abstrak) -> v2 dirombak sesuai rekap 2 Des: Ratna dan pembeli bertransaksi; G1 1,52x dari ponsel memantul + pembeli datang di detik 0",
-    "Harga produk di katalog tanpa angka (pil 'Rp' + garis) supaya tidak menambah angka di luar ledger",
-    "V4 LRA 1,9 gagal: suara sengaja rata (aturan 30 Nov), sama dengan balik-modal",
-    "cek-posisi-tengah: PERINGATAN tepi/pita atas dari latar (sinar, blob, garis waktu), titik berat 43-47%, sama dengan diskon v4 dan balik-modal yang tayang",
-    "Caption: caption-unggah.txt dan caption-tiktok-unggah.txt (136 karakter) menambah ajakan follow; caption cloud tidak ditimpa",
-    "Lafal SiYanto belum didengar Felix"
+    "v3 (Felix 3 Des: hook kurang nyambung, tempo penjelasan lebih teratur): hook baru dipilih Felix 194 PERGI TANPA PESAN (200-6, turunan ledger); 97 titik orang keluar dari grid, 3 tinggal hijau",
+    "MP3 SiYanto kedua dibuat (disetujui lewat pertanyaan hook); naskah v3 dipangkas jadi 8 baris, bahan di vo/v3/bahan-suara.txt; baris Simpan rumusnya hanya tampil di layar",
+    "V4 LRA 2,0 gagal: suara sengaja rata (aturan 30 Nov)",
+    "cek-posisi-tengah: titik berat 41-49%, peringatan tepi dari latar",
+    "Transkrip mesin cocok; pergi tanpa terbaca pergitan tanpa -> perlu telinga Felix",
+    "Caption IG dan TikTok diperbarui mengikuti hook baru"
    ],
    "pertanyaan": "Mirip referensi? Ya / Sebagian / Tidak. Belum diunggah."
   }
@@ -1597,8 +1595,8 @@
   },
   {
    "agent": "A6",
-   "tugas": "rombak Reels konversi-katalog v2 (VO SiYanto, orang bertransaksi)",
-   "bukti": "video/2026-12-03-konversi-katalog/final-v2.mp4",
+   "tugas": "rombak Reels konversi-katalog v3 (hook 194 pergi, tempo teratur)",
+   "bukti": "video/2026-12-03-konversi-katalog/final-v3.mp4",
    "status": "selesai"
   }
  ],
