@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-03T16:36:02+07:00",
+ "diperbarui": "2026-12-03T16:37:16+07:00",
  "jalan": "lanjut A1 rombak v3 carousel nilai-usaha Sab 28 Nov 16.00",
  "item": [
   {
@@ -1396,8 +1396,8 @@
    "seri": "S-D",
    "dokumen": "claude/rombak-2026-12-03-konversi-katalog.md",
    "referensi": "video/2026-11-27-titik-impas/final-v2.mp4",
-   "status": "selesai-menunggu-L7",
-   "diperbarui": "2026-12-03T16:36:02+07:00",
+   "status": "selesai-disetujui-belum-diunggah",
+   "diperbarui": "2026-12-03T16:37:16+07:00",
    "dari": "dasar-cloud.mp4 (adegan-dasar.html tidak ditimpa); dirakit ulang di adegan.html dengan waktu kata VO",
    "tahap": {
     "L1": {
@@ -1425,8 +1425,8 @@
      "bukti": "video/2026-12-03-konversi-katalog/final.mp4 · qc/frame-final-v4.jpg · qc/uji-v3a..c.jpg · final-v4-retensi.jpg · cek-tabrakan BERSIH (359 titik)"
     },
     "L7": {
-     "status": "menunggu",
-     "hasil": null
+     "status": "selesai",
+     "hasil": "Felix 3 Des atas v4: Sudah pas"
     }
    },
    "tabel_selisih": [
@@ -1547,7 +1547,7 @@
     "Transkrip mesin cocok; pergi tanpa terbaca pergitan tanpa -> perlu telinga Felix",
     "Caption IG dan TikTok diperbarui mengikuti hook baru"
    ],
-   "pertanyaan": "Mirip referensi? Ya / Sebagian / Tidak. Belum diunggah."
+   "pertanyaan": "v4 disetujui Felix. Unggah menunggu konfirmasi Felix."
   }
  ],
  "catatan": [
