@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-02T18:12:34+07:00",
+ "diperbarui": "2026-12-03T15:39:14+07:00",
  "jalan": "lanjut A1 rombak v3 carousel nilai-usaha Sab 28 Nov 16.00",
  "item": [
   {
@@ -1389,6 +1389,165 @@
     "tiktok": "https://www.tiktok.com/@fast4project/video/7714683261036875028",
     "tanggal": "2026-12-02"
    }
+  },
+  {
+   "slug": "2026-12-03-konversi-katalog",
+   "format": "reels",
+   "seri": "S-D",
+   "dokumen": "claude/rombak-2026-12-03-konversi-katalog.md",
+   "referensi": "video/2026-11-27-titik-impas/final-v2.mp4",
+   "status": "selesai-menunggu-L7",
+   "diperbarui": "2026-12-03T15:39:14+07:00",
+   "dari": "dasar-cloud.mp4 (adegan-dasar.html tidak ditimpa); dirakit ulang di adegan.html dengan waktu kata VO",
+   "tahap": {
+    "L1": {
+     "status": "selesai",
+     "bukti": "titik-impas final-v2 diukur ulang (kolom ref tabel_selisih)"
+    },
+    "L2": {
+     "status": "selesai",
+     "bukti": "video/2026-11-27-titik-impas/peta-referensi.md + ukur-retensi/cek-format/ebur128"
+    },
+    "L3": {
+     "status": "selesai",
+     "bukti": "video/2026-12-03-konversi-katalog/adegan.html: 8 bab (pertanyaan, bahan, hitung, istilah, jalan lain, menurutku, follow, giliranmu) pola titik-impas; angka dan ledger tidak berubah; kata: tambah CTA follow + pangkas 2 frasa isi (keputusan Felix 3 Des)"
+    },
+    "L4": {
+     "status": "selesai",
+     "bukti": "claude/pelajaran-agent6.md: maks 4 unsur (ponsel katalog, penghitung LIHAT/PESAN, grid 100 titik, cap KONVERSI), satu objek per angka, tanpa figur ramai, penutup tidak beku"
+    },
+    "L5": {
+     "status": "selesai",
+     "bukti": "video/2026-12-03-konversi-katalog/vo/vo-penuh.mp3 (SiYanto, satu pembuatan) · waktu.js · sub.js · campur.py · sfx-cue.csv · ponsel di tengah: berantakan -> rapi, harga muncul, tombol Pesan menyala, titik hijau 3 -> 6 di 'dua belas'"
+    },
+    "L6": {
+     "status": "selesai",
+     "bukti": "video/2026-12-03-konversi-katalog/final.mp4 · qc/frame-final.jpg · qc/frame-perbaikan.jpg · final-retensi.jpg · cek-tabrakan BERSIH (359 titik)"
+    },
+    "L7": {
+     "status": "menunggu",
+     "hasil": null
+    }
+   },
+   "tabel_selisih": [
+    {
+     "ukuran": "durasi_dtk",
+     "ref": 30.8,
+     "lama": 33.5,
+     "baru": 35.9,
+     "target": "28–36"
+    },
+    {
+     "ukuran": "diam_terlama_dtk",
+     "ref": 0.0,
+     "lama": 4.8,
+     "baru": 0.5,
+     "target": "≤ 1,5"
+    },
+    {
+     "ukuran": "perubahan_per_10_dtk",
+     "ref": 4.5,
+     "lama": 2.4,
+     "baru": 6.4,
+     "target": "≥ 4"
+    },
+    {
+     "ukuran": "retensi_gerbang",
+     "ref": "6/6",
+     "lama": "1/6",
+     "baru": "6/6",
+     "target": "6/6"
+    },
+    {
+     "ukuran": "rata_gerak",
+     "ref": 2.3,
+     "lama": 5.9,
+     "baru": 2.4,
+     "target": null
+    },
+    {
+     "ukuran": "g1_tenaga_hook_x",
+     "ref": 1.14,
+     "lama": 0.28,
+     "baru": 1.59,
+     "target": null
+    },
+    {
+     "ukuran": "g3_detik_mati_persen",
+     "ref": 26,
+     "lama": 56,
+     "baru": 19,
+     "target": null
+    },
+    {
+     "ukuran": "g5_gerak_penutup",
+     "ref": 1.0,
+     "lama": 0.2,
+     "baru": 1.3,
+     "target": null
+    },
+    {
+     "ukuran": "lufs",
+     "ref": -13.9,
+     "lama": -70.0,
+     "baru": -13.5,
+     "target": "-14 ±1"
+    },
+    {
+     "ukuran": "true_peak_db",
+     "ref": -3.1,
+     "lama": null,
+     "baru": -3.0,
+     "target": "≤ -1,5"
+    },
+    {
+     "ukuran": "lra",
+     "ref": 3.4,
+     "lama": 0.0,
+     "baru": 2.0,
+     "target": null
+    },
+    {
+     "ukuran": "cek_format",
+     "ref": "11/11",
+     "lama": "7/11",
+     "baru": "10/11",
+     "target": null
+    }
+   ],
+   "final": {
+    "berkas": "video/2026-12-03-konversi-katalog/final.mp4",
+    "md5": "e695e2487b15a1aa9a28fd1b655609f8",
+    "byte": 12946986,
+    "durasi": 35.9,
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/8e0c5b189c544019c6e2a27c6939954410ea8273/reels-04-des-konversi-katalog/final.mp4",
+    "folder_media": "reels-04-des-konversi-katalog"
+   },
+   "vo": {
+    "suara": "SiYanto erExAgyOw4s9G388S84z",
+    "model": "eleven_multilingual_v2",
+    "setelan": "speed 1,0 stab 0,30 sim 0,75 style 0,65; atempo 1,041 (nada tetap) setelah jeda dirapatkan",
+    "pembuatan": 1,
+    "mp3": "video/2026-12-03-konversi-katalog/vo/vo-penuh.mp3",
+    "byte": 572647,
+    "didengar_felix": false
+   },
+   "musik": "beat-pelan buatan kode (bukan 'semangat' yang dipakai 2 Reels terakhir), energi >300 Hz 38%, narator 19,1 dB di atas musik (1-4 kHz), profil 4 dtk selisih 1,3 LU",
+   "sfx": 44,
+   "caption": "video/2026-12-03-konversi-katalog/caption-unggah.txt",
+   "caption_tiktok": "video/2026-12-03-konversi-katalog/caption-tiktok-unggah.txt",
+   "cek_kata": "cek-tulisan-manusia VO, caption IG, caption TikTok: KRITIS 0 (SARAN ritme saja)",
+   "catatan_jujur": [
+    "Naskah cloud tanpa CTA follow (wajib 27 Nov). Felix memilih 3 Des: tambah 'Mau tahu selengkapnya, dan yang lain? Follow ya.' + pangkas 'tiap minggu' dan 'pemilik usaha'. naskah-vo.txt cloud tidak ditimpa; bahan suara vo/bahan-suara.txt",
+    "Take SiYanto 37,62 dtk > batas 36 (perkiraan meleset). Tanpa pembuatan ulang: jeda antarbaris dirapatkan lalu atempo 1,041 (nada tetap) -> 35,9 dtk",
+    "G1 hook awal 0,80x -> ditambah ikon mata/troli terbang dan katalog bergoyang di 3 dtk pertama",
+    "Harga produk di katalog tanpa angka (pil 'Rp' + garis) supaya tidak menambah angka di luar ledger",
+    "V4 LRA 2,0 gagal: suara sengaja rata (aturan 30 Nov), sama dengan balik-modal",
+    "cek-posisi-tengah: PERINGATAN tepi/pita atas dari latar (sinar, blob, garis waktu), titik berat 43-47%, sama dengan diskon v4 dan balik-modal yang tayang",
+    "Caption: caption-unggah.txt dan caption-tiktok-unggah.txt (136 karakter) menambah ajakan follow; caption cloud tidak ditimpa",
+    "Lafal SiYanto belum didengar Felix"
+   ],
+   "pertanyaan": "Mirip referensi? Ya / Sebagian / Tidak. Belum diunggah."
   }
  ],
  "catatan": [
@@ -1433,6 +1592,12 @@
    "agent": "A6",
    "tugas": "rombak Reels balik-modal (VO SiYanto, final.mp4)",
    "bukti": "video/2026-12-03-balik-modal/final.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "rombak Reels konversi-katalog (VO SiYanto, final.mp4)",
+   "bukti": "video/2026-12-03-konversi-katalog/final.mp4",
    "status": "selesai"
   }
  ],
