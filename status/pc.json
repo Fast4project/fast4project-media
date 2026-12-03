@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-03T16:30:48+07:00",
+ "diperbarui": "2026-12-03T16:36:02+07:00",
  "jalan": "lanjut A1 rombak v3 carousel nilai-usaha Sab 28 Nov 16.00",
  "item": [
   {
@@ -1397,7 +1397,7 @@
    "dokumen": "claude/rombak-2026-12-03-konversi-katalog.md",
    "referensi": "video/2026-11-27-titik-impas/final-v2.mp4",
    "status": "selesai-menunggu-L7",
-   "diperbarui": "2026-12-03T16:30:48+07:00",
+   "diperbarui": "2026-12-03T16:36:02+07:00",
    "dari": "dasar-cloud.mp4 (adegan-dasar.html tidak ditimpa); dirakit ulang di adegan.html dengan waktu kata VO",
    "tahap": {
     "L1": {
@@ -1422,7 +1422,7 @@
     },
     "L6": {
      "status": "selesai",
-     "bukti": "video/2026-12-03-konversi-katalog/final.mp4 · qc/frame-final-v3.jpg · qc/uji-v3a..c.jpg · final-v3-retensi.jpg · cek-tabrakan BERSIH (359 titik)"
+     "bukti": "video/2026-12-03-konversi-katalog/final.mp4 · qc/frame-final-v4.jpg · qc/uji-v3a..c.jpg · final-v4-retensi.jpg · cek-tabrakan BERSIH (359 titik)"
     },
     "L7": {
      "status": "menunggu",
@@ -1469,7 +1469,7 @@
      "ukuran": "g1_tenaga_hook_x",
      "ref": 1.14,
      "lama": 0.28,
-     "baru": 1.84,
+     "baru": 1.88,
      "target": null
     },
     {
@@ -1516,12 +1516,12 @@
     }
    ],
    "final": {
-    "berkas": "video/2026-12-03-konversi-katalog/final-v3.mp4",
-    "versi": "v3 (v1 arsip/v1, v2 arsip/v2)",
-    "md5": "b268770401ca7fa846327c0423f62d02",
-    "byte": 12162057,
+    "berkas": "video/2026-12-03-konversi-katalog/final-v4.mp4",
+    "versi": "v4 (teks hook diganti; v1-v3 di arsip)",
+    "md5": "3287e8c3ee2490ef2503b0f22cee621c",
+    "byte": 12223731,
     "durasi": 30.9,
-    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/bb6086d2b81beed7d8e4956be4e5e2453ce452d1/reels-04-des-konversi-katalog/final-v3.mp4",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/9d1a8e4887e02d6049697b849c7b567aed95e70a/reels-04-des-konversi-katalog/final-v4.mp4",
     "folder_media": "reels-04-des-konversi-katalog"
    },
    "vo": {
@@ -1539,6 +1539,7 @@
    "caption_tiktok": "video/2026-12-03-konversi-katalog/caption-tiktok-unggah.txt",
    "cek_kata": "cek-tulisan-manusia VO, caption IG, caption TikTok: KRITIS 0 (SARAN ritme saja)",
    "catatan_jujur": [
+    "v4 (Felix 3 Des: tulisan hook diganti): teks layar detik 0 jadi DARI 200 ORANG, CUMA 6 YANG PESAN (pilihan Felix); suara dan animasi sama dengan v3",
     "v3 (Felix 3 Des: hook kurang nyambung, tempo penjelasan lebih teratur): hook baru dipilih Felix 194 PERGI TANPA PESAN (200-6, turunan ledger); 97 titik orang keluar dari grid, 3 tinggal hijau",
     "MP3 SiYanto kedua dibuat (disetujui lewat pertanyaan hook); naskah v3 dipangkas jadi 8 baris, bahan di vo/v3/bahan-suara.txt; baris Simpan rumusnya hanya tampil di layar",
     "V4 LRA 2,0 gagal: suara sengaja rata (aturan 30 Nov)",
@@ -1596,7 +1597,7 @@
   {
    "agent": "A6",
    "tugas": "rombak Reels konversi-katalog v3 (hook 194 pergi, tempo teratur)",
-   "bukti": "video/2026-12-03-konversi-katalog/final-v3.mp4",
+   "bukti": "video/2026-12-03-konversi-katalog/final-v4.mp4",
    "status": "selesai"
   }
  ],
