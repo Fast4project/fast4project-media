@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-04T14:52:19+07:00",
+ "diperbarui": "2026-12-04T15:10:41+07:00",
  "jalan": "rombak 2026-12-04-burn-rate-vo selesai (siap-unggah), menunggu paket Jumat",
  "item": [
   {
@@ -1906,8 +1906,8 @@
    "seri": "S-D",
    "dokumen": "claude/rombak-2026-12-04-harga-di-menu.md",
    "referensi": "video/_referensi-gaya/savefromins.com Padahal cuma Pesan satu Kalimat... (cocok; ref4 tidak dipakai)",
-   "status": "mirip referensi (Felix 4 Des); belum diunggah",
-   "diperbarui": "2026-12-04T14:52:19+07:00",
+   "status": "siap-unggah, menunggu perintah Felix",
+   "diperbarui": "2026-12-04T15:10:41+07:00",
    "tahap": {
     "L1": "selesai: referensi cocok (hook chat, eskalasi, angka berjalan, payoff ditahan)",
     "L2": "selesai: video/2026-12-04-harga-di-menu/peta-referensi.md + qc/ref/",
@@ -2026,7 +2026,8 @@
     "Lafal belum didengar Felix"
    ],
    "mirip_referensi": "Felix 4 Des: Ya, mirip",
-   "pertanyaan": "Kalimat CTA follow lebih pendek dari kalimat wajib B18.30: terima apa adanya (Rekomendasi) / ganti (perlu suara baru). Unggah hanya setelah Felix mengetik unggah dan menjawab paket Sabtu (B30-A)."
+   "keputusan_cta": "Felix 4 Des: pakai apa adanya (pengecualian B18.30 untuk video ini)",
+   "pertanyaan": "Unggah harga-di-menu? Usul Sab 5 Des 12.00; pengecualian cek-format 10/11 (V4 LRA) perlu diterima."
   }
  ],
  "catatan": [
