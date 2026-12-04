@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-04T11:45:30+07:00",
+ "diperbarui": "2026-12-04T12:23:53+07:00",
  "jalan": "rombak 2026-12-04-burn-rate-vo selesai (siap-unggah), menunggu paket Jumat",
  "item": [
   {
@@ -1733,6 +1733,149 @@
     "Caption tidak diubah; cek-kata caption tidak dijalankan ulang di PC"
    ],
    "pertanyaan": null
+  },
+  {
+   "slug": "2026-12-04-burn-rate-v2",
+   "format": "reels",
+   "seri": "S-B",
+   "dokumen": "claude/rombak-2026-12-04-burn-rate-vo.md",
+   "referensi": "video/_referensi-gaya/ref4-objek-krem.mp4",
+   "status": "selesai-menunggu-felix",
+   "diperbarui": "2026-12-04T12:23:53+07:00",
+   "dari": "final-vo.mp4 (tidak ditimpa, tidak diunggah); adegan dibangun ulang di adegan-v2.html",
+   "tahap": {
+    "L1": {
+     "status": "selesai",
+     "bukti": "ref4-objek-krem.mp4 (5 dtk, bisu, 2 adegan)"
+    },
+    "L2": {
+     "status": "selesai",
+     "bukti": "video/2026-12-01-burn-rate/peta-referensi.md · qc/ref4/ref4-025.jpg (frame tiap 0,25 dtk dilihat)"
+    },
+    "L3": {
+     "status": "selesai",
+     "bukti": "peta-referensi.md tabel pasangan 9 bab -> 14 potongan; kata, angka, label, seri tetap"
+    },
+    "L4": {
+     "status": "selesai",
+     "bukti": "peta-referensi.md daftar jangan ulang 3 gagal + 3 berhasil"
+    },
+    "L5": {
+     "status": "selesai",
+     "bukti": "adegan-v2.html: objek 2D besar tiap bab, potongan <= 3,5 dtk, rumus tetap 23,3-34,3; objek 3D ref4 TIDAK BISA -> ilustrasi SVG 2D"
+    },
+    "L6": {
+     "status": "selesai",
+     "bukti": "peta-referensi.md tabel selisih · qc/banding-ref4-v2.jpg dilihat · 1 putaran perbaikan tata letak"
+    },
+    "L7": {
+     "status": "selesai",
+     "bukti": "final-v2.mp4 1080x1920 ter-push"
+    },
+    "L8": {
+     "status": "selesai",
+     "bukti": "vo/siyanto-burn-rate.mp3 dipakai apa adanya (tanpa regang/potong), campur-v2.py, sfx-cue-v2.csv"
+    }
+   },
+   "tabel_selisih": [
+    {
+     "ukuran": "potongan_per_10_dtk",
+     "ref": 4.0,
+     "lama": 1.7,
+     "baru": 4.1,
+     "target": "≈ ref"
+    },
+    {
+     "ukuran": "rata_durasi_adegan_dtk",
+     "ref": 2.5,
+     "lama": 5.7,
+     "baru": 2.4,
+     "target": "≤ 2,5"
+    },
+    {
+     "ukuran": "porsi_objek_utama",
+     "ref": "45-55%",
+     "lama": "kartu teks diam",
+     "baru": ">= 50% tiap bab",
+     "target": ">= 50%"
+    },
+    {
+     "ukuran": "jumlah_sfx",
+     "ref": 0,
+     "lama": 0,
+     "baru": 65,
+     "target": ">= 25"
+    },
+    {
+     "ukuran": "lufs",
+     "ref": -70.0,
+     "lama": -14.0,
+     "baru": -13.5,
+     "target": "-13,5 s.d. -14"
+    },
+    {
+     "ukuran": "true_peak_db",
+     "ref": null,
+     "lama": -2.3,
+     "baru": -3.9,
+     "target": "<= -1,5"
+    },
+    {
+     "ukuran": "detik_mati_persen",
+     "ref": 0,
+     "lama": 57,
+     "baru": 29,
+     "target": "<= 35"
+    },
+    {
+     "ukuran": "diam_terlama_dtk",
+     "ref": 0.1,
+     "lama": 1.8,
+     "baru": 0.9,
+     "target": "<= 1"
+    },
+    {
+     "ukuran": "retensi_gerbang",
+     "ref": "3/3",
+     "lama": "3/6",
+     "baru": "6/6",
+     "target": "6/6"
+    },
+    {
+     "ukuran": "cek_format",
+     "ref": null,
+     "lama": "10/11",
+     "baru": "10/11",
+     "target": "11/11"
+    }
+   ],
+   "final": {
+    "berkas": "video/2026-12-01-burn-rate/final-v2.mp4",
+    "md5": "24c156e4defb66ad3f858e99e0b105e5",
+    "byte": 11995414,
+    "durasi": 34.3,
+    "resolusi": "1080x1920",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/5cff4a9beeb9b9df1a86ac4c3d23e3b8ae90c8c8/reels-04-des-burn-rate/final-v2.mp4",
+    "folder_media": "reels-04-des-burn-rate"
+   },
+   "vo": {
+    "suara": "SiYanto erExAgyOw4s9G388S84z",
+    "mp3": "video/2026-12-01-burn-rate/vo/siyanto-burn-rate.mp3",
+    "pembuatan_baru": 0,
+    "regang_tempo": false
+   },
+   "musik": "beat-pelan buatan kode, profil 4 dtk selisih 1,7 LU",
+   "caption": "video/2026-12-01-burn-rate/caption.txt",
+   "caption_tiktok": "video/2026-12-01-burn-rate/caption-tiktok.txt",
+   "catatan_jujur": [
+    "cek-format V4 gagal: LRA 2,2 dari MP3 SiYanto yang rata; dua putaran campur tidak mengubahnya; suara tidak boleh diubah (L8)",
+    "G1 tenaga hook 1,00x: lolos minimum 0,80, di bawah target 1,10",
+    "cek-tabrakan: 1 temuan = coretan merah di kartu 'pokoknya cukup' (disengaja)",
+    "cek-posisi-tengah: titik berat 50-58%, peringatan tepi dari garis latar dan bilah progres",
+    "Objek 3D ref4 TIDAK BISA dibuat; diganti ilustrasi SVG 2D",
+    "final-vo tidak diunggah"
+   ],
+   "pertanyaan": "Mirip referensi? Unggah final-v2 menunggu jawaban Felix atas paket Jumat (B30-A)."
   }
  ],
  "catatan": [
@@ -1783,6 +1926,12 @@
    "agent": "A6",
    "tugas": "rombak Reels konversi-katalog v3 (hook 194 pergi, tempo teratur)",
    "bukti": "video/2026-12-03-konversi-katalog/final-v4.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "rombak Reels burn-rate v2 dari referensi ref4",
+   "bukti": "video/2026-12-01-burn-rate/final-v2.mp4",
    "status": "selesai"
   }
  ],
