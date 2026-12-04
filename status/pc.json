@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-04T13:11:29+07:00",
+ "diperbarui": "2026-12-04T14:52:19+07:00",
  "jalan": "rombak 2026-12-04-burn-rate-vo selesai (siap-unggah), menunggu paket Jumat",
  "item": [
   {
@@ -1906,8 +1906,8 @@
    "seri": "S-D",
    "dokumen": "claude/rombak-2026-12-04-harga-di-menu.md",
    "referensi": "video/_referensi-gaya/savefromins.com Padahal cuma Pesan satu Kalimat... (cocok; ref4 tidak dipakai)",
-   "status": "menunggu Felix",
-   "diperbarui": "2026-12-04T13:11:29+07:00",
+   "status": "mirip referensi (Felix 4 Des); belum diunggah",
+   "diperbarui": "2026-12-04T14:52:19+07:00",
    "tahap": {
     "L1": "selesai: referensi cocok (hook chat, eskalasi, angka berjalan, payoff ditahan)",
     "L2": "selesai: video/2026-12-04-harga-di-menu/peta-referensi.md + qc/ref/",
@@ -2025,7 +2025,8 @@
     "MP3 SiYanto sudah ada di vo/siyanto.mp3 (26,16 dtk, diunduh sesi PC 4 Des 11.48); tidak diunduh atau dibuat ulang di sesi ini",
     "Lafal belum didengar Felix"
    ],
-   "pertanyaan": "Mirip referensi? (Ya / Revisi). Diunggah hanya setelah Felix menjawab paket Sabtu (B30-A)."
+   "mirip_referensi": "Felix 4 Des: Ya, mirip",
+   "pertanyaan": "Kalimat CTA follow lebih pendek dari kalimat wajib B18.30: terima apa adanya (Rekomendasi) / ganti (perlu suara baru). Unggah hanya setelah Felix mengetik unggah dan menjawab paket Sabtu (B30-A)."
   }
  ],
  "catatan": [
