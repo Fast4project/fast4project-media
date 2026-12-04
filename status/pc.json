@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-04T12:27:56+07:00",
+ "diperbarui": "2026-12-04T12:35:36+07:00",
  "jalan": "rombak 2026-12-04-burn-rate-vo selesai (siap-unggah), menunggu paket Jumat",
  "item": [
   {
@@ -1740,8 +1740,8 @@
    "seri": "S-B",
    "dokumen": "claude/rombak-2026-12-04-burn-rate-vo.md",
    "referensi": "video/_referensi-gaya/ref4-objek-krem.mp4",
-   "status": "selesai-disetujui-belum-diunggah",
-   "diperbarui": "2026-12-04T12:27:56+07:00",
+   "status": "tayang",
+   "diperbarui": "2026-12-04T12:35:36+07:00",
    "dari": "final-vo.mp4 (tidak ditimpa, tidak diunggah); adegan dibangun ulang di adegan-v2.html",
    "tahap": {
     "L1": {
@@ -1876,7 +1876,29 @@
     "final-vo tidak diunggah"
    ],
    "felix": "4 Des: Mirip, lanjut",
-   "pertanyaan": "Unggah final-v2 menunggu kata unggah dari Felix (dan paket Jumat B30-A)."
+   "pertanyaan": null,
+   "tayang": {
+    "waktu_wib": "2026-12-04 12:33",
+    "instagram": {
+     "media_id": "18104988431545380",
+     "url": "https://www.instagram.com/reel/Dgg9h04shvF/"
+    },
+    "youtube": {
+     "video_id": "-bYz9j7f2EQ",
+     "url": "https://www.youtube.com/watch?v=-bYz9j7f2EQ"
+    },
+    "tiktok": {
+     "post_id": "7715317851426393365",
+     "url": "https://www.tiktok.com/@fast4project/video/7715317851426393365",
+     "catatan": "terkirim; Felix cek publik di aplikasi"
+    },
+    "vidiq_post_id": "83abef5c-6715-4e28-b3e2-fff0786fe523",
+    "perintah": "Felix 4 Des: Unggah semua",
+    "pengecualian_gerbang": "cek-format 10/11 (V4 LRA 2,2, suara MP3 rata)",
+    "variabel_uji": "arah hitung kali + istilah burn rate",
+    "hipotesis": "simpan >= 1,5% reach",
+    "cek_24_jam": "2026-12-05 12:33 WIB"
+   }
   }
  ],
  "catatan": [
@@ -1931,7 +1953,7 @@
   },
   {
    "agent": "A6",
-   "tugas": "rombak Reels burn-rate v2 dari referensi ref4",
+   "tugas": "rombak Reels burn-rate v2 dari referensi ref4 (tayang 12.33)",
    "bukti": "video/2026-12-01-burn-rate/final-v2.mp4",
    "status": "selesai"
   }
