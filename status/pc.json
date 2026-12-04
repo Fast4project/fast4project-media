@@ -1,6 +1,6 @@
 {
- "diperbarui": "2026-12-03T18:39:53+07:00",
- "jalan": "lanjut A1 rombak v3 carousel nilai-usaha Sab 28 Nov 16.00",
+ "diperbarui": "2026-12-04T11:45:30+07:00",
+ "jalan": "rombak 2026-12-04-burn-rate-vo selesai (siap-unggah), menunggu paket Jumat",
  "item": [
   {
    "antrian_id": "carousel-2026-11-28-nilai-usaha",
@@ -1570,6 +1570,169 @@
     "hipotesis": "skip 3 dtk < 46% dan simpan >= 1% reach dalam 24 jam",
     "cek_24_jam": "2026-12-04 18:36 WIB"
    }
+  },
+  {
+   "slug": "2026-12-04-burn-rate-vo",
+   "format": "reels",
+   "seri": "S-B",
+   "dokumen": "claude/rombak-2026-12-04-burn-rate-vo.md",
+   "status": "siap-unggah",
+   "diperbarui": "2026-12-04T11:45:30+07:00",
+   "dari": "dasar-cloud.mp4 (adegan-dasar.html tidak ditimpa); dirender ulang di adegan-vo.html dengan waktu adegan dari stempel kata VO",
+   "slot_usul": "Jum 4 Des 19.30 WIB",
+   "tahap": {
+    "L1": {
+     "nama": "unduh VO",
+     "status": "selesai",
+     "bukti": "video/2026-12-01-burn-rate/vo/siyanto-burn-rate.mp3 (riwayat ElevenLabs puimIEGfFPo9b5VJznea lewat API history, eleven_v4, 33,84 dtk, 559447 byte; tidak generate ulang)"
+    },
+    "L2": {
+     "nama": "stempel kata",
+     "status": "selesai",
+     "bukti": "video/2026-12-01-burn-rate/vo/stempel-kata.json (ElevenLabs scribe_v1; transkrip cocok dengan naskah-vo.txt, urutan CTA DANA sebelum Follow)"
+    },
+    "L3": {
+     "nama": "render ulang adegan",
+     "status": "selesai",
+     "bukti": "video/2026-12-01-burn-rate/adegan-vo.html + render-vo.py -> render/visual-vo.mp4; 8 bab: pertanyaan 0-3,6 · gampang 3,6-6,1 · bahan 6,1-11,1 · hitung 11,1-16,0 · slide dana 16,0-18,2 · burn rate 18,2-23,0 · menurutku 23,0-28,9 · DANA 28,9-31,9 · follow 31,9-34,3; jarum PANIK->TENANG bergerak tiap langkah hitung; tanpa setpts/tpad"
+    },
+    "L4": {
+     "nama": "campur",
+     "status": "selesai",
+     "bukti": "VO +4,8 dB linear (tanpa kompresi), musik _musik-hd/tenang.wav -32 LUFS (18 dB di bawah VO), limiter; hasil -14,0 LUFS, puncak -2,2 dBFS"
+    },
+    "L5": {
+     "nama": "subtitle",
+     "status": "selesai",
+     "bukti": "dari stempel kata, maks 5 kata per baris, putus di tanda baca; kotak di y 1440-1526 (di luar 20% bawah)"
+    },
+    "L6": {
+     "nama": "QC",
+     "status": "selesai",
+     "bukti": "video/2026-12-01-burn-rate/qc/lembar-final-vo.png (10 frame dilihat, putaran 2) · cek-format 10/11 · freezedetect 0 · ukur-retensi 3/6 · video/2026-12-01-burn-rate/final-vo-retensi.jpg"
+    },
+    "L7": {
+     "nama": "push media",
+     "status": "selesai",
+     "bukti": "Fast4project/fast4project-media/reels-04-des-burn-rate/: final-vo.mp4 (URL lolos), caption.txt + caption-tiktok.txt (byte sama persis dengan folder video)"
+    },
+    "L8": {
+     "nama": "unggah",
+     "status": "menunggu",
+     "hasil": "belum diunggah; menunggu jawaban Felix atas paket Jumat (B30-A)"
+    }
+   },
+   "tabel_selisih": [
+    {
+     "ukuran": "durasi_dtk",
+     "lama": 29.0,
+     "baru": 34.3,
+     "target": "28–36"
+    },
+    {
+     "ukuran": "suara",
+     "lama": "bisu (-91 dB)",
+     "baru": "VO SiYanto",
+     "target": "VO SiYanto"
+    },
+    {
+     "ukuran": "frame_beku_freezedetect",
+     "lama": 0,
+     "baru": 0,
+     "target": 0
+    },
+    {
+     "ukuran": "rata_gerak",
+     "lama": 0.6,
+     "baru": 0.7,
+     "target": null
+    },
+    {
+     "ukuran": "g2_diam_terlama_dtk",
+     "lama": 3.4,
+     "baru": 1.8,
+     "target": null
+    },
+    {
+     "ukuran": "g3_detik_mati_persen",
+     "lama": 72,
+     "baru": 57,
+     "target": "≤ 35"
+    },
+    {
+     "ukuran": "g1_tenaga_hook_x",
+     "lama": 1.04,
+     "baru": 0.92,
+     "target": "≥ 0,80"
+    },
+    {
+     "ukuran": "retensi_gerbang",
+     "lama": "3/6",
+     "baru": "3/6",
+     "target": "6/6"
+    },
+    {
+     "ukuran": "lufs",
+     "lama": null,
+     "baru": -14.0,
+     "target": "-14 ±1"
+    },
+    {
+     "ukuran": "true_peak_db",
+     "lama": null,
+     "baru": -2.2,
+     "target": "≤ -1,5"
+    },
+    {
+     "ukuran": "lra",
+     "lama": null,
+     "baru": 2.3,
+     "target": "≥ 3"
+    },
+    {
+     "ukuran": "cek_format",
+     "lama": null,
+     "baru": "10/11",
+     "target": "11/11"
+    },
+    {
+     "ukuran": "rata_rata_tonton_ig_dtk",
+     "lama": null,
+     "baru": null,
+     "target": "≥ 12"
+    }
+   ],
+   "final": {
+    "berkas": "video/2026-12-01-burn-rate/final-vo.mp4",
+    "md5": "18885f1b54d62ee9327492178df18218",
+    "byte": 8594591,
+    "durasi": 34.3,
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/bb437c894e53f3a7c2cb0c1020d911ee7837496a/reels-04-des-burn-rate/final-vo.mp4",
+    "folder_media": "reels-04-des-burn-rate",
+    "md5_dasar": "29f0c48d751210f54c68d295ae1f2ee1"
+   },
+   "vo": {
+    "suara": "SiYanto erExAgyOw4s9G388S84z",
+    "model": "eleven_v4",
+    "pembuatan": 1,
+    "history_item_id": "puimIEGfFPo9b5VJznea",
+    "mp3": "video/2026-12-01-burn-rate/vo/siyanto-burn-rate.mp3",
+    "byte": 559447,
+    "durasi": 33.84,
+    "didengar_felix": false
+   },
+   "musik": "_musik-hd/tenang.wav, -32 LUFS, fade masuk 0,8 dtk dan keluar 1,3 dtk",
+   "caption": "video/2026-12-01-burn-rate/caption.txt",
+   "caption_tiktok": "video/2026-12-01-burn-rate/caption-tiktok.txt",
+   "label_tampil": "usaha karangan untuk portofolio · angka ilustratif (bahan 6,4-11,1) + Mie Ayam Teras: usaha karangan · angka ilustratif (burn rate 21,6-23,0; DANA 31,0-31,9)",
+   "catatan_jujur": [
+    "V4 LRA 2,3 gagal: MP3 sumber sendiri LRA 2,3 (suara rata); tidak dipaksa, tidak generate ulang (arahan)",
+    "ukur-retensi 3/6 (G2, G3, G4 gagal) sama dengan dasar; detik mati turun 72% -> 57%, diam terlama 3,4 -> 1,8 dtk; adegan 11 dan 10,7 dtk (bahan+hitung, menurutku) > 4,5 dtk. Arahan hanya mengubah satu variabel (VO), jadi tidak dirombak lebih jauh",
+    "Adegan baru 'Menurutku': kartu ✓ BISA DIHITUNG ULANG (18 jt = 6 jt × 3) vs ✗ ANGKA BULAT TANPA ASAL (\"pokoknya cukup\") — teks layar baru, belum dilihat Felix",
+    "Stempel kata dari transkrip mesin (scribe), tidak ada salah baca angka; urutan VO: DANA lalu Follow, sesuai arahan",
+    "Caption tidak diubah; cek-kata caption tidak dijalankan ulang di PC"
+   ],
+   "pertanyaan": null
   }
  ],
  "catatan": [
