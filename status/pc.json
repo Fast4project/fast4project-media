@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-04T12:23:53+07:00",
+ "diperbarui": "2026-12-04T12:27:56+07:00",
  "jalan": "rombak 2026-12-04-burn-rate-vo selesai (siap-unggah), menunggu paket Jumat",
  "item": [
   {
@@ -1740,8 +1740,8 @@
    "seri": "S-B",
    "dokumen": "claude/rombak-2026-12-04-burn-rate-vo.md",
    "referensi": "video/_referensi-gaya/ref4-objek-krem.mp4",
-   "status": "selesai-menunggu-felix",
-   "diperbarui": "2026-12-04T12:23:53+07:00",
+   "status": "selesai-disetujui-belum-diunggah",
+   "diperbarui": "2026-12-04T12:27:56+07:00",
    "dari": "final-vo.mp4 (tidak ditimpa, tidak diunggah); adegan dibangun ulang di adegan-v2.html",
    "tahap": {
     "L1": {
@@ -1875,7 +1875,8 @@
     "Objek 3D ref4 TIDAK BISA dibuat; diganti ilustrasi SVG 2D",
     "final-vo tidak diunggah"
    ],
-   "pertanyaan": "Mirip referensi? Unggah final-v2 menunggu jawaban Felix atas paket Jumat (B30-A)."
+   "felix": "4 Des: Mirip, lanjut",
+   "pertanyaan": "Unggah final-v2 menunggu kata unggah dari Felix (dan paket Jumat B30-A)."
   }
  ],
  "catatan": [
