@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-07T12:09:39+07:00",
+ "diperbarui": "2026-12-07T14:15:09+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -2301,6 +2301,146 @@
     "vidiq_postId": "00c9960e-3d5a-4225-9df0-8883359712a8",
     "catatan": "Felix 7 Des: unggah semua. Caption TikTok 143 karakter (pilihan Felix). cek-format 10/11 (V4 LRA) diterima. TikTok completed = terkirim, cek publik di aplikasi."
    }
+  },
+  {
+   "slug": "2026-12-07-libur-seminggu",
+   "format": "reels",
+   "seri": "S-D",
+   "dokumen": "claude/produksi-2026-12-07-libur-seminggu.md",
+   "referensi": "video/2026-11-27-titik-impas/final-v3.mp4",
+   "status": "selesai-menunggu-felix",
+   "diperbarui": "2026-12-07T14:15:09+07:00",
+   "dari": "libur-seminggu-dasar.mp4 (tidak ditimpa); adegan dibangun ulang di adegan-v2.html",
+   "tahap": {
+    "L1": {
+     "status": "selesai",
+     "bukti": "titik-impas final-v3 (acuan gerak bahan-naik v3)"
+    },
+    "L2": {
+     "status": "selesai",
+     "bukti": "video/2026-12-07-libur-seminggu/peta-referensi.md"
+    },
+    "L3": {
+     "status": "selesai",
+     "bukti": "peta-referensi.md tabel pasangan; kata, angka, label, caption tidak diubah"
+    },
+    "L4": {
+     "status": "selesai",
+     "bukti": "frame 0 bergerak; potongan <= 3,5 dtk; atempo 1,08 DITOLAK (aturan permanen: tanpa regang tempo)"
+    },
+    "L5": {
+     "status": "selesai",
+     "bukti": "adegan-v2.html: kalender bergetar + coretan Minggu dicap berurutan, bab 2 tiga potongan, pengukur 25->29->35"
+    },
+    "L6": {
+     "status": "selesai",
+     "bukti": "campur-v2.py -13,5 LUFS, 59 SFX; qc/banding-titik-impas.jpg dilihat"
+    },
+    "L7": {
+     "status": "selesai",
+     "bukti": "final-v2.mp4 ter-push ke reels-08-des-libur-seminggu/"
+    }
+   },
+   "tabel_selisih": [
+    {
+     "ukuran": "durasi_dtk",
+     "ref": 33.6,
+     "dasar": 38.8,
+     "baru": 39.1,
+     "target": "30-36 (gagal, tanpa regang)"
+    },
+    {
+     "ukuran": "detik_mati_persen",
+     "ref": 29,
+     "dasar": 74,
+     "baru": 15,
+     "target": "<= 35"
+    },
+    {
+     "ukuran": "diam_terlama_dtk",
+     "ref": 0.0,
+     "dasar": 6.3,
+     "baru": 0.1,
+     "target": "<= 1"
+    },
+    {
+     "ukuran": "jumlah_sfx",
+     "ref": 34,
+     "dasar": 6,
+     "baru": 59,
+     "target": ">= 25"
+    },
+    {
+     "ukuran": "g1_tenaga_hook",
+     "ref": "1,08x",
+     "dasar": "0,13x",
+     "baru": "1,01x",
+     "target": ">= 0,80"
+    },
+    {
+     "ukuran": "retensi_gerbang",
+     "ref": "6/6",
+     "dasar": "1/6",
+     "baru": "6/6",
+     "target": "6/6"
+    },
+    {
+     "ukuran": "lufs",
+     "ref": null,
+     "dasar": null,
+     "baru": -13.5,
+     "target": "-13,5"
+    },
+    {
+     "ukuran": "true_peak_db",
+     "ref": -3.0,
+     "dasar": -31.7,
+     "baru": -3.3,
+     "target": "<= -1,5"
+    },
+    {
+     "ukuran": "cek_format",
+     "ref": null,
+     "dasar": null,
+     "baru": "9/11",
+     "target": "11/11"
+    },
+    {
+     "ukuran": "suara",
+     "ref": "SiYanto",
+     "dasar": "tidak ada",
+     "baru": "SiYanto",
+     "target": "SiYanto"
+    }
+   ],
+   "final": {
+    "berkas": "video/2026-12-07-libur-seminggu/final-v2.mp4",
+    "md5": "0d31eaea37d41f084f227add9b9d6c3d",
+    "byte": 15384980,
+    "durasi": 39.13,
+    "resolusi": "1080x1920",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/10e1add5b4e7ae8aaf0fde909bcb0b0ed1972036/reels-08-des-libur-seminggu/final-v2.mp4",
+    "folder_media": "reels-08-des-libur-seminggu"
+   },
+   "vo": {
+    "suara": "SiYanto erExAgyOw4s9G388S84z",
+    "mp3": "video/2026-12-07-libur-seminggu/vo/vo-penuh.mp3",
+    "pembuatan_baru": 0,
+    "regang_tempo": false
+   },
+   "musik": "beat-pelan, profil 4 dtk selisih 1,9 LU",
+   "caption": "video/2026-12-07-libur-seminggu/caption.txt",
+   "caption_tiktok": "video/2026-12-07-libur-seminggu/caption-tiktok.txt",
+   "catatan_jujur": [
+    "durasi 39,1 dtk > 36: atempo 1,08 dari arahan L4 ditolak karena aturan permanen melarang regang tempo; naskah dikunci (B12.2)",
+    "cek-format 9/11: F2 durasi dan V4 LRA 1,5 (MP3 SiYanto rata)",
+    "kalender = bulan 30 hari mulai Senin (libur Minggu 4 hari, Sabtu+Minggu 8 hari)",
+    "tanda tanya abu-abu sebelum angka dicap = hiasan; kata, angka, label tidak berubah",
+    "caption.txt dan caption-tiktok.txt tidak bisa di-push (hanya JPEG/MP4/MOV), ada di folder video",
+    "tidak diunggah"
+   ],
+   "felix": null,
+   "pertanyaan": "Mirip referensi? Unggah menunggu jawaban Felix"
   }
  ],
  "catatan": [
@@ -2375,6 +2515,12 @@
    "agent": "A6",
    "tugas": "rombak Reels bahan-naik dari referensi titik-impas",
    "bukti": "video/2026-12-06-bahan-naik/final-v3.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "rombak Reels libur-seminggu v2 dari referensi titik-impas (menunggu Felix)",
+   "bukti": "video/2026-12-07-libur-seminggu/final-v2.mp4",
    "status": "selesai"
   }
  ],
