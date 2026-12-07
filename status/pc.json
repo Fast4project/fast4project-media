@@ -2166,7 +2166,7 @@
    "format": "reels",
    "dokumen": "claude/produksi-2026-12-06-bahan-naik.md",
    "referensi": "reels-02-des-titik-impas/final-v3.mp4 (lokal video/2026-11-27-titik-impas/final-v3.mp4)",
-   "status": "siap dinilai Felix (Mirip referensi?), belum diunggah",
+   "status": "siap-unggah, menunggu perintah Felix",
    "diperbarui": "2026-12-07T11:24:42+07:00",
    "tahap": {
     "L1": "selesai: referensi titik-impas final-v3",
@@ -2291,8 +2291,8 @@
     "SFX 121 cue di mix (koin, deretan koin, stempel, batang); bisa terasa ramai, Felix menilai dengan telinga",
     "Lafal VO SiYanto belum didengar Felix; MP3 dari flow ElevenLabs cnq0Z3RIlWBCGKq4AGkM, tidak dibuat ulang"
    ],
-   "mirip_referensi": "menunggu Felix (putaran 1: hook, visual, cara menjelaskan kaku -> putaran 2 = final-v3)",
-   "pertanyaan": "Putaran 2 (final-v3). Mirip referensi? Usul tayang Sen 7 Des 12.00 atau Sel 8 Des 12.00; pengecualian cek-format 10/11 (V4 LRA)."
+   "mirip_referensi": "Felix 7 Des: Ya, mirip (final-v3, putaran 2)",
+   "pertanyaan": "Unggah bahan-naik final-v3? Usul Sen 7 Des 12.00 atau Sel 8 Des 12.00; pengecualian cek-format 10/11 (V4 LRA) perlu diterima."
   }
  ],
  "catatan": [
