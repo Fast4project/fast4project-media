@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-07T14:15:09+07:00",
+ "diperbarui": "2026-12-07T14:26:55+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -2308,8 +2308,8 @@
    "seri": "S-D",
    "dokumen": "claude/produksi-2026-12-07-libur-seminggu.md",
    "referensi": "video/2026-11-27-titik-impas/final-v3.mp4",
-   "status": "selesai-menunggu-felix",
-   "diperbarui": "2026-12-07T14:15:09+07:00",
+   "status": "siap-unggah-menunggu-perintah",
+   "diperbarui": "2026-12-07T14:26:55+07:00",
    "dari": "libur-seminggu-dasar.mp4 (tidak ditimpa); adegan dibangun ulang di adegan-v2.html",
    "tahap": {
     "L1": {
@@ -2439,8 +2439,8 @@
     "caption.txt dan caption-tiktok.txt tidak bisa di-push (hanya JPEG/MP4/MOV), ada di folder video",
     "tidak diunggah"
    ],
-   "felix": null,
-   "pertanyaan": "Mirip referensi? Unggah menunggu jawaban Felix"
+   "felix": "7 Des: Mirip, lanjut",
+   "pertanyaan": "Unggah semua (IG, TikTok, YouTube Shorts)? Menunggu kata unggah dari Felix"
   }
  ],
  "catatan": [
