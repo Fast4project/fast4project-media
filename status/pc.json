@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-07T11:14:06+07:00",
+ "diperbarui": "2026-12-07T11:24:42+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -2167,15 +2167,15 @@
    "dokumen": "claude/produksi-2026-12-06-bahan-naik.md",
    "referensi": "reels-02-des-titik-impas/final-v3.mp4 (lokal video/2026-11-27-titik-impas/final-v3.mp4)",
    "status": "siap dinilai Felix (Mirip referensi?), belum diunggah",
-   "diperbarui": "2026-12-07T11:14:06+07:00",
+   "diperbarui": "2026-12-07T11:24:42+07:00",
    "tahap": {
     "L1": "selesai: referensi titik-impas final-v3",
     "L2": "selesai: video/2026-12-06-bahan-naik/peta-referensi.md (referensi + dasar diukur)",
     "L3": "selesai: 7 bab dipasangkan ke stempel kata VO",
     "L4": "selesai: pelajaran-agent6 (frame 0 bergerak, istilah 11,4 dtk, durasi 34,0)",
-    "L5": "selesai: video/2026-12-06-bahan-naik/adegan-v2.html, tabrakan BERSIH 341 titik",
-    "L6": "selesai: VO SiYanto + beat-pelan, -13,5 LUFS, profil 4 dtk 1,6 LU",
-    "L7": "selesai: final-v2.mp4 + caption.txt + caption-tiktok.txt di reels-07-des-bahan-naik/"
+    "L5": "selesai: video/2026-12-06-bahan-naik/adegan-v3.html (putaran 2), tabrakan BERSIH 341 titik",
+    "L6": "selesai: VO SiYanto + beat-pelan, -13,4 LUFS, profil 4 dtk 2,0 LU",
+    "L7": "selesai: final-v3.mp4 + caption.txt + caption-tiktok.txt di reels-07-des-bahan-naik/"
    },
    "tabel_selisih": [
     {
@@ -2189,14 +2189,14 @@
      "ukuran": "Isi layar rata-rata %",
      "ref": 54.2,
      "dasar": 57.4,
-     "hasil": 50.7,
+     "hasil": 53.7,
      "target": "45–60"
     },
     {
      "ukuran": "Perubahan besar per 10 dtk",
      "ref": 9.8,
      "dasar": 4.2,
-     "hasil": 17.6,
+     "hasil": 16.8,
      "target": "≥ ref"
     },
     {
@@ -2210,28 +2210,28 @@
      "ukuran": "Detik mati %",
      "ref": 29,
      "dasar": 68,
-     "hasil": 18,
+     "hasil": 21,
      "target": "≤ 35"
     },
     {
      "ukuran": "SFX (cue)",
      "ref": 34,
      "dasar": 21,
-     "hasil": 68,
+     "hasil": 121,
      "target": "≥ 25"
     },
     {
      "ukuran": "Tenaga hook G1 (x)",
      "ref": 1.08,
      "dasar": 0.45,
-     "hasil": 1.42,
+     "hasil": 2.0,
      "target": "≥ 0,8"
     },
     {
      "ukuran": "LUFS",
      "ref": -13.9,
      "dasar": -15.0,
-     "hasil": -13.5,
+     "hasil": -13.4,
      "target": "−13,5 ± 0,5"
     },
     {
@@ -2245,7 +2245,7 @@
      "ukuran": "LRA (LU)",
      "ref": 3.3,
      "dasar": 1.0,
-     "hasil": 1.9,
+     "hasil": 1.8,
      "target": "≥ 3 (cek-format V4)"
     },
     {
@@ -2271,29 +2271,28 @@
     }
    ],
    "final": {
-    "berkas": "video/2026-12-06-bahan-naik/final-v2.mp4",
-    "md5": "32ca02b926344390fc1fd4f853f4d82d",
-    "byte": 18424862,
+    "berkas": "video/2026-12-06-bahan-naik/final-v3.mp4",
+    "md5": "99c4eb1f8f40e62932cdbdb7b6cf585f",
+    "byte": 19453451,
     "durasi": 34.0,
-    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/3d2dea49c74186b0ef7cd535ab05f503a58ecf33/reels-07-des-bahan-naik/final-v2.mp4",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/e29b5a7f3ecb281569457cb05638515c2acbfca5/reels-07-des-bahan-naik/final-v3.mp4",
     "folder_media": "reels-07-des-bahan-naik"
    },
-   "sfx": 68,
+   "sfx": 121,
    "caption": "video/2026-12-06-bahan-naik/caption.txt",
    "caption_tiktok": "video/2026-12-06-bahan-naik/caption-tiktok.txt",
    "cek_kata": "cek-tulisan-manusia VO, caption IG, caption TikTok: KRITIS 0 (SARAN ritme saja)",
    "catatan_jujur": [
-    "cek-format 10/11: V4 LRA 1,9 (< 3). VO SiYanto tidak dikompres atau diregang; sama dengan Reels sejak 2 Des (harga-di-menu 10/11 V4 diterima Felix)",
-    "Profil 4 dtk: selisih 1,6 LU (≤ 2) setelah musik ekor dinaikkan sesudah kata terakhir VO",
-    "Satu putaran perbaikan teknis: G1 0,67x -> 1,42x (jarum, mangkuk, sinar bab 1 lebih bergerak); tabrakan 13 -> 0 (baris bab 3/4 dirapatkan, kartu memanjang lebih awal)",
-    "Awal bab diambil dari stempel kata VO lokal (faster-whisper): bab 7 mulai 29,41 dtk, bukan 29,55 (kata 'Bahan' terdengar di 29,44)",
-    "Judul bab 3 dan 6 muncul serentak kata VO, jadi pita judul kosong 7,35-10,1 dtk dan 23,5-24,8 dtk; kartu bergerak di bawahnya",
-    "Teks layar, chip, label karangan, caption = versi dasar persis (dibaca dari frame dasar); tidak ada kata baru di layar",
-    "MP3 vo/vo-penuh.mp3 diunduh dari flow ElevenLabs cnq0Z3RIlWBCGKq4AGkM (33,39 dtk); tidak dibuat ulang. Lafal belum didengar Felix",
-    "cek-posisi-tengah: titik berat 49-53% lolos; PERINGATAN tepi dari latar sinar (sama dengan Reels sebelumnya)"
+    "Putaran 2 (Felix 7 Des: hook kurang, visual dan cara menjelaskan masih kaku). Kata VO, teks layar, chip, label, caption tidak berubah; final-v2.mp4 tetap ada di repo, tidak ditimpa",
+    "Hook: stempel 'bahan +2rb' menghantam mangkuk di kata 'dua', layar berkedip merah + getar kamera, jarum anjlok ke RUGI dengan pantulan, panah harga naik, mangkuk bergoyang sejak frame 0; G1 0,67x(v1 awal) -> 1,42x(v2) -> 2,00x(v3)",
+    "Cara menjelaskan: bab 2 tiga koin biaya jatuh ke toples sampai penuh (6 jt); bab 3 satu deretan 15 koin (7 abu bahan, 8 kuning sisa) lalu 8 koin kuning terbang ke toples dan 30 porsi menghitung; bab 4 dua koin kuning berubah abu (7 dicoret 9), toples yang sama turun ke 75% = tidak cukup; bab 5 kalender 25 kotak terisi '40'; bab 6 batang 30, lalu 10 porsi tambahan bergaris jatuh ke batang 40",
+    "Judul tiap bab tampil di awal bab (tidak lagi kosong menunggu kata VO), kata merah menyala serentak VO",
+    "cek-format 10/11: V4 LRA 1,8 (< 3), VO tidak dikompres; profil 4 dtk selisih 2,0 LU (tepat di batas)",
+    "SFX 121 cue di mix (koin, deretan koin, stempel, batang); bisa terasa ramai, Felix menilai dengan telinga",
+    "Lafal VO SiYanto belum didengar Felix; MP3 dari flow ElevenLabs cnq0Z3RIlWBCGKq4AGkM, tidak dibuat ulang"
    ],
-   "mirip_referensi": "menunggu Felix",
-   "pertanyaan": "Mirip referensi? Usul tayang Sen 7 Des 12.00 atau Sel 8 Des 12.00; pengecualian cek-format 10/11 (V4 LRA)."
+   "mirip_referensi": "menunggu Felix (putaran 1: hook, visual, cara menjelaskan kaku -> putaran 2 = final-v3)",
+   "pertanyaan": "Putaran 2 (final-v3). Mirip referensi? Usul tayang Sen 7 Des 12.00 atau Sel 8 Des 12.00; pengecualian cek-format 10/11 (V4 LRA)."
   }
  ],
  "catatan": [
@@ -2362,6 +2361,12 @@
    "agent": "A6",
    "tugas": "rombak Reels bahan-naik dari referensi titik-impas",
    "bukti": "video/2026-12-06-bahan-naik/final-v2.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "rombak Reels bahan-naik dari referensi titik-impas",
+   "bukti": "video/2026-12-06-bahan-naik/final-v3.mp4",
    "status": "selesai"
   }
  ],
