@@ -1,6 +1,6 @@
 {
- "diperbarui": "2026-12-06T10:21:57+07:00",
- "jalan": "rombak 2026-12-04-burn-rate-vo selesai (siap-unggah), menunggu paket Jumat",
+ "diperbarui": "2026-12-07T11:14:06+07:00",
+ "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
    "antrian_id": "carousel-2026-11-28-nilai-usaha",
@@ -2028,6 +2028,272 @@
    "mirip_referensi": "Felix 4 Des: Ya, mirip",
    "keputusan_cta": "Felix 4 Des: pakai apa adanya (pengecualian B18.30 untuk video ini)",
    "pertanyaan": "Unggah harga-di-menu? Usul Sab 5 Des 12.00; pengecualian cek-format 10/11 (V4 LRA) perlu diterima."
+  },
+  {
+   "slug": "paket-launch",
+   "format": "paket",
+   "dokumen": "claude/perintah-claude-code-launch.md",
+   "referensi": "carousel Roti Kukus Mekar (nilai-usaha rombak-v4) dominan; thumbnail arah 1 build-up-master-deck-umum; dek Geprek Lumbung v3. FavStash: tidak terbaca",
+   "status": "selesai",
+   "diperbarui": "2026-12-05T17:50:32+07:00",
+   "visual": "V3-B bata krem + label pil (pilihan Felix 5 Des), 1:1",
+   "copy": "hook 'MENU TERCECER JADI RAPI' (Felix); thumbnail 'MENU ATAU PROFIL, RAPI 1 HARI' (Manager atas arahan Felix) · ajakan 'DM materimu, dapat 3 temuan gratis.' (Felix 5 Des)",
+   "tahap": {
+    "L1": "selesai: peta-referensi.md (Kartu Karakter + tabel selisih)",
+    "L2": "selesai: katalog Geprek v1 disusun (berkas lama tidak ada; pilihan Felix) deck/contoh-geprek-lumbung/katalog-v1/",
+    "L3": "selesai: copy 4 lapisan skill, cek-tulisan KRITIS 0",
+    "L4": "selesai: bangun.py, QC visual 3 putaran"
+   },
+   "qc": {
+    "thumbnail.png": "tata letak 0 · cek-tabrakan-teks 0 · 270 px terbaca · tanpa harga · ukuran Lynk.id belum terverifikasi (1080x1080)",
+    "harga.png": "tata letak 0 · cek-tabrakan-teks 0 · Rp295.000 · kontras 7,08:1",
+    "carousel-01..04.png": "tata letak 0 · cek-tabrakan-teks 0 · hook 270 px terbaca · tanpa harga · label karangan di slide mockup · kontras terendah 4,9:1",
+    "caption.txt": "cek-tulisan-manusia KRITIS 0",
+    "ukuran": "thumbnail, harga, carousel 1:1 2160x2160 · tata letak dan tabrakan 0"
+   },
+   "bukti": "paket/materi-tampil-usaha/launch/lembar-banding.png",
+   "rekap": "paket/materi-tampil-usaha/launch/rekap-proses.md",
+   "belum": [
+    "/perbagus-desain-carousel tidak dijalankan (skill Canva; keluaran kode PNG)",
+    "frame video/_referensi-gaya tidak diambil",
+    "format file lain [diisi Felix]"
+   ],
+   "felix": "Mirip referensi: Ya (Felix 5 Des, versi bata krem 1:1)",
+   "deskripsi": "paket/materi-tampil-usaha/launch/deskripsi-lynkid.txt (cek-tulisan KRITIS 0; menunggu tautan chat dari Felix); v2 lebih simpel: deskripsi-lynkid-v2.txt; v2 + emoji penjelas: deskripsi-lynkid-v2-emoji.txt (KRITIS 0)",
+   "lynkid": "6 Des: produk dibuat di Lynk.id atas perintah Felix (judul, deskripsi v2-emoji, harga, gambar thumbnail, layout Grid, platform Other ke Instagram): lynk.id/fast4project/ron7oj73y306"
+  },
+  {
+   "slug": "paket-scale",
+   "format": "paket",
+   "dokumen": "claude/perintah-claude-code-scale.md",
+   "referensi": "carousel Roti Kukus Mekar (nilai-usaha rombak-v4) dominan; paket Launch; dek Geprek Lumbung v3. FavStash: tidak terbaca",
+   "status": "selesai",
+   "diperbarui": "2026-12-05T17:50:32+07:00",
+   "visual": "P3 navy emas + label pil (pilihan Felix 5 Des, Scale saja; Launch tetap P2)",
+   "copy": "hook 'PROFIL KOSONG, MENU BERANTAKAN?' (Felix), juga di thumbnail · ajakan 'DM materimu, dapat 3 temuan gratis.' (Felix 5 Des)",
+   "tahap": {
+    "L1": "selesai: peta-referensi.md",
+    "L2": "selesai: profil usaha 2 halaman disusun (pilihan Felix) deck/contoh-geprek-lumbung/profil-v1/",
+    "L3": "selesai: copy 4 lapisan skill, cek-tulisan KRITIS 0",
+    "L4": "selesai: bangun.py, /perbagus-desain-carousel diterapkan di kode, QC 2 putaran"
+   },
+   "qc": {
+    "thumbnail.png": "tabrakan 0 · 270 px terbaca · tanpa harga · ukuran Lynk.id belum terverifikasi (1080x1080)",
+    "harga.png": "tabrakan 0 · Rp495.000 · penanda disarankan",
+    "carousel-01..05.png": "tabrakan 0 · tanpa harga · label karangan · kontras warna terendah 5,7:1",
+    "caption.txt": "cek-tulisan-manusia KRITIS 0",
+    "ukuran": "thumbnail, harga, carousel 1:1 2160x2160 · tata letak dan tabrakan 0"
+   },
+   "bukti": "paket/materi-tampil-usaha/scale/lembar-banding.png",
+   "rekap": "paket/materi-tampil-usaha/scale/rekap-proses.md",
+   "belum": [
+    "format file lain [diisi Felix]",
+    "frame video/_referensi-gaya tidak diambil"
+   ],
+   "felix": "Mirip referensi: Ya (Felix 5 Des, versi navy emas 1:1)",
+   "deskripsi": "paket/materi-tampil-usaha/scale/deskripsi-lynkid.txt (cek-tulisan KRITIS 0; menunggu tautan chat dari Felix); v2 lebih simpel: deskripsi-lynkid-v2.txt; v2 + emoji penjelas: deskripsi-lynkid-v2-emoji.txt (KRITIS 0)",
+   "lynkid": "6 Des: produk dibuat di Lynk.id atas perintah Felix (judul, deskripsi v2-emoji, harga, gambar thumbnail, layout Grid, platform Other ke Instagram): lynk.id/fast4project/r0lk0r0pg030"
+  },
+  {
+   "slug": "paket-showcase",
+   "format": "paket",
+   "dokumen": "claude/perintah-claude-code-showcase.md",
+   "referensi": "carousel Roti Kukus Mekar (nilai-usaha rombak-v4) dominan; paket Launch dan Scale pendukung. FavStash: tidak terbaca",
+   "status": "selesai",
+   "diperbarui": "2026-12-05T18:01:16+07:00",
+   "visual": "V3-C ungu (pilihan Felix 5 Des), 1:1",
+   "copy": "judul 'DARI MENU SAMPAI HALAMAN WEB' (Felix); halaman web = desain saja, belum online (Felix); ajakan 'DM materimu, dapat 3 temuan gratis.'",
+   "tahap": {
+    "L1": "selesai: peta-referensi.md",
+    "L2": "selesai: desain halaman web disusun (pilihan Felix) deck/contoh-geprek-lumbung/landing-v1/",
+    "L3": "selesai: copy 4 lapisan skill, cek-tulisan KRITIS 0",
+    "L4": "selesai: bangun.py, QC visual"
+   },
+   "qc": {
+    "thumbnail.png": "tata letak 0, tabrakan 0, 270 px terbaca, tanpa harga, ukuran Lynk.id belum terverifikasi (1080x1080)",
+    "harga.png": "tata letak 0, tabrakan 0, Rp795.000",
+    "carousel-01..05.png": "tata letak 0, tabrakan 0, tanpa harga, label karangan di slide mockup, kontras warna terendah 5,7:1",
+    "caption.txt": "cek-tulisan-manusia KRITIS 0",
+    "lembar-banding.png": "dilihat",
+    "ukuran": "gambar 1:1 2160x2160"
+   },
+   "bukti": "paket/materi-tampil-usaha/showcase/lembar-banding.png",
+   "rekap": "paket/materi-tampil-usaha/showcase/rekap-proses.md",
+   "belum": [
+    "format file lain [diisi Felix]",
+    "frame video/_referensi-gaya tidak diambil",
+    "ukuran thumbnail Lynk.id belum terverifikasi"
+   ],
+   "felix": "Mirip referensi: Ya",
+   "deskripsi": "paket/materi-tampil-usaha/showcase/deskripsi-lynkid.txt (cek-tulisan KRITIS 0; menunggu tautan chat dari Felix); v2 lebih simpel: deskripsi-lynkid-v2.txt; v2 + emoji penjelas: deskripsi-lynkid-v2-emoji.txt (KRITIS 0)",
+   "catatan_warna": "6 Des: warna Showcase final hitam + hijau pistachio lembut (pilihan Felix); ungu di arsip-ungu/; tata letak 0 temuan; menunggu penilaian Felix",
+   "lynkid": "6 Des: produk dibuat di Lynk.id atas perintah Felix (judul, deskripsi v2-emoji, harga, gambar thumbnail, layout Grid, platform Other ke Instagram): lynk.id/fast4project/kpd0pep3nx05"
+  },
+  {
+   "slug": "paket-pro",
+   "format": "paket",
+   "dokumen": "claude/perintah-claude-code-pro.md",
+   "referensi": "carousel Roti Kukus Mekar (nilai-usaha rombak-v4) dominan; paket Launch, Scale, Showcase pendukung. FavStash: tidak terbaca",
+   "status": "selesai",
+   "diperbarui": "2026-12-06T10:35:22+07:00",
+   "visual": "anggur + rose gold (pilihan Felix 6 Des, ganti dari hijau laut P2), 1:1; bukan palet P1-P5",
+   "copy": "judul 'TAMPILAN CABANGMU BEDA-BEDA?' (Felix); tanpa harga, tanpa kata Pro; ajakan 'DM materimu, dapat 3 temuan gratis.'",
+   "tahap": {
+    "L1": "selesai: peta-referensi.md",
+    "L2": "selesai: contoh cabang usaha karangan deck/contoh-roti-gandeng-pagi/cabang-v1/",
+    "L3": "selesai: copy 4 lapisan skill, cek-tulisan KRITIS 0",
+    "L4": "selesai: bangun.py, QC visual"
+   },
+   "qc": {
+    "thumbnail.png": "tata letak 0, 270 px terbaca, tanpa harga, ukuran Lynk.id belum terverifikasi (1080x1080)",
+    "carousel-01..05.png": "tata letak 0, tanpa harga, label karangan di slide mockup",
+    "kartu harga dan caption": "tidak dibuat, sesuai arahan Pro",
+    "lembar-banding.png": "dilihat",
+    "ukuran": "gambar 1:1 2160x2160"
+   },
+   "bukti": "paket/materi-tampil-usaha/pro/lembar-banding.png",
+   "rekap": "paket/materi-tampil-usaha/pro/rekap-proses.md",
+   "belum": [
+    "format file lain [diisi Felix]",
+    "frame video/_referensi-gaya tidak diambil",
+    "ukuran thumbnail Lynk.id belum terverifikasi"
+   ],
+   "felix": "Mirip referensi: Ya",
+   "lama": "5 hari (ditetapkan Felix 6 Des; belum ada di gambar)"
+  },
+  {
+   "slug": "2026-12-06-bahan-naik",
+   "format": "reels",
+   "dokumen": "claude/produksi-2026-12-06-bahan-naik.md",
+   "referensi": "reels-02-des-titik-impas/final-v3.mp4 (lokal video/2026-11-27-titik-impas/final-v3.mp4)",
+   "status": "siap dinilai Felix (Mirip referensi?), belum diunggah",
+   "diperbarui": "2026-12-07T11:14:06+07:00",
+   "tahap": {
+    "L1": "selesai: referensi titik-impas final-v3",
+    "L2": "selesai: video/2026-12-06-bahan-naik/peta-referensi.md (referensi + dasar diukur)",
+    "L3": "selesai: 7 bab dipasangkan ke stempel kata VO",
+    "L4": "selesai: pelajaran-agent6 (frame 0 bergerak, istilah 11,4 dtk, durasi 34,0)",
+    "L5": "selesai: video/2026-12-06-bahan-naik/adegan-v2.html, tabrakan BERSIH 341 titik",
+    "L6": "selesai: VO SiYanto + beat-pelan, -13,5 LUFS, profil 4 dtk 1,6 LU",
+    "L7": "selesai: final-v2.mp4 + caption.txt + caption-tiktok.txt di reels-07-des-bahan-naik/"
+   },
+   "tabel_selisih": [
+    {
+     "ukuran": "Durasi (dtk)",
+     "ref": 33.67,
+     "dasar": 33.67,
+     "hasil": 34.0,
+     "target": "30–34"
+    },
+    {
+     "ukuran": "Isi layar rata-rata %",
+     "ref": 54.2,
+     "dasar": 57.4,
+     "hasil": 50.7,
+     "target": "45–60"
+    },
+    {
+     "ukuran": "Perubahan besar per 10 dtk",
+     "ref": 9.8,
+     "dasar": 4.2,
+     "hasil": 17.6,
+     "target": "≥ ref"
+    },
+    {
+     "ukuran": "Diam terlama (dtk)",
+     "ref": 0.0,
+     "dasar": 2.2,
+     "hasil": 0.5,
+     "target": "≤ 1"
+    },
+    {
+     "ukuran": "Detik mati %",
+     "ref": 29,
+     "dasar": 68,
+     "hasil": 18,
+     "target": "≤ 35"
+    },
+    {
+     "ukuran": "SFX (cue)",
+     "ref": 34,
+     "dasar": 21,
+     "hasil": 68,
+     "target": "≥ 25"
+    },
+    {
+     "ukuran": "Tenaga hook G1 (x)",
+     "ref": 1.08,
+     "dasar": 0.45,
+     "hasil": 1.42,
+     "target": "≥ 0,8"
+    },
+    {
+     "ukuran": "LUFS",
+     "ref": -13.9,
+     "dasar": -15.0,
+     "hasil": -13.5,
+     "target": "−13,5 ± 0,5"
+    },
+    {
+     "ukuran": "True peak (dBFS)",
+     "ref": -3.0,
+     "dasar": -1.3,
+     "hasil": -1.9,
+     "target": "≤ −1,5"
+    },
+    {
+     "ukuran": "LRA (LU)",
+     "ref": 3.3,
+     "dasar": 1.0,
+     "hasil": 1.9,
+     "target": "≥ 3 (cek-format V4)"
+    },
+    {
+     "ukuran": "ukur-retensi",
+     "ref": "6/6",
+     "dasar": "2/6",
+     "hasil": "6/6",
+     "target": "6/6"
+    },
+    {
+     "ukuran": "cek-format",
+     "ref": "11/11",
+     "dasar": "10/11",
+     "hasil": "10/11",
+     "target": "11/11"
+    },
+    {
+     "ukuran": "Suara",
+     "ref": "SiYanto + beat-pelan",
+     "dasar": "tidak ada VO",
+     "hasil": "SiYanto + beat-pelan",
+     "target": "SiYanto"
+    }
+   ],
+   "final": {
+    "berkas": "video/2026-12-06-bahan-naik/final-v2.mp4",
+    "md5": "32ca02b926344390fc1fd4f853f4d82d",
+    "byte": 18424862,
+    "durasi": 34.0,
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/3d2dea49c74186b0ef7cd535ab05f503a58ecf33/reels-07-des-bahan-naik/final-v2.mp4",
+    "folder_media": "reels-07-des-bahan-naik"
+   },
+   "sfx": 68,
+   "caption": "video/2026-12-06-bahan-naik/caption.txt",
+   "caption_tiktok": "video/2026-12-06-bahan-naik/caption-tiktok.txt",
+   "cek_kata": "cek-tulisan-manusia VO, caption IG, caption TikTok: KRITIS 0 (SARAN ritme saja)",
+   "catatan_jujur": [
+    "cek-format 10/11: V4 LRA 1,9 (< 3). VO SiYanto tidak dikompres atau diregang; sama dengan Reels sejak 2 Des (harga-di-menu 10/11 V4 diterima Felix)",
+    "Profil 4 dtk: selisih 1,6 LU (≤ 2) setelah musik ekor dinaikkan sesudah kata terakhir VO",
+    "Satu putaran perbaikan teknis: G1 0,67x -> 1,42x (jarum, mangkuk, sinar bab 1 lebih bergerak); tabrakan 13 -> 0 (baris bab 3/4 dirapatkan, kartu memanjang lebih awal)",
+    "Awal bab diambil dari stempel kata VO lokal (faster-whisper): bab 7 mulai 29,41 dtk, bukan 29,55 (kata 'Bahan' terdengar di 29,44)",
+    "Judul bab 3 dan 6 muncul serentak kata VO, jadi pita judul kosong 7,35-10,1 dtk dan 23,5-24,8 dtk; kartu bergerak di bawahnya",
+    "Teks layar, chip, label karangan, caption = versi dasar persis (dibaca dari frame dasar); tidak ada kata baru di layar",
+    "MP3 vo/vo-penuh.mp3 diunduh dari flow ElevenLabs cnq0Z3RIlWBCGKq4AGkM (33,39 dtk); tidak dibuat ulang. Lafal belum didengar Felix",
+    "cek-posisi-tengah: titik berat 49-53% lolos; PERINGATAN tepi dari latar sinar (sama dengan Reels sebelumnya)"
+   ],
+   "mirip_referensi": "menunggu Felix",
+   "pertanyaan": "Mirip referensi? Usul tayang Sen 7 Des 12.00 atau Sel 8 Des 12.00; pengecualian cek-format 10/11 (V4 LRA)."
   }
  ],
  "catatan": [
@@ -2091,8 +2357,13 @@
    "tugas": "rombak Reels harga-di-menu dari referensi",
    "bukti": "video/2026-12-04-harga-di-menu/final-v2.mp4",
    "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "rombak Reels bahan-naik dari referensi titik-impas",
+   "bukti": "video/2026-12-06-bahan-naik/final-v2.mp4",
+   "status": "selesai"
   }
  ],
- "perangkat": "pc",
- "klaim": []
+ "perangkat": "pc"
 }
