@@ -2308,7 +2308,7 @@
    "seri": "S-D",
    "dokumen": "claude/produksi-2026-12-07-libur-seminggu.md",
    "referensi": "video/2026-11-27-titik-impas/final-v3.mp4",
-   "status": "siap-unggah-menunggu-perintah",
+   "status": "tayang",
    "diperbarui": "2026-12-07T14:26:55+07:00",
    "dari": "libur-seminggu-dasar.mp4 (tidak ditimpa); adegan dibangun ulang di adegan-v2.html",
    "tahap": {
@@ -2439,8 +2439,29 @@
     "caption.txt dan caption-tiktok.txt tidak bisa di-push (hanya JPEG/MP4/MOV), ada di folder video",
     "tidak diunggah"
    ],
-   "felix": "7 Des: Mirip, lanjut",
-   "pertanyaan": "Unggah semua (IG, TikTok, YouTube Shorts)? Menunggu kata unggah dari Felix"
+   "felix": "7 Des: Mirip, lanjut; unggah semua",
+   "pertanyaan": null,
+   "tayang": {
+    "waktu_wib": "2026-12-07 14:30",
+    "instagram": {
+     "media_id": "18193309045417784"
+    },
+    "youtube": {
+     "video_id": "-lA2-iDVKJE",
+     "url": "https://www.youtube.com/watch?v=-lA2-iDVKJE"
+    },
+    "tiktok": {
+     "post_id": "7716461024949456146",
+     "url": "https://www.tiktok.com/@fast4project/video/7716461024949456146",
+     "catatan": "terkirim; Felix cek publik di aplikasi"
+    },
+    "vidiq_post_id": "44ba5f21-693b-4c3d-86cf-ff35df345cd4",
+    "perintah": "Felix 7 Des: unggah semua",
+    "pengecualian_gerbang": "cek-format 9/11 (durasi 39,1 dtk, LRA 1,5); Felix diberi tahu sebelum perintah",
+    "variabel_uji": "hari buka (25/29/35 porsi)",
+    "hipotesis": "pertanyaan jawab-dari-ingatan memancing komentar > 0",
+    "cek_24_jam": "besok jam sama"
+   }
   }
  ],
  "catatan": [
