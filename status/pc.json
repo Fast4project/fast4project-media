@@ -2469,7 +2469,7 @@
    "seri": "S-D",
    "dokumen": "claude/produksi-2026-12-08-tambah-karyawan.md",
    "referensi": "video/2026-12-06-bahan-naik/final-v3.mp4",
-   "status": "selesai-menunggu-felix",
+   "status": "tayang",
    "diperbarui": "2026-12-08T12:08:50+07:00",
    "dari": "tambah-karyawan-dasar.mp4 (tidak ditimpa); adegan dibangun ulang di adegan-v2.html",
    "tahap": {
@@ -2604,8 +2604,13 @@
     "caption.txt dan caption-tiktok.txt baris pertama disesuaikan dengan hook baru",
     "tidak diunggah"
    ],
-   "felix": null,
-   "pertanyaan": "Mirip referensi? Unggah menunggu jawaban Felix"
+   "felix": "Pas, unggah semua (8 Des 2026)",
+   "pertanyaan": null,
+   "tayang": {
+    "instagram": "18352246879267548",
+    "youtube": "https://www.youtube.com/watch?v=1gt_aJ0MqE0",
+    "tiktok": "https://www.tiktok.com/@fast4project/video/7716799209764146439"
+   }
   }
  ],
  "catatan": [
