@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-08T15:29:57+07:00",
+ "diperbarui": "2026-12-08T15:39:25+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -2619,7 +2619,7 @@
    "dokumen": "claude/produksi-2026-12-08-sewa-naik.md",
    "referensi": "video/2026-12-08-tambah-karyawan/final-v2.mp4",
    "status": "selesai-menunggu-felix",
-   "diperbarui": "2026-12-08T15:29:57+07:00",
+   "diperbarui": "2026-12-08T15:39:25+07:00",
    "dari": "sewa-naik-dasar.mp4 (tidak ditimpa); adegan dibangun ulang di adegan-v2.html",
    "tahap": {
     "L1": {
@@ -2656,7 +2656,7 @@
      "ukuran": "durasi_dtk",
      "ref": 32.9,
      "dasar": 30.5,
-     "baru": 29.5,
+     "baru": 30.07,
      "target": "28-36"
     },
     {
@@ -2684,7 +2684,7 @@
      "ukuran": "g1_tenaga_hook",
      "ref": "1,15x",
      "dasar": "0,71x",
-     "baru": "0,92x",
+     "baru": "1,01x",
      "target": ">= 0,80"
     },
     {
@@ -2725,27 +2725,27 @@
    ],
    "final": {
     "berkas": "video/2026-12-08-sewa-naik/final-v2.mp4",
-    "md5": "68f1a8b6755b205d25cf3a82a30fe334",
-    "byte": 9820379,
-    "durasi": 29.51,
+    "md5": "6307fd839519afda83a6a49158895318",
+    "byte": 9870291,
+    "durasi": 30.07,
     "resolusi": "1080x1920",
-    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/1c9bc168602606cf46b29c3a435abfde3a64a8cd/reels-09-des-sewa-naik/final-v2.mp4",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/434399a091d3f60f0659f6c12f72cac6009d0eca/reels-09-des-sewa-naik/final-v2.mp4",
     "folder_media": "reels-09-des-sewa-naik"
    },
    "vo": {
     "suara": "SiYanto erExAgyOw4s9G388S84z",
     "mp3": "video/2026-12-08-sewa-naik/vo/vo-penuh.mp3",
-    "pembuatan_baru": 0,
+    "pembuatan_baru": 1,
     "regang_tempo": false,
-    "versi": "VO cloud (historyItemId ahslV8sd0yMpELT1tgPk) dipakai apa adanya"
+    "versi": "antusias (permintaan Felix 8 Des): stability 0,30, style 0,55, speed 1,0, teks sama persis, tanpa regang; versi cloud datar: vo/vo-penuh-datar.mp3 dan final-v2-datar.mp4"
    },
-   "musik": "beat-pelan; profil 4 dtk selisih 0,5 LU",
+   "musik": "beat-pelan; profil 4 dtk selisih 1,4 LU",
    "caption": "video/2026-12-08-sewa-naik/caption.txt",
    "caption_tiktok": "video/2026-12-08-sewa-naik/caption-tiktok.txt",
    "catatan_jujur": [
     "cek-format 10/11: V4 LRA 1,6 (suara SiYanto rata; diratakan lembut per 4 dtk agar profil <= 2 LU, dua tujuan bertentangan)",
-    "G1 0,92x (lolos, di bawah target 1,10x)",
-    "VO tidak dibuat ulang; Manager tidak mendengar audio. Bila terdengar datar, Felix yang memutuskan buat ulang 1 kali dengan gaya antusias (stability 0,30, style 0,55) lalu animasi disinkronkan ulang",
+    "G1 1,01x (lolos, di bawah target 1,10x)",
+    "revisi Felix 8 Des: VO dibuat ulang 1 kali, lebih antusias, teks sama, tanpa regang tempo; animasi mengikuti stempel kata baru; Manager tidak mendengar audio, Felix yang menilai",
     "vo/naskah-vo.txt dipangkas jadi teks VO saja (baris catatan header dipindah ke vo/naskah-vo-catatan.txt) sebelum stempel kata",
     "naskah VO tidak memuat 'Mau tahu yang lain? Follow ya.' (hanya di caption); kata dikunci",
     "caption.txt dan caption-tiktok.txt di folder video (alat push hanya JPEG/MP4/MOV)",
