@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-08T12:08:50+07:00",
+ "diperbarui": "2026-12-08T15:29:57+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -2611,6 +2611,148 @@
     "youtube": "https://www.youtube.com/watch?v=1gt_aJ0MqE0",
     "tiktok": "https://www.tiktok.com/@fast4project/video/7716799209764146439"
    }
+  },
+  {
+   "slug": "2026-12-08-sewa-naik",
+   "format": "reels",
+   "seri": "S-D",
+   "dokumen": "claude/produksi-2026-12-08-sewa-naik.md",
+   "referensi": "video/2026-12-08-tambah-karyawan/final-v2.mp4",
+   "status": "selesai-menunggu-felix",
+   "diperbarui": "2026-12-08T15:29:57+07:00",
+   "dari": "sewa-naik-dasar.mp4 (tidak ditimpa); adegan dibangun ulang di adegan-v2.html",
+   "tahap": {
+    "L1": {
+     "status": "selesai",
+     "bukti": "tambah-karyawan final-v2 (tayang 8 Des)"
+    },
+    "L2": {
+     "status": "selesai",
+     "bukti": "video/2026-12-08-sewa-naik/peta-referensi.md"
+    },
+    "L3": {
+     "status": "selesai",
+     "bukti": "peta-referensi.md; kata, angka, label, caption tidak diubah; waktu adegan dari stempel kata VO"
+    },
+    "L4": {
+     "status": "selesai",
+     "bukti": "tanpa regang tempo; frame 0 bergerak; potongan <= 3,9 dtk"
+    },
+    "L5": {
+     "status": "selesai",
+     "bukti": "adegan-v2.html: warung + pemilik tempat membawa label SEWA, +600 RB dicap, mangkuk CSS melompat, kalender 25 hari, batang 30->33, separuh bawah terisi"
+    },
+    "L6": {
+     "status": "selesai",
+     "bukti": "campur-v2.py -13,5 LUFS, 55 SFX; qc/uji-a.jpg, uji-b.jpg, final-v2-retensi.jpg dilihat"
+    },
+    "L7": {
+     "status": "selesai",
+     "bukti": "final-v2.mp4 ter-push ke reels-09-des-sewa-naik/"
+    }
+   },
+   "tabel_selisih": [
+    {
+     "ukuran": "durasi_dtk",
+     "ref": 32.9,
+     "dasar": 30.5,
+     "baru": 29.5,
+     "target": "28-36"
+    },
+    {
+     "ukuran": "detik_mati_persen",
+     "ref": 6,
+     "dasar": 39,
+     "baru": 7,
+     "target": "<= 35"
+    },
+    {
+     "ukuran": "frame_beku_terlama_dtk",
+     "ref": 0.4,
+     "dasar": 0.9,
+     "baru": 0.3,
+     "target": "<= 1"
+    },
+    {
+     "ukuran": "jumlah_sfx",
+     "ref": 66,
+     "dasar": 8,
+     "baru": 55,
+     "target": ">= 25"
+    },
+    {
+     "ukuran": "g1_tenaga_hook",
+     "ref": "1,15x",
+     "dasar": "0,71x",
+     "baru": "0,92x",
+     "target": ">= 0,80"
+    },
+    {
+     "ukuran": "retensi_gerbang",
+     "ref": "6/6",
+     "dasar": "3/6",
+     "baru": "6/6",
+     "target": "6/6"
+    },
+    {
+     "ukuran": "lufs",
+     "ref": null,
+     "dasar": null,
+     "baru": -13.5,
+     "target": "-13,5"
+    },
+    {
+     "ukuran": "true_peak_db",
+     "ref": -3.8,
+     "dasar": null,
+     "baru": -3.2,
+     "target": "<= -1,5"
+    },
+    {
+     "ukuran": "cek_format",
+     "ref": null,
+     "dasar": null,
+     "baru": "10/11",
+     "target": "11/11"
+    },
+    {
+     "ukuran": "suara",
+     "ref": "SiYanto",
+     "dasar": "tidak ada",
+     "baru": "SiYanto",
+     "target": "SiYanto"
+    }
+   ],
+   "final": {
+    "berkas": "video/2026-12-08-sewa-naik/final-v2.mp4",
+    "md5": "68f1a8b6755b205d25cf3a82a30fe334",
+    "byte": 9820379,
+    "durasi": 29.51,
+    "resolusi": "1080x1920",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/1c9bc168602606cf46b29c3a435abfde3a64a8cd/reels-09-des-sewa-naik/final-v2.mp4",
+    "folder_media": "reels-09-des-sewa-naik"
+   },
+   "vo": {
+    "suara": "SiYanto erExAgyOw4s9G388S84z",
+    "mp3": "video/2026-12-08-sewa-naik/vo/vo-penuh.mp3",
+    "pembuatan_baru": 0,
+    "regang_tempo": false,
+    "versi": "VO cloud (historyItemId ahslV8sd0yMpELT1tgPk) dipakai apa adanya"
+   },
+   "musik": "beat-pelan; profil 4 dtk selisih 0,5 LU",
+   "caption": "video/2026-12-08-sewa-naik/caption.txt",
+   "caption_tiktok": "video/2026-12-08-sewa-naik/caption-tiktok.txt",
+   "catatan_jujur": [
+    "cek-format 10/11: V4 LRA 1,6 (suara SiYanto rata; diratakan lembut per 4 dtk agar profil <= 2 LU, dua tujuan bertentangan)",
+    "G1 0,92x (lolos, di bawah target 1,10x)",
+    "VO tidak dibuat ulang; Manager tidak mendengar audio. Bila terdengar datar, Felix yang memutuskan buat ulang 1 kali dengan gaya antusias (stability 0,30, style 0,55) lalu animasi disinkronkan ulang",
+    "vo/naskah-vo.txt dipangkas jadi teks VO saja (baris catatan header dipindah ke vo/naskah-vo-catatan.txt) sebelum stempel kata",
+    "naskah VO tidak memuat 'Mau tahu yang lain? Follow ya.' (hanya di caption); kata dikunci",
+    "caption.txt dan caption-tiktok.txt di folder video (alat push hanya JPEG/MP4/MOV)",
+    "tidak diunggah"
+   ],
+   "felix": null,
+   "pertanyaan": "Mirip referensi? Unggah menunggu jawaban Felix"
   }
  ],
  "catatan": [
@@ -2697,6 +2839,12 @@
    "agent": "A6",
    "tugas": "rombak Reels tambah-karyawan v2 dari referensi bahan-naik (menunggu Felix)",
    "bukti": "video/2026-12-08-tambah-karyawan/final-v2.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "rombak Reels sewa-naik v2 dari referensi tambah-karyawan (menunggu Felix)",
+   "bukti": "video/2026-12-08-sewa-naik/final-v2.mp4",
    "status": "selesai"
   }
  ],
