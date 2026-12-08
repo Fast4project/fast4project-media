@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-08T12:03:00+07:00",
+ "diperbarui": "2026-12-08T12:08:50+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -2470,7 +2470,7 @@
    "dokumen": "claude/produksi-2026-12-08-tambah-karyawan.md",
    "referensi": "video/2026-12-06-bahan-naik/final-v3.mp4",
    "status": "selesai-menunggu-felix",
-   "diperbarui": "2026-12-08T12:03:00+07:00",
+   "diperbarui": "2026-12-08T12:08:50+07:00",
    "dari": "tambah-karyawan-dasar.mp4 (tidak ditimpa); adegan dibangun ulang di adegan-v2.html",
    "tahap": {
     "L1": {
@@ -2576,11 +2576,11 @@
    ],
    "final": {
     "berkas": "video/2026-12-08-tambah-karyawan/final-v2.mp4",
-    "md5": "a59a2318512c5774f09866a174315878",
-    "byte": 11168383,
+    "md5": "7fcdc1211c2b1dde33129b453b30200a",
+    "byte": 10695740,
     "durasi": 32.87,
     "resolusi": "1080x1920",
-    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/4a19f696f59e9ac46263b5c23a6c915de5c7edac/reels-09-des-tambah-karyawan/final-v2.mp4",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/51b4c0a2293337ccc6edbc81395dc6b4e64e4411/reels-09-des-tambah-karyawan/final-v2.mp4",
     "folder_media": "reels-09-des-tambah-karyawan"
    },
    "vo": {
