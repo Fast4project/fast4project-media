@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-07T14:26:55+07:00",
+ "diperbarui": "2026-12-08T11:50:44+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -2462,6 +2462,146 @@
     "hipotesis": "pertanyaan jawab-dari-ingatan memancing komentar > 0",
     "cek_24_jam": "besok jam sama"
    }
+  },
+  {
+   "slug": "2026-12-08-tambah-karyawan",
+   "format": "reels",
+   "seri": "S-D",
+   "dokumen": "claude/produksi-2026-12-08-tambah-karyawan.md",
+   "referensi": "video/2026-12-06-bahan-naik/final-v3.mp4",
+   "status": "selesai-menunggu-felix",
+   "diperbarui": "2026-12-08T11:50:44+07:00",
+   "dari": "tambah-karyawan-dasar.mp4 (tidak ditimpa); adegan dibangun ulang di adegan-v2.html",
+   "tahap": {
+    "L1": {
+     "status": "selesai",
+     "bukti": "bahan-naik final-v3"
+    },
+    "L2": {
+     "status": "selesai",
+     "bukti": "video/2026-12-08-tambah-karyawan/peta-referensi.md"
+    },
+    "L3": {
+     "status": "selesai",
+     "bukti": "peta-referensi.md; kata, angka, label, caption tidak diubah"
+    },
+    "L4": {
+     "status": "selesai",
+     "bukti": "tanpa regang tempo; frame 0 bergerak; potongan <= 3,5 dtk"
+    },
+    "L5": {
+     "status": "selesai",
+     "bukti": "adegan-v2.html: orang merah melompat, 30 mangkuk, kalender 25 hari, batang 30->38, separuh bawah terisi"
+    },
+    "L6": {
+     "status": "selesai",
+     "bukti": "campur-v2.py -13,5 LUFS, 66 SFX; qc/banding-bahan-naik.jpg dilihat"
+    },
+    "L7": {
+     "status": "selesai",
+     "bukti": "final-v2.mp4 ter-push ke reels-09-des-tambah-karyawan/"
+    }
+   },
+   "tabel_selisih": [
+    {
+     "ukuran": "durasi_dtk",
+     "ref": 34.0,
+     "dasar": 34.0,
+     "baru": 33.4,
+     "target": "30-36"
+    },
+    {
+     "ukuran": "detik_mati_persen",
+     "ref": 21,
+     "dasar": 44,
+     "baru": 6,
+     "target": "<= 35"
+    },
+    {
+     "ukuran": "frame_beku_terlama_dtk",
+     "ref": 0.5,
+     "dasar": 0.7,
+     "baru": 0.4,
+     "target": "<= 1"
+    },
+    {
+     "ukuran": "jumlah_sfx",
+     "ref": 121,
+     "dasar": 8,
+     "baru": 66,
+     "target": ">= 25"
+    },
+    {
+     "ukuran": "g1_tenaga_hook",
+     "ref": "2,00x",
+     "dasar": "0,83x",
+     "baru": "1,15x",
+     "target": ">= 0,80"
+    },
+    {
+     "ukuran": "retensi_gerbang",
+     "ref": "6/6",
+     "dasar": "4/6",
+     "baru": "6/6",
+     "target": "6/6"
+    },
+    {
+     "ukuran": "lufs",
+     "ref": null,
+     "dasar": null,
+     "baru": -13.5,
+     "target": "-13,5"
+    },
+    {
+     "ukuran": "true_peak_db",
+     "ref": -1.9,
+     "dasar": -25.2,
+     "baru": -3.8,
+     "target": "<= -1,5"
+    },
+    {
+     "ukuran": "cek_format",
+     "ref": null,
+     "dasar": null,
+     "baru": "10/11",
+     "target": "11/11"
+    },
+    {
+     "ukuran": "suara",
+     "ref": "SiYanto",
+     "dasar": "tidak ada",
+     "baru": "SiYanto",
+     "target": "SiYanto"
+    }
+   ],
+   "final": {
+    "berkas": "video/2026-12-08-tambah-karyawan/final-v2.mp4",
+    "md5": "9415ab8adaa4f3e27cfaa02dbf3a8a48",
+    "byte": 10972754,
+    "durasi": 33.4,
+    "resolusi": "1080x1920",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/111234962c86a6edfa8f1d4539976504f8d91759/reels-09-des-tambah-karyawan/final-v2.mp4",
+    "folder_media": "reels-09-des-tambah-karyawan"
+   },
+   "vo": {
+    "suara": "SiYanto erExAgyOw4s9G388S84z",
+    "mp3": "video/2026-12-08-tambah-karyawan/vo/vo-penuh.mp3",
+    "pembuatan_baru": 0,
+    "regang_tempo": false
+   },
+   "musik": "beat-pelan; profil 4 dtk selisih 0,7 LU di 0-32 dtk",
+   "caption": "video/2026-12-08-tambah-karyawan/caption.txt",
+   "caption_tiktok": "video/2026-12-08-tambah-karyawan/caption-tiktok.txt",
+   "catatan_jujur": [
+    "cek-format 10/11: V4 LRA 1,2 (suara SiYanto rata; diratakan lembut per 4 dtk agar profil <= 2 LU, dua tujuan bertentangan)",
+    "jendela profil terakhir 32-33,4 dtk -20,1 LUFS karena ekor sunyi setelah VO",
+    "naskah VO tidak memuat 'Mau tahu yang lain? Follow ya.' (hanya di caption); kata dikunci, video tanpa CTA follow lisan",
+    "baris '(berakhir 32.83)' di naskah-vo.txt dibuang sebelum stempel (catatan, bukan kata VO)",
+    "caption.txt dan caption-tiktok.txt di folder video (alat push hanya JPEG/MP4/MOV)",
+    "tidak diunggah"
+   ],
+   "felix": null,
+   "pertanyaan": "Mirip referensi? Unggah menunggu jawaban Felix"
   }
  ],
  "catatan": [
@@ -2542,6 +2682,12 @@
    "agent": "A6",
    "tugas": "rombak Reels libur-seminggu v2 dari referensi titik-impas (menunggu Felix)",
    "bukti": "video/2026-12-07-libur-seminggu/final-v2.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "rombak Reels tambah-karyawan v2 dari referensi bahan-naik (menunggu Felix)",
+   "bukti": "video/2026-12-08-tambah-karyawan/final-v2.mp4",
    "status": "selesai"
   }
  ],
