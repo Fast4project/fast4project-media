@@ -2618,7 +2618,7 @@
    "seri": "S-D",
    "dokumen": "claude/produksi-2026-12-08-sewa-naik.md",
    "referensi": "video/2026-12-08-tambah-karyawan/final-v2.mp4",
-   "status": "selesai-menunggu-felix",
+   "status": "tayang",
    "diperbarui": "2026-12-08T15:39:25+07:00",
    "dari": "sewa-naik-dasar.mp4 (tidak ditimpa); adegan dibangun ulang di adegan-v2.html",
    "tahap": {
@@ -2751,8 +2751,13 @@
     "caption.txt dan caption-tiktok.txt di folder video (alat push hanya JPEG/MP4/MOV)",
     "tidak diunggah"
    ],
-   "felix": null,
-   "pertanyaan": "Mirip referensi? Unggah menunggu jawaban Felix"
+   "felix": "Mirip, unggah semua (9 Des 2026)",
+   "pertanyaan": null,
+   "tayang": {
+    "instagram": "18125479595287798",
+    "youtube": "https://www.youtube.com/watch?v=irb8X5MPCjY",
+    "tiktok": "https://www.tiktok.com/@fast4project/video/7717144130501037332"
+   }
   }
  ],
  "catatan": [
