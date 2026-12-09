@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-09T15:05:52+07:00",
+ "diperbarui": "2026-12-09T15:35:34+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3052,6 +3052,100 @@
     "youtube": "https://www.youtube.com/watch?v=Gqs4mxXnLcw",
     "tiktok": "https://www.tiktok.com/@fast4project/video/7717215572362087687"
    }
+  },
+  {
+   "slug": "2026-12-10-naik-harga",
+   "format": "carousel",
+   "seri": "S-D",
+   "dokumen": "claude/produksi-2026-12-09-carousel-naik-harga-kam10.md",
+   "status": "selesai-menunggu-felix",
+   "usul_tayang": "Kam 10 Des 16.00 (paket Kamis, B30-A)",
+   "diperbarui": "2026-12-09T15:35:34+07:00",
+   "dari": "carousel/2026-12-01-naik-harga-dasar/slide-01..07.png (PNG tanpa kode, tidak ditimpa); dibangun ulang sebagai kode di bangun.py",
+   "tahap": {
+    "1_dasar": {
+     "status": "selesai",
+     "bukti": "kata dan angka persis dasar (spec.json); kerangka bangun_v3.py nilai-usaha"
+    },
+    "2_perbaiki": {
+     "status": "selesai",
+     "bukti": "kartu hitungan mengisi band tengah, hero dari angka yang sudah ada (mangkuk, batang dulu/sekarang 7+8 vs 7+10, kolom 750/600, 30 mangkuk 6 redup, jalur 24 + ?), merah/hijau diganti amber/navy; 2 putaran, cek tata letak 0 temuan"
+    },
+    "3_cek": {
+     "status": "selesai-ada-temuan",
+     "bukti": "cek_teks 4 KRITIS (teks dikunci, tidak diubah); cek-overlap BLOKIR kata seri, dibaca manual"
+    },
+    "4_push": {
+     "status": "selesai",
+     "bukti": "7 JPG -> carousel-10-des-naik-harga/ (urls.json)"
+    },
+    "5_unggah": {
+     "status": "menunggu-felix",
+     "bukti": "tidak diunggah"
+    }
+   },
+   "tabel_selisih": [
+    {
+     "ukuran": "kosong_tengah_persen_rata",
+     "dasar": 43,
+     "baru": 2,
+     "target": "<= 20"
+    },
+    {
+     "ukuran": "kosong_tengah_slide_3_4",
+     "dasar": "60 / 60",
+     "baru": "4 / 0",
+     "target": "<= 20"
+    },
+    {
+     "ukuran": "hook_terbaca_270px",
+     "dasar": "ya",
+     "baru": "ya (rombak-v1/uji-270px-slide-01.png)",
+     "target": "ya"
+    },
+    {
+     "ukuran": "cek_tata_letak_temuan",
+     "dasar": null,
+     "baru": 0,
+     "target": 0
+    },
+    {
+     "ukuran": "cek_teks_kritis",
+     "dasar": "4 (belum dicek)",
+     "baru": 4,
+     "target": 0
+    },
+    {
+     "ukuran": "warna",
+     "dasar": "5 (navy, krem, amber, merah, hijau)",
+     "baru": "3 (navy, krem, amber + tint)",
+     "target": 3
+    }
+   ],
+   "final": {
+    "folder": "carousel/2026-12-10-naik-harga/unggah/",
+    "lembar_kontak": "carousel/2026-12-10-naik-harga/rombak-v1/lembar-kontak.png",
+    "urls": [
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/f5f77b4cb530f38609501ed3e9c9834fa13ff06a/carousel-10-des-naik-harga/slide-01.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/bf45e03aaf88ea97e7aa4ceae6ba84bac4d5d52b/carousel-10-des-naik-harga/slide-02.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/c410d558e4bfcf4640037618f3d9535d756f6d52/carousel-10-des-naik-harga/slide-03.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/ac45063a6332b5ffa4e48b61b5ac8ad60c1ef68e/carousel-10-des-naik-harga/slide-04.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/b02a945fddba729d3c0f98935a4f4fab1aa796dd/carousel-10-des-naik-harga/slide-05.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/6ff8031a7b49874c55c582a9c5fb6d67dfb81d33/carousel-10-des-naik-harga/slide-06.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/91232e92a5e9b4bcff5c4a0ab3ae943c35e47dab/carousel-10-des-naik-harga/slide-07.jpg"
+    ],
+    "folder_media": "carousel-10-des-naik-harga"
+   },
+   "caption": "claude/produksi-2026-11-28-target-porsi-dan-carousel-naik-harga.md bagian B (tidak diubah)",
+   "catatan_jujur": [
+    "cek_teks 4 KRITIS, semua dari teks dasar yang dikunci: kata 'harga' (aturan untuk harga jasa; di sini harga jual porsi, topik carousel), hook 7 kata (maks 6), kalimat slide 6 17 kata (maks 16), sapaan 'kamu' 0 slide (teks memakai -mu: impasmu, penjualanmu, warungmu)",
+    "cek-overlap: 9 BLOKIR + 3 HATI-HATI dari kata seri Mie Ayam Teras (ayam teras, biaya tetap, 30 porsi). Dibaca: topik harga jual naik belum pernah tayang; paling dekat bahan-naik (7 Des, arah sebaliknya, rumus slide 7 sama persis). tayang.json berisi 12 posting 30 hari yang relevan, caption diringkas",
+    "CTA 'Tulis HARGA di komentar' = penawaran (HATI-HATI di dokumen): sah hanya bila Felix siap membalas komentar HARGA",
+    "slide 4 hero memakai label 'dulu' dan 'sebulan' di bawah kolom 750/600 (kata yang sudah ada di slide)",
+    "tidak diunggah"
+   ],
+   "felix": null,
+   "pertanyaan": "Teks dikunci: 4 KRITIS cek_teks dan CTA HARGA. Tayang apa adanya Kam 16.00?"
   }
  ],
  "catatan": [
@@ -3156,6 +3250,12 @@
    "agent": "A6",
    "tugas": "rombak Reels bahan-kebuang v2 dari referensi bonus-kerupuk (menunggu Felix)",
    "bukti": "video/2026-12-10-bahan-kebuang/final-v2.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A1",
+   "tugas": "rombak ringan carousel naik-harga (Kam 10 Des 16.00, menunggu Felix)",
+   "bukti": "carousel/2026-12-10-naik-harga/unggah/",
    "status": "selesai"
   }
  ],
