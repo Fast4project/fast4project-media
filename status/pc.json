@@ -2912,7 +2912,7 @@
    "seri": "S-D",
    "dokumen": "claude/produksi-2026-12-09-bahan-kebuang.md",
    "referensi": "video/2026-12-09-bonus-kerupuk/final-v2.mp4",
-   "status": "selesai-menunggu-felix",
+   "status": "tayang",
    "diperbarui": "2026-12-09T15:05:52+07:00",
    "dari": "bahan-kebuang-dasar.mp4 (tidak ditimpa); adegan dibangun ulang di adegan-v2.html",
    "tahap": {
@@ -3045,8 +3045,13 @@
     "caption.txt dan caption-tiktok.txt (dari cloud, persis) tetap di folder video; alat push hanya menerima JPEG/MP4/MOV jadi tidak ikut di-push",
     "tidak diunggah"
    ],
-   "felix": null,
-   "pertanyaan": "Mirip referensi? Unggah menunggu jawaban Felix"
+   "felix": "Mirip, unggah semua (9 Des 2026)",
+   "pertanyaan": null,
+   "tayang": {
+    "instagram": "18111982229210244",
+    "youtube": "https://www.youtube.com/watch?v=Gqs4mxXnLcw",
+    "tiktok": "https://www.tiktok.com/@fast4project/video/7717215572362087687"
+   }
   }
  ],
  "catatan": [
