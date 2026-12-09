@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-09T11:02:32+07:00",
+ "diperbarui": "2026-12-09T15:05:52+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -2905,6 +2905,148 @@
     "youtube": "https://www.youtube.com/watch?v=DYmGTw2Po7Y",
     "tiktok": "https://www.tiktok.com/@fast4project/video/7717150357452786964"
    }
+  },
+  {
+   "slug": "2026-12-10-bahan-kebuang",
+   "format": "reels",
+   "seri": "S-D",
+   "dokumen": "claude/produksi-2026-12-09-bahan-kebuang.md",
+   "referensi": "video/2026-12-09-bonus-kerupuk/final-v2.mp4",
+   "status": "selesai-menunggu-felix",
+   "diperbarui": "2026-12-09T15:05:52+07:00",
+   "dari": "bahan-kebuang-dasar.mp4 (tidak ditimpa); adegan dibangun ulang di adegan-v2.html",
+   "tahap": {
+    "L1": {
+     "status": "selesai",
+     "bukti": "bonus-kerupuk final-v2 (tayang 9 Des)"
+    },
+    "L2": {
+     "status": "selesai",
+     "bukti": "video/2026-12-10-bahan-kebuang/peta-referensi.md"
+    },
+    "L3": {
+     "status": "selesai",
+     "bukti": "peta-referensi.md; kata, angka, label, caption tidak diubah; waktu adegan dari stempel kata VO"
+    },
+    "L4": {
+     "status": "selesai",
+     "bukti": "tanpa regang tempo; frame 0 bergerak; potongan <= 2,8 dtk; adegan dasar 3,0-9,9 dipecah jadi 3"
+    },
+    "L5": {
+     "status": "selesai",
+     "bukti": "adegan-v2.html: 4 mangkuk dicoret satu per satu sejak frame 0, HARUS JUAL BERAPA LAGI? dicap, kartu Mie Ayam Teras terisi sejak 4,1 dtk, 4 mangkuk jatuh ke tempat sampah + uang terlepas di 28 RB, struk + kalkulator 28 RB / 8 RB = 3,5, coretan 3,5 -> +4, batang 30->34 + +4 dicap, tutup tempat sampah di kata kecilkan"
+    },
+    "L6": {
+     "status": "selesai",
+     "bukti": "campur-v2.py -13,4 LUFS, 73 SFX; qc/uji-a.jpg, uji-b.jpg, final-v2-retensi.jpg dilihat"
+    },
+    "L7": {
+     "status": "selesai",
+     "bukti": "final-v2.mp4 ter-push ke reels-10-des-bahan-kebuang/"
+    }
+   },
+   "tabel_selisih": [
+    {
+     "ukuran": "durasi_dtk",
+     "ref": 30.73,
+     "dasar": 32.0,
+     "baru": 30.87,
+     "target": "30-34"
+    },
+    {
+     "ukuran": "detik_mati_persen",
+     "ref": 6,
+     "dasar": 31,
+     "baru": 3,
+     "target": "<= 10"
+    },
+    {
+     "ukuran": "frame_beku_terlama_dtk",
+     "ref": 0.3,
+     "dasar": 1.0,
+     "baru": 0.3,
+     "target": "<= 0,5"
+    },
+    {
+     "ukuran": "jumlah_sfx",
+     "ref": 54,
+     "dasar": 0,
+     "baru": 73,
+     "target": ">= 30"
+    },
+    {
+     "ukuran": "g1_tenaga_hook",
+     "ref": "1,30x",
+     "dasar": "1,02x",
+     "baru": "1,31x",
+     "target": ">= 1,0"
+    },
+    {
+     "ukuran": "retensi_gerbang",
+     "ref": "6/6",
+     "dasar": "5/6",
+     "baru": "6/6",
+     "target": "6/6"
+    },
+    {
+     "ukuran": "lufs",
+     "ref": -13.5,
+     "dasar": null,
+     "baru": -13.4,
+     "target": "-13,5"
+    },
+    {
+     "ukuran": "true_peak_db",
+     "ref": -3.3,
+     "dasar": null,
+     "baru": -3.6,
+     "target": "<= -1,5"
+    },
+    {
+     "ukuran": "cek_format",
+     "ref": null,
+     "dasar": null,
+     "baru": "10/11",
+     "target": "11/11"
+    },
+    {
+     "ukuran": "suara",
+     "ref": "SiYanto",
+     "dasar": "tidak ada",
+     "baru": "SiYanto",
+     "target": "SiYanto"
+    }
+   ],
+   "final": {
+    "berkas": "video/2026-12-10-bahan-kebuang/final-v2.mp4",
+    "md5": "c073f0836bd6f941016c95a56e9c9b63",
+    "byte": 12121010,
+    "durasi": 30.87,
+    "resolusi": "1080x1920",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/b4b8c507262acce34596d888a308dc35d47171ab/reels-10-des-bahan-kebuang/final-v2.mp4",
+    "folder_media": "reels-10-des-bahan-kebuang"
+   },
+   "vo": {
+    "suara": "SiYanto erExAgyOw4s9G388S84z",
+    "mp3": "video/2026-12-10-bahan-kebuang/vo/vo-penuh.mp3",
+    "pembuatan_baru": 1,
+    "regang_tempo": false,
+    "versi": "antusias (gaya yang Felix pilih 8-9 Des, L4 VO antusias): stability 0,30, style 0,55, speed 1,0, teks sama persis, tanpa regang; VO cloud datar (style 0) disimpan vo/vo-penuh-datar.mp3"
+   },
+   "musik": "beat-pelan; profil 4 dtk selisih 0,6 LU",
+   "caption": "video/2026-12-10-bahan-kebuang/caption.txt",
+   "caption_tiktok": "video/2026-12-10-bahan-kebuang/caption-tiktok.txt",
+   "catatan_jujur": [
+    "cek-format 10/11: V4 LRA 1,2 (suara SiYanto rata; diratakan lembut per 4 dtk agar profil <= 2 LU, dua tujuan bertentangan)",
+    "VO cloud ternyata datar (stability 0,5, style 0); dibuat ulang 1 kali gaya antusias tanpa ditanya, mengikuti pilihan Felix di tiga video terakhir; 1 pembuatan baru; versi datar 31,58 dtk, antusias 30,70 dtk",
+    "Manager tidak mendengar audio; Felix yang menilai",
+    "waktu adegan mengikuti stempel kata VO antusias (beda dari 0 / 3,03 / 9,85 ... di dokumen, yang dari VO datar); judul BULATKAN tampil di dua potongan",
+    "naskah VO tidak memuat 'Mau tahu yang lain? Follow ya.' (hanya di caption); kata dikunci",
+    "caption.txt dan caption-tiktok.txt (dari cloud, persis) tetap di folder video; alat push hanya menerima JPEG/MP4/MOV jadi tidak ikut di-push",
+    "tidak diunggah"
+   ],
+   "felix": null,
+   "pertanyaan": "Mirip referensi? Unggah menunggu jawaban Felix"
   }
  ],
  "catatan": [
@@ -3003,6 +3145,12 @@
    "agent": "A6",
    "tugas": "rombak Reels bonus-kerupuk v2 dari referensi sewa-naik (menunggu Felix)",
    "bukti": "video/2026-12-09-bonus-kerupuk/final-v2.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "rombak Reels bahan-kebuang v2 dari referensi bonus-kerupuk (menunggu Felix)",
+   "bukti": "video/2026-12-10-bahan-kebuang/final-v2.mp4",
    "status": "selesai"
   }
  ],
