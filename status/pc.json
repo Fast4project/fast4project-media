@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-09T15:45:24+07:00",
+ "diperbarui": "2026-12-09T16:23:19+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3060,8 +3060,8 @@
    "dokumen": "claude/produksi-2026-12-09-carousel-naik-harga-kam10.md",
    "status": "selesai-menunggu-felix",
    "usul_tayang": "Kam 10 Des 16.00 (paket Kamis, B30-A)",
-   "diperbarui": "2026-12-09T15:45:24+07:00",
-   "versi": "v2 rombak total (Felix 9 Des: desain, format visual, dan susunan teks dirombak mengikuti carousel viral yang disimpan)",
+   "diperbarui": "2026-12-09T16:23:19+07:00",
+   "versi": "v2b (alur: hook lazim, slide 2 jelaskan topik titik impas, baru contoh; 8 slide) dari v2 rombak total (Felix 9 Des: desain, format visual, dan susunan teks dirombak mengikuti carousel viral yang disimpan)",
    "dari": "v1 (rombak-v1/, navy + kartu krem) ditolak Felix; v2 dibangun baru di bangun_v2.py, teks spec-v2.json",
    "referensi_favstash": [
     "@thehouseof.social",
@@ -3093,7 +3093,7 @@
     },
     "5_push": {
      "status": "selesai",
-     "bukti": "7 JPG -> carousel-10-des-naik-harga-v2/ (urls-v2.json)"
+     "bukti": "8 JPG -> carousel-10-des-naik-harga-v2/ (urls-v2.json)"
     },
     "6_unggah": {
      "status": "menunggu-felix",
@@ -3112,6 +3112,18 @@
      "dasar": 7,
      "baru": 6,
      "target": "<= 6"
+    },
+    {
+     "ukuran": "alur",
+     "dasar": "hook angka langsung ke hitungan",
+     "baru": "hook lazim, slide 2 jelaskan topik, slide 3 contoh",
+     "target": "topik umum dulu baru contoh"
+    },
+    {
+     "ukuran": "jumlah_slide",
+     "dasar": 7,
+     "baru": 8,
+     "target": 8
     },
     {
      "ukuran": "slide_dengan_kamu",
@@ -3142,13 +3154,14 @@
     "folder": "carousel/2026-12-10-naik-harga/unggah-v2/",
     "lembar_kontak": "carousel/2026-12-10-naik-harga/rombak-v2/lembar-kontak.png",
     "urls": [
-     "https://raw.githubusercontent.com/Fast4project/fast4project-media/a90409d8039b11817aa94a5f37edcded3f8f3c2a/carousel-10-des-naik-harga-v2/slide-01.jpg",
-     "https://raw.githubusercontent.com/Fast4project/fast4project-media/59bc56f356bd7e862662de2e02b2ff3f61ab35bb/carousel-10-des-naik-harga-v2/slide-02.jpg",
-     "https://raw.githubusercontent.com/Fast4project/fast4project-media/996b200e1bc190821c7e116f0ac800ea024c547e/carousel-10-des-naik-harga-v2/slide-03.jpg",
-     "https://raw.githubusercontent.com/Fast4project/fast4project-media/c529a86b66021862281117248023377c71b4451e/carousel-10-des-naik-harga-v2/slide-04.jpg",
-     "https://raw.githubusercontent.com/Fast4project/fast4project-media/6926681390a96f0ff3d8618a8606f95cde216ff2/carousel-10-des-naik-harga-v2/slide-05.jpg",
-     "https://raw.githubusercontent.com/Fast4project/fast4project-media/91e03ca092cb39598a69b927c5d9f88dd7f6220c/carousel-10-des-naik-harga-v2/slide-06.jpg",
-     "https://raw.githubusercontent.com/Fast4project/fast4project-media/a5755e0217a246d1bf717702bfd42d3b0aa81b2e/carousel-10-des-naik-harga-v2/slide-07.jpg"
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/e43d3d05011a980f2bad37a5392f4bbfa5e5c01f/carousel-10-des-naik-harga-v2/slide-01.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/7ab0dd788fe0379b2f819d51b18ddc06c0998aa2/carousel-10-des-naik-harga-v2/slide-02.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/ac1e4eed174fb4d5cd60bb1a33fa13d4f171b613/carousel-10-des-naik-harga-v2/slide-03.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/8c7c6c80dca8ce737a2a8ad84499d8bcd8351189/carousel-10-des-naik-harga-v2/slide-04.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/bc6fd5aae22fd8a94abd2d1d2e0c780ea21d7c7c/carousel-10-des-naik-harga-v2/slide-05.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/8563761c70b0b944b74ff3363c6e48525c8dd7ba/carousel-10-des-naik-harga-v2/slide-06.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/e466130673b383f3af92ffd893b662b4330b3a8e/carousel-10-des-naik-harga-v2/slide-07.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/509dca6b5e92937ee223e75465a4c7bb524bf159/carousel-10-des-naik-harga-v2/slide-08.jpg"
     ],
     "folder_media": "carousel-10-des-naik-harga-v2",
     "caption": "carousel/2026-12-10-naik-harga/caption-v2.txt"
