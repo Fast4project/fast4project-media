@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-09T16:23:19+07:00",
+ "diperbarui": "2026-12-09T16:25:15+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3060,7 +3060,7 @@
    "dokumen": "claude/produksi-2026-12-09-carousel-naik-harga-kam10.md",
    "status": "selesai-menunggu-felix",
    "usul_tayang": "Kam 10 Des 16.00 (paket Kamis, B30-A)",
-   "diperbarui": "2026-12-09T16:23:19+07:00",
+   "diperbarui": "2026-12-09T16:25:15+07:00",
    "versi": "v2b (alur: hook lazim, slide 2 jelaskan topik titik impas, baru contoh; 8 slide) dari v2 rombak total (Felix 9 Des: desain, format visual, dan susunan teks dirombak mengikuti carousel viral yang disimpan)",
    "dari": "v1 (rombak-v1/, navy + kartu krem) ditolak Felix; v2 dibangun baru di bangun_v2.py, teks spec-v2.json",
    "referensi_favstash": [
@@ -3154,14 +3154,14 @@
     "folder": "carousel/2026-12-10-naik-harga/unggah-v2/",
     "lembar_kontak": "carousel/2026-12-10-naik-harga/rombak-v2/lembar-kontak.png",
     "urls": [
-     "https://raw.githubusercontent.com/Fast4project/fast4project-media/e43d3d05011a980f2bad37a5392f4bbfa5e5c01f/carousel-10-des-naik-harga-v2/slide-01.jpg",
-     "https://raw.githubusercontent.com/Fast4project/fast4project-media/7ab0dd788fe0379b2f819d51b18ddc06c0998aa2/carousel-10-des-naik-harga-v2/slide-02.jpg",
-     "https://raw.githubusercontent.com/Fast4project/fast4project-media/ac1e4eed174fb4d5cd60bb1a33fa13d4f171b613/carousel-10-des-naik-harga-v2/slide-03.jpg",
-     "https://raw.githubusercontent.com/Fast4project/fast4project-media/8c7c6c80dca8ce737a2a8ad84499d8bcd8351189/carousel-10-des-naik-harga-v2/slide-04.jpg",
-     "https://raw.githubusercontent.com/Fast4project/fast4project-media/bc6fd5aae22fd8a94abd2d1d2e0c780ea21d7c7c/carousel-10-des-naik-harga-v2/slide-05.jpg",
-     "https://raw.githubusercontent.com/Fast4project/fast4project-media/8563761c70b0b944b74ff3363c6e48525c8dd7ba/carousel-10-des-naik-harga-v2/slide-06.jpg",
-     "https://raw.githubusercontent.com/Fast4project/fast4project-media/e466130673b383f3af92ffd893b662b4330b3a8e/carousel-10-des-naik-harga-v2/slide-07.jpg",
-     "https://raw.githubusercontent.com/Fast4project/fast4project-media/509dca6b5e92937ee223e75465a4c7bb524bf159/carousel-10-des-naik-harga-v2/slide-08.jpg"
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/faf446c14864cfd3b993cc3d8efd6ed4b38d552d/carousel-10-des-naik-harga-v2/slide-01.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/3d1db1f84b5e20dbda55dbf8452a34b42587f8ea/carousel-10-des-naik-harga-v2/slide-02.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/33024f6fa26040eee9feca48d6e2368a59567d53/carousel-10-des-naik-harga-v2/slide-03.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/2324d023790a13e9d362c4975bef3d6a29a8cac0/carousel-10-des-naik-harga-v2/slide-04.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/968721c9040e0e56afe3b1b1c3095d15e1f051a8/carousel-10-des-naik-harga-v2/slide-05.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/f51eedd695f9e0fa891251f8cd256e7f86b48f61/carousel-10-des-naik-harga-v2/slide-06.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/04e08d5918116923d9ee31230142fbcb2f4f594a/carousel-10-des-naik-harga-v2/slide-07.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/8727d8a22c29660f5572499bca90102fcef65073/carousel-10-des-naik-harga-v2/slide-08.jpg"
     ],
     "folder_media": "carousel-10-des-naik-harga-v2",
     "caption": "carousel/2026-12-10-naik-harga/caption-v2.txt"
@@ -3171,6 +3171,7 @@
     "cek-overlap: BLOKIR dari kata seri Mie Ayam Teras; caption 7-9 Des dibaca: bahan naik, sewa naik, tambah karyawan, bahan kebuang, kerupuk gratis. Harga jual naik belum tayang",
     "slide 4: cek 'luber lebar' pada angka 600 dan 750 = salah baca alat (line-height < 1), dilihat di PNG tidak terpotong",
     "v1 (rombak-v1/, unggah/, urls.json, carousel-10-des-naik-harga/) tidak dihapus",
+    "hook v2c (Felix 9 Des): 'Harga naik 2000, untung atau sepi?' memakai kata harga; cek_teks menandainya KRITIS (aturan untuk harga jasa). Di sini harga jual porsi, topik carousel; dipakai atas arahan Felix",
     "tidak diunggah"
    ],
    "felix": null,
