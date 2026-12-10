@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-09T16:27:15+07:00",
+ "diperbarui": "2026-12-10T13:26:20+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3176,6 +3176,149 @@
    ],
    "felix": null,
    "pertanyaan": "Gaya v2 sudah mirip referensi yang kamu simpan? Tayang Kam 16.00?"
+  },
+  {
+   "slug": "2026-12-10-gaji-sendiri",
+   "format": "reels",
+   "seri": "S-D",
+   "dokumen": "claude/produksi-2026-12-10-gaji-sendiri.md",
+   "referensi": "video/2026-12-10-bahan-kebuang/final-v2.mp4",
+   "status": "selesai-menunggu-felix",
+   "diperbarui": "2026-12-10T13:26:20+07:00",
+   "dari": "gaji-sendiri-dasar.mp4 (tidak ditimpa); adegan dibangun ulang di adegan-v2.html",
+   "tahap": {
+    "L1": {
+     "status": "selesai",
+     "bukti": "bahan-kebuang final-v2"
+    },
+    "L2": {
+     "status": "selesai",
+     "bukti": "video/2026-12-10-gaji-sendiri/peta-referensi.md"
+    },
+    "L3": {
+     "status": "selesai",
+     "bukti": "kata, angka, label, caption tidak diubah; adegan digeser ke stempel kata VO baru; cap merah serentak VO: 30, GAJIMU, 15/7/8 RB, 6 JUTA, RP0, +3 JT, 9 JT, 1.125, 45"
+    },
+    "L4": {
+     "status": "selesai",
+     "bukti": "atempo 1,08 sesuai L4 (35,1 -> 32,5 dtk); durasi 32,73; detik mati 6%; beku 0,3; G1 1,16x"
+    },
+    "L5": {
+     "status": "selesai",
+     "bukti": "GAJIMU? berdenyut sejak frame 0; RP0 dicap + kartu dan dompet bergetar; +3 JT jatuh ke kartu; = 1.125 dicap; batang 30->45 dengan hitungan naik; SUDAH/BELUM memantul bergantian; pita atas/bawah tanpa teks"
+    },
+    "L6": {
+     "status": "selesai",
+     "bukti": "campur-v2.py -13,5 LUFS, TP -3,4, 77 SFX, musik beat-pelan di-ducking; qc/uji-a..d.jpg dan final-v2-retensi.jpg dilihat"
+    },
+    "L7": {
+     "status": "selesai",
+     "bukti": "final-v2.mp4 ter-push ke reels-11-des-gaji-sendiri/"
+    }
+   },
+   "tabel_selisih": [
+    {
+     "ukuran": "durasi_dtk",
+     "ref": 30.87,
+     "dasar": 36.0,
+     "baru": 32.73,
+     "target": "30-34"
+    },
+    {
+     "ukuran": "detik_mati_persen",
+     "ref": 3,
+     "dasar": 33,
+     "baru": 6,
+     "target": "<= 10"
+    },
+    {
+     "ukuran": "frame_beku_terlama_dtk",
+     "ref": 0.3,
+     "dasar": 1.1,
+     "baru": 0.3,
+     "target": "<= 0,5"
+    },
+    {
+     "ukuran": "jumlah_sfx",
+     "ref": 73,
+     "dasar": "18 klik",
+     "baru": 77,
+     "target": ">= 30"
+    },
+    {
+     "ukuran": "g1_tenaga_hook",
+     "ref": "1,31x",
+     "dasar": "0,76x",
+     "baru": "1,16x",
+     "target": ">= 1,0"
+    },
+    {
+     "ukuran": "retensi_gerbang",
+     "ref": "6/6",
+     "dasar": "3/6",
+     "baru": "6/6",
+     "target": "6/6"
+    },
+    {
+     "ukuran": "lufs",
+     "ref": -13.4,
+     "dasar": null,
+     "baru": -13.5,
+     "target": "-13,5"
+    },
+    {
+     "ukuran": "true_peak_db",
+     "ref": -3.6,
+     "dasar": null,
+     "baru": -3.4,
+     "target": "<= -1,5"
+    },
+    {
+     "ukuran": "cek_format",
+     "ref": "10/11",
+     "dasar": null,
+     "baru": "10/11",
+     "target": "11/11"
+    },
+    {
+     "ukuran": "suara",
+     "ref": "SiYanto",
+     "dasar": "tidak ada",
+     "baru": "SiYanto",
+     "target": "SiYanto"
+    }
+   ],
+   "final": {
+    "berkas": "video/2026-12-10-gaji-sendiri/final-v2.mp4",
+    "md5": "558b4d43d00185cfb05987b638bdbfba",
+    "byte": 13525156,
+    "durasi": 32.73,
+    "resolusi": "1080x1920",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/c4a7773c7b01ee18dfa0460cc3b324ba23d68a4d/reels-11-des-gaji-sendiri/final-v2.mp4",
+    "folder_media": "reels-11-des-gaji-sendiri"
+   },
+   "vo": {
+    "suara": "SiYanto erExAgyOw4s9G388S84z",
+    "mp3": "video/2026-12-10-gaji-sendiri/vo/vo-penuh.mp3",
+    "pembuatan_baru": 1,
+    "regang_tempo": "atempo 1,08 (diminta L4)",
+    "versi": "antusias stability 0,30 / style 0,55, teks sama persis dengan riwayat m1msWLxhakamDO2oG361; versi datar vo/vo-penuh-datar.mp3, sebelum atempo vo/vo-penuh-antusias.mp3"
+   },
+   "musik": "beat-pelan; profil 4 dtk selisih 0,7 LU",
+   "caption": "video/2026-12-10-gaji-sendiri/caption.txt",
+   "caption_tiktok": "video/2026-12-10-gaji-sendiri/caption-tiktok.txt",
+   "usul_tayang": "Jum 11 Des 12.00",
+   "catatan_jujur": [
+    "VO riwayat ternyata datar (stability 0,5, style 0); dibuat ulang 1 kali gaya antusias sesuai izin L6",
+    "atempo 1,08 dipakai karena L4 memintanya; aturan permanen biasanya melarang regang tempo, Felix yang menilai bindeng atau tidak",
+    "cek-format 10/11: V4 LRA 0,9 (sama seperti referensi)",
+    "waktu adegan berbeda dari 0 / 6,03 / 10,99 ... di dokumen karena VO antusias + atempo; urutan dan isi adegan tetap",
+    "Manager tidak mendengar audio; Felix yang menilai",
+    "caption.txt dan caption-tiktok.txt (dari cloud, persis) tetap di folder video; alat push hanya menerima JPEG/MP4/MOV jadi tidak ikut di-push",
+    "tidak diunggah"
+   ],
+   "felix": null,
+   "pertanyaan": "Mirip referensi? Unggah menunggu jawaban Felix"
   }
  ],
  "catatan": [
@@ -3286,6 +3429,12 @@
    "agent": "A1",
    "tugas": "rombak total v2 carousel naik-harga gaya referensi tersimpan (Kam 10 Des 16.00, menunggu Felix)",
    "bukti": "carousel/2026-12-10-naik-harga/unggah-v2/",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "rombak Reels gaji-sendiri v2 dari referensi bahan-kebuang (menunggu Felix)",
+   "bukti": "video/2026-12-10-gaji-sendiri/final-v2.mp4",
    "status": "selesai"
   }
  ],
