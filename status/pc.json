@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T15:14:27+07:00",
+ "diperbarui": "2026-12-10T15:35:19+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3324,10 +3324,10 @@
    "slug": "2026-12-11-pak-teras-gajian",
    "format": "reels",
    "seri": "S-D",
-   "status": "selesai-menunggu-felix",
+   "status": "siap-unggah",
    "menggantikan": "2026-12-10-gaji-sendiri (konsep diganti atas permintaan Felix 10 Des)",
    "referensi": "video/_referensi-gaya/ 'Juragan kos'; v2 animasi 3D bergerak (Three.js, adegan-3d.html) atas permintaan Felix: bukan foto 3D",
-   "diperbarui": "2026-12-10T15:14:27+07:00",
+   "diperbarui": "2026-12-10T15:35:19+07:00",
    "keputusan_felix": [
     "gaya 3D chibi realistis (tokoh kartun AI, tanpa lipsync, bukan testimoni)",
     "hook: Warungnya ramai tiap hari. Tapi Pak Teras belum pernah gajian.",
@@ -3350,11 +3350,11 @@
     "cek_tulisan": "naskah, caption, caption TikTok 0 KRITIS"
    },
    "final": {
-    "berkas": "video/2026-12-11-pak-teras-gajian/final.mp4",
-    "md5": "9cfb4b44c8f612013c8e05f806570b24",
-    "byte": 21442003,
+    "berkas": "video/2026-12-11-pak-teras-gajian/final-3d.mp4",
+    "md5": "baccff648e48be0924c93f5b0c41ba9a",
+    "byte": 13618720,
     "resolusi": "1080x1920",
-    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/cb9010b4458b82847a9090109adc8d9dbbbe3925/reels-11-des-pak-teras-gajian/final.mp4",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/1fff360aa6b285b2acb00201768c9b7ddc16e673/reels-11-des-pak-teras-gajian/final-3d.mp4",
     "folder_media": "reels-11-des-pak-teras-gajian"
    },
    "vo": {
@@ -3369,8 +3369,8 @@
     "Manager tidak mendengar audio",
     "tidak diunggah"
    ],
-   "felix": null,
-   "pertanyaan": "Cocok konsepnya? Unggah menunggu jawaban Felix"
+   "felix": "Cocok (10 Des, gaya animasi 3D)",
+   "pertanyaan": "Unggah menunggu Felix mengetik unggah"
   }
  ],
  "catatan": [
@@ -3493,6 +3493,12 @@
    "agent": "A6",
    "tugas": "Reels cerita Pak Teras 3D chibi (pengganti gaji-sendiri v2, menunggu Felix)",
    "bukti": "video/2026-12-11-pak-teras-gajian/final.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "Reels cerita Pak Teras 3D chibi (pengganti gaji-sendiri v2, menunggu Felix)",
+   "bukti": "video/2026-12-11-pak-teras-gajian/final-3d.mp4",
    "status": "selesai"
   }
  ],
