@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T14:10:29+07:00",
+ "diperbarui": "2026-12-10T15:14:27+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3326,8 +3326,8 @@
    "seri": "S-D",
    "status": "selesai-menunggu-felix",
    "menggantikan": "2026-12-10-gaji-sendiri (konsep diganti atas permintaan Felix 10 Des)",
-   "referensi": "video/_referensi-gaya/ 'Juragan kos' (tokoh 3D chibi berekspresi)",
-   "diperbarui": "2026-12-10T14:10:29+07:00",
+   "referensi": "video/_referensi-gaya/ 'Juragan kos'; v2 animasi 3D bergerak (Three.js, adegan-3d.html) atas permintaan Felix: bukan foto 3D",
+   "diperbarui": "2026-12-10T15:14:27+07:00",
    "keputusan_felix": [
     "gaya 3D chibi realistis (tokoh kartun AI, tanpa lipsync, bukan testimoni)",
     "hook: Warungnya ramai tiap hari. Tapi Pak Teras belum pernah gajian.",
@@ -3340,9 +3340,9 @@
    "qc": {
     "durasi": 31.37,
     "retensi": "6/6",
-    "g1": "1,14x",
-    "detik_mati_persen": 31,
-    "beku_terlama": 0.7,
+    "g1": "1,28x",
+    "detik_mati_persen": 16,
+    "beku_terlama": 0.3,
     "sfx": 55,
     "lufs": -13.5,
     "true_peak_db": -3.6,
@@ -3351,8 +3351,8 @@
    },
    "final": {
     "berkas": "video/2026-12-11-pak-teras-gajian/final.mp4",
-    "md5": "722cbe0114d0d0e4669151f1dce8890b",
-    "byte": 19044378,
+    "md5": "9cfb4b44c8f612013c8e05f806570b24",
+    "byte": 21442003,
     "resolusi": "1080x1920",
     "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/cb9010b4458b82847a9090109adc8d9dbbbe3925/reels-11-des-pak-teras-gajian/final.mp4",
     "folder_media": "reels-11-des-pak-teras-gajian"
@@ -3365,7 +3365,7 @@
    "caption_tiktok": "video/2026-12-11-pak-teras-gajian/caption-tiktok.txt",
    "usul_tayang": "Jum 11 Des 12.00",
    "catatan_jujur": [
-    "detik mati 31% (gerbang 35%); gambar diam digerakkan kode, bukan klip video",
+    "tokoh 3D dibangun dengan kode (Three.js), tampilan lebih sederhana dari gambar AI; versi foto disimpan final-v1-foto.mp4",
     "Manager tidak mendengar audio",
     "tidak diunggah"
    ],
