@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-11T11:46:07+07:00",
+ "diperbarui": "2026-12-11T12:19:11+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3387,43 +3387,44 @@
    "b25": true,
    "dokumen": "claude/produksi-2026-12-11-bon-dulu.md",
    "referensi": "video/2026-12-11-pak-teras-gajian/final-3d.mp4 + adegan-3d.html (L1, satu referensi)",
-   "diperbarui": "2026-12-11T11:46:07+07:00",
+   "diperbarui": "2026-12-11T12:19:11+07:00",
    "selisih": {
-    "durasi": "31,4 -> 28,0 -> 28,6",
-    "detik_mati": "16% -> 29% -> 21%",
-    "beku": "0,3 -> 0,9 -> 0,6",
-    "sfx": "55 -> 15 klik -> 50",
-    "g1": "1,28x -> 1,01x -> 1,25x",
+    "durasi": "31,4 -> 28,0 -> 32,1",
+    "detik_mati": "16% -> 29% -> 6%",
+    "beku": "0,3 -> 0,9 -> 0,5",
+    "sfx": "55 -> 15 klik -> 54",
+    "g1": "1,28x -> 1,01x -> 0,90x",
     "retensi": "6/6 -> 5/6 -> 6/6",
     "cek_format": "11/11 -> 10/11 -> 11/11",
     "suara": "SiYanto -> tidak ada -> SiYanto"
    },
    "qc": {
-    "durasi": 28.6,
+    "durasi": 32.1,
     "retensi": "6/6",
-    "g1": "1,25x",
-    "detik_mati_persen": 21,
-    "beku_terlama": 0.6,
-    "sfx": 50,
-    "lufs": -13.4,
-    "true_peak_db": -2.4,
-    "lra": 5.5,
+    "g1": "0,90x",
+    "detik_mati_persen": 6,
+    "beku_terlama": 0.5,
+    "sfx": 54,
+    "lufs": -13.5,
+    "true_peak_db": -2.6,
+    "lra": 5.7,
     "cek_format": "11/11",
-    "stempel": "88/93 kata cocok",
+    "stempel": "104/104 kata cocok",
+    "revisi": "v2 paradoks Pak Soni (Felix 11 Des): hook pelanggan setia = rugi, ending loop ke detik 0, CTA follow",
     "cek_tulisan": "caption 0 KRITIS (SARAN S4), caption TikTok lolos"
    },
    "final": {
     "berkas": "video/2026-12-11-bon-dulu/final-3d.mp4",
-    "md5": "fbf04ff089b6bd774942002d79733d4e",
-    "byte": 12165880,
+    "md5": "6a57b3cd5a304d82bde9fd8439d878fe",
+    "byte": 14355772,
     "resolusi": "1080x1920",
     "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/cb09f35fa09ee418e93ccfffbf38f2434df52a4a/reels-11-des-bon-dulu/final-3d.mp4",
     "folder_media": "reels-11-des-bon-dulu"
    },
    "vo": {
     "suara": "SiYanto erExAgyOw4s9G388S84z",
-    "sumber": "riwayat ElevenLabs lWu98PCKOkI8VE5I91r9 (tidak dibuat ulang, 0 kredit tambahan)",
-    "durasi": 27.45
+    "sumber": "naskah-v2.txt, setelan sama dengan riwayat lWu98PCKOkI8VE5I91r9 (611 karakter)",
+    "durasi": 31.72
    },
    "caption": "video/2026-12-11-bon-dulu/caption.txt",
    "caption_tiktok": "video/2026-12-11-bon-dulu/caption-tiktok.txt",
@@ -3431,8 +3432,8 @@
    "peta_referensi": "video/2026-12-11-bon-dulu/peta-referensi.md",
    "usul_tayang": "Jum 11 Des 19.30 (12.00 terlewat)",
    "catatan_jujur": [
-    "detik mati 21% dan beku 0,6 dtk: lolos gerbang (35% / 0,8) tapi belum target arahan (<=10% / <=0,5)",
-    "caption TikTok 207 karakter sebelum tagar, di atas batas 150 (B17); dibiarkan persis sesuai arahan, perlu keputusan Felix sebelum unggah TikTok",
+    "naskah dan caption diubah atas permintaan Felix (v2 paradoks, nama Pak Soni); v1 disimpan final-3d-v1.mp4",
+    "G1 hook 0,90x: lolos (min 0,80) tapi di bawah target 1,10",
     "caption.txt dan caption-tiktok.txt tidak di-push ke folder media: unggah_media.py hanya menerima JPEG/MP4/MOV",
     "Manager tidak mendengar audio",
     "tidak diunggah"
