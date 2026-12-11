@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T16:41:18+07:00",
+ "diperbarui": "2026-12-11T11:46:07+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3377,6 +3377,68 @@
     "tiktok": "https://www.tiktok.com/@fast4project/video/7717607627085204743",
     "waktu": "2026-12-10"
    }
+  },
+  {
+   "slug": "2026-12-11-bon-dulu",
+   "format": "reels",
+   "seri": "S-D",
+   "jalur": "B",
+   "status": "selesai-menunggu-felix",
+   "b25": true,
+   "dokumen": "claude/produksi-2026-12-11-bon-dulu.md",
+   "referensi": "video/2026-12-11-pak-teras-gajian/final-3d.mp4 + adegan-3d.html (L1, satu referensi)",
+   "diperbarui": "2026-12-11T11:46:07+07:00",
+   "selisih": {
+    "durasi": "31,4 -> 28,0 -> 28,6",
+    "detik_mati": "16% -> 29% -> 21%",
+    "beku": "0,3 -> 0,9 -> 0,6",
+    "sfx": "55 -> 15 klik -> 50",
+    "g1": "1,28x -> 1,01x -> 1,25x",
+    "retensi": "6/6 -> 5/6 -> 6/6",
+    "cek_format": "11/11 -> 10/11 -> 11/11",
+    "suara": "SiYanto -> tidak ada -> SiYanto"
+   },
+   "qc": {
+    "durasi": 28.6,
+    "retensi": "6/6",
+    "g1": "1,25x",
+    "detik_mati_persen": 21,
+    "beku_terlama": 0.6,
+    "sfx": 50,
+    "lufs": -13.4,
+    "true_peak_db": -2.4,
+    "lra": 5.5,
+    "cek_format": "11/11",
+    "stempel": "88/93 kata cocok",
+    "cek_tulisan": "caption 0 KRITIS (SARAN S4), caption TikTok lolos"
+   },
+   "final": {
+    "berkas": "video/2026-12-11-bon-dulu/final-3d.mp4",
+    "md5": "fbf04ff089b6bd774942002d79733d4e",
+    "byte": 12165880,
+    "resolusi": "1080x1920",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/cb09f35fa09ee418e93ccfffbf38f2434df52a4a/reels-11-des-bon-dulu/final-3d.mp4",
+    "folder_media": "reels-11-des-bon-dulu"
+   },
+   "vo": {
+    "suara": "SiYanto erExAgyOw4s9G388S84z",
+    "sumber": "riwayat ElevenLabs lWu98PCKOkI8VE5I91r9 (tidak dibuat ulang, 0 kredit tambahan)",
+    "durasi": 27.45
+   },
+   "caption": "video/2026-12-11-bon-dulu/caption.txt",
+   "caption_tiktok": "video/2026-12-11-bon-dulu/caption-tiktok.txt",
+   "judul_youtube": "Bon dulu ya, Pak. Warungmu rugi berapa? #shorts",
+   "peta_referensi": "video/2026-12-11-bon-dulu/peta-referensi.md",
+   "usul_tayang": "Jum 11 Des 19.30 (12.00 terlewat)",
+   "catatan_jujur": [
+    "detik mati 21% dan beku 0,6 dtk: lolos gerbang (35% / 0,8) tapi belum target arahan (<=10% / <=0,5)",
+    "caption TikTok 207 karakter sebelum tagar, di atas batas 150 (B17); dibiarkan persis sesuai arahan, perlu keputusan Felix sebelum unggah TikTok",
+    "caption.txt dan caption-tiktok.txt tidak di-push ke folder media: unggah_media.py hanya menerima JPEG/MP4/MOV",
+    "Manager tidak mendengar audio",
+    "tidak diunggah"
+   ],
+   "felix": null,
+   "pertanyaan": "Mirip referensi? Unggah menunggu Felix"
   }
  ],
  "catatan": [
@@ -3505,6 +3567,12 @@
    "agent": "A6",
    "tugas": "Reels cerita Pak Teras 3D chibi (pengganti gaji-sendiri v2, menunggu Felix)",
    "bukti": "video/2026-12-11-pak-teras-gajian/final-3d.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "Rombak 3D Reels bon-dulu (B25, menunggu Felix)",
+   "bukti": "video/2026-12-11-bon-dulu/final-3d.mp4",
    "status": "selesai"
   }
  ],
