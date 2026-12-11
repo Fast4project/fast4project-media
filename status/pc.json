@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-11T12:20:04+07:00",
+ "diperbarui": "2026-12-11T16:49:03+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3387,7 +3387,7 @@
    "b25": true,
    "dokumen": "claude/produksi-2026-12-11-bon-dulu.md",
    "referensi": "video/2026-12-11-pak-teras-gajian/final-3d.mp4 + adegan-3d.html (L1, satu referensi)",
-   "diperbarui": "2026-12-11T12:20:04+07:00",
+   "diperbarui": "2026-12-11T16:49:03+07:00",
    "selisih": {
     "durasi": "31,4 -> 28,0 -> 32,1",
     "detik_mati": "16% -> 29% -> 6%",
@@ -3395,7 +3395,7 @@
     "sfx": "55 -> 15 klik -> 54",
     "g1": "1,28x -> 1,01x -> 0,90x",
     "retensi": "6/6 -> 5/6 -> 6/6",
-    "cek_format": "11/11 -> 10/11 -> 11/11",
+    "cek_format": "11/11 -> 10/11 -> 10/11",
     "suara": "SiYanto -> tidak ada -> SiYanto"
    },
    "qc": {
@@ -3405,20 +3405,20 @@
     "detik_mati_persen": 6,
     "beku_terlama": 0.5,
     "sfx": 54,
-    "lufs": -13.5,
-    "true_peak_db": -2.6,
-    "lra": 5.7,
-    "cek_format": "11/11",
+    "lufs": -13.4,
+    "true_peak_db": -3.0,
+    "lra": 1.6,
+    "cek_format": "10/11 (V4 LRA 1,6 gagal: lengkung volume dibuang atas permintaan Felix, narator rata)",
     "stempel": "104/104 kata cocok",
     "revisi": "v2 paradoks Pak Soni (Felix 11 Des): hook pelanggan setia = rugi, ending loop ke detik 0, CTA follow",
     "cek_tulisan": "caption 0 KRITIS (SARAN S4), caption TikTok lolos"
    },
    "final": {
     "berkas": "video/2026-12-11-bon-dulu/final-3d.mp4",
-    "md5": "6a57b3cd5a304d82bde9fd8439d878fe",
-    "byte": 14355772,
+    "md5": "1e531a796235656d99d675fc3ad6ec7c",
+    "byte": 14356199,
     "resolusi": "1080x1920",
-    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/60654ae14f144514419a1938a86c2235d54c6d6c/reels-11-des-bon-dulu/final-3d.mp4",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/d0ebf6cc354211262695eb73b4a4cedf16ce789f/reels-11-des-bon-dulu/final-3d.mp4",
     "folder_media": "reels-11-des-bon-dulu"
    },
    "vo": {
@@ -3434,6 +3434,7 @@
    "catatan_jujur": [
     "naskah dan caption diubah atas permintaan Felix (v2 paradoks, nama Pak Soni); v1 disimpan final-3d-v1.mp4",
     "G1 hook 0,90x: lolos (min 0,80) tapi di bawah target 1,10",
+    "11 Des: Felix bilang audio mengecil di tengah -> lengkung -5,5 dB dibuang, loudness per 2 dtk dalam 1,8 dB; akibatnya V4 LRA 1,6 < 3, perlu keputusan Felix sebelum unggah",
     "caption.txt dan caption-tiktok.txt tidak di-push ke folder media: unggah_media.py hanya menerima JPEG/MP4/MOV",
     "Manager tidak mendengar audio",
     "tidak diunggah"
