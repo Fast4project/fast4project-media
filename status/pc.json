@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-11T16:49:03+07:00",
+ "diperbarui": "2026-12-11T17:24:01+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3387,7 +3387,7 @@
    "b25": true,
    "dokumen": "claude/produksi-2026-12-11-bon-dulu.md",
    "referensi": "video/2026-12-11-pak-teras-gajian/final-3d.mp4 + adegan-3d.html (L1, satu referensi)",
-   "diperbarui": "2026-12-11T16:49:03+07:00",
+   "diperbarui": "2026-12-11T17:24:01+07:00",
    "selisih": {
     "durasi": "31,4 -> 28,0 -> 32,1",
     "detik_mati": "16% -> 29% -> 6%",
@@ -3434,13 +3434,13 @@
    "catatan_jujur": [
     "naskah dan caption diubah atas permintaan Felix (v2 paradoks, nama Pak Soni); v1 disimpan final-3d-v1.mp4",
     "G1 hook 0,90x: lolos (min 0,80) tapi di bawah target 1,10",
-    "11 Des: Felix bilang audio mengecil di tengah -> lengkung -5,5 dB dibuang, loudness per 2 dtk dalam 1,8 dB; akibatnya V4 LRA 1,6 < 3, perlu keputusan Felix sebelum unggah",
+    "11 Des: Felix bilang audio mengecil di tengah -> lengkung -5,5 dB dibuang, loudness per 2 dtk dalam 1,8 dB; akibatnya V4 LRA 1,6 < 3, diterima Felix",
     "caption.txt dan caption-tiktok.txt tidak di-push ke folder media: unggah_media.py hanya menerima JPEG/MP4/MOV",
     "Manager tidak mendengar audio",
     "tidak diunggah"
    ],
-   "felix": null,
-   "pertanyaan": "Mirip referensi? Unggah menunggu Felix"
+   "felix": "11 Des: v2 paradoks Pak Soni; volume rata diterima (V4 LRA 1,6 sah, aturan-permanen 11 Des)",
+   "pertanyaan": "Siap unggah, menunggu kata unggah dari Felix"
   }
  ],
  "catatan": [
