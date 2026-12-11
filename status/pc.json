@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-11T17:24:01+07:00",
+ "diperbarui": "2026-12-11T17:32:38+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3383,11 +3383,17 @@
    "format": "reels",
    "seri": "S-D",
    "jalur": "B",
-   "status": "selesai-menunggu-felix",
+   "status": "tayang",
+   "tayang": {
+    "tanggal": "2026-12-11",
+    "instagram_media_id": "17924051892523542",
+    "youtube": "https://www.youtube.com/watch?v=rB06FvUUowo",
+    "tiktok": "https://www.tiktok.com/@fast4project/video/7717992104638598406"
+   },
    "b25": true,
    "dokumen": "claude/produksi-2026-12-11-bon-dulu.md",
    "referensi": "video/2026-12-11-pak-teras-gajian/final-3d.mp4 + adegan-3d.html (L1, satu referensi)",
-   "diperbarui": "2026-12-11T17:24:01+07:00",
+   "diperbarui": "2026-12-11T17:32:38+07:00",
    "selisih": {
     "durasi": "31,4 -> 28,0 -> 32,1",
     "detik_mati": "16% -> 29% -> 6%",
@@ -3437,10 +3443,10 @@
     "11 Des: Felix bilang audio mengecil di tengah -> lengkung -5,5 dB dibuang, loudness per 2 dtk dalam 1,8 dB; akibatnya V4 LRA 1,6 < 3, diterima Felix",
     "caption.txt dan caption-tiktok.txt tidak di-push ke folder media: unggah_media.py hanya menerima JPEG/MP4/MOV",
     "Manager tidak mendengar audio",
-    "tidak diunggah"
+    "TikTok completed = terkirim, publik dicek Felix"
    ],
    "felix": "11 Des: v2 paradoks Pak Soni; volume rata diterima (V4 LRA 1,6 sah, aturan-permanen 11 Des)",
-   "pertanyaan": "Siap unggah, menunggu kata unggah dari Felix"
+   "pertanyaan": null
   }
  ],
  "catatan": [
