@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-12T16:29:56+07:00",
+ "diperbarui": "2026-12-12T16:38:35+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3453,11 +3453,17 @@
    "format": "reels",
    "seri": "S-D",
    "jalur": "B",
-   "status": "siap-unggah",
+   "status": "tayang",
    "b25": true,
+   "tayang": {
+    "tanggal": "2026-12-12",
+    "instagram_media_id": "18122471264084461",
+    "youtube": "https://www.youtube.com/watch?v=xtGsd4wmavk",
+    "tiktok": "https://www.tiktok.com/@fast4project/video/7718349126911511860"
+   },
    "dokumen": "claude/produksi-2026-12-12-antre-jam-12.md",
    "referensi": "video/2026-12-11-bon-dulu/final-3d.mp4 + templat pak-teras-gajian (L1)",
-   "diperbarui": "2026-12-12T16:29:56+07:00",
+   "diperbarui": "2026-12-12T16:38:35+07:00",
    "selisih": {
     "durasi": "32,1 -> 38,4 -> 30,4",
     "detik_mati": "6% -> - -> 6%",
@@ -3504,11 +3510,10 @@
     "claude/aturan-b31-reels-animasi-3d-tokoh.md tidak ada di folder PC",
     "dasar 2D cloud tidak tersedia lokal, angkanya dari dokumen produksi",
     "caption tidak di-push: unggah_media.py hanya menerima JPEG/MP4/MOV",
-    "audio belum didengar",
-    "belum diunggah"
+    "TikTok completed = terkirim, publik dicek Felix"
    ],
-   "felix": null,
-   "pertanyaan": "Mirip referensi? VO antusias? Unggah?"
+   "felix": "12 Des: terapkan format ini (B31); Unggah semua",
+   "pertanyaan": null
   }
  ],
  "catatan": [
@@ -3647,7 +3652,7 @@
   },
   {
    "agent": "A6",
-   "tugas": "Reels 3D antre-jam-12 (menunggu Felix)",
+   "tugas": "Reels 3D antre-jam-12 tayang",
    "bukti": "video/2026-12-14-antre-jam-12/final-3d.mp4",
    "status": "selesai"
   }
