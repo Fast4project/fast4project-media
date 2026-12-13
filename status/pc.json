@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-13T19:42:10+07:00",
+ "diperbarui": "2026-12-13T22:04:56+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3524,13 +3524,13 @@
    "b25": true,
    "dokumen": "claude/produksi-2026-12-13-es-teh.md",
    "referensi": "video/2026-12-14-antre-jam-12/final-3d.mp4 + templat pak-teras-gajian (L1)",
-   "diperbarui": "2026-12-13T19:42:10+07:00",
+   "diperbarui": "2026-12-13T22:04:56+07:00",
    "selisih": {
     "durasi": "30,4 -> 25,3 -> 34,7",
     "detik_mati": "6% -> tidak diukur -> 6%",
     "beku": "0,4 -> 0 rentang freezedetect -> 0,2",
     "sfx": "77 -> 0 -> 116",
-    "g1": "1,00x -> tidak diukur -> 1,07x",
+    "g1": "1,00x -> tidak diukur -> 1,09x",
     "retensi": "6/6 -> tidak diukur -> 6/6",
     "cek_format": "10/11 -> tidak diukur -> 10/11",
     "suara": "SiYanto antusias -> tidak ada -> SiYanto antusias"
@@ -3538,11 +3538,11 @@
    "qc": {
     "durasi": 34.7,
     "retensi": "6/6",
-    "g1": "1,07x",
+    "g1": "1,09x",
     "detik_mati_persen": 6,
     "beku_terlama": 0.2,
     "sfx": 116,
-    "lufs": -13.4,
+    "lufs": -13.5,
     "true_peak_db": -3.3,
     "lra": 1.5,
     "cek_format": "10/11 (V4 LRA 1,5: narator rata, aturan-permanen 11 Des)",
@@ -3551,10 +3551,10 @@
    },
    "final": {
     "berkas": "video/2026-12-14-es-teh/final-3d.mp4",
-    "md5": "3cbd7c0e5147250a4ed3392bdd218787",
-    "byte": 24874878,
+    "md5": "c86d3559bc169399aa0a3be9814b2f2b",
+    "byte": 22458919,
     "resolusi": "1080x1920",
-    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/3e43ffaadd1c1e4fab93357fa7b50e80eba82d3a/reels-14-des-es-teh/final-3d.mp4",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/9323b2d6c92e95e43f5d08863cf8d09d5df1fb8a/reels-14-des-es-teh/final-3d.mp4",
     "folder_media": "reels-14-des-es-teh"
    },
    "vo": {
@@ -3568,6 +3568,7 @@
    "peta_referensi": "video/2026-12-14-es-teh/peta-referensi.md",
    "usul_tayang": "Sen 14 Des 19.30",
    "catatan_jujur": [
+    "v3 atas revisi Felix 13 Des: kipas tidak menembus muka, gelas tidak menembus kumis, empat dengan e lemah (tarikan baru disambung di 0,40-1,30 dtk)",
     "v2 atas revisi Felix 13 Des: Pak Soni, CTA follow di VO dan layar, suara, musik semangat, tokoh, kamera, teks, benda",
     "durasi 34,7 dtk: sedikit di atas target VO 28-34 B31 karena Felix meminta tempo lebih pelan",
     "caption tidak di-push: unggah_media.py hanya menerima JPEG/MP4/MOV",
