@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-12T16:38:35+07:00",
+ "diperbarui": "2026-12-13T16:26:09+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3514,6 +3514,68 @@
    ],
    "felix": "12 Des: terapkan format ini (B31); Unggah semua",
    "pertanyaan": null
+  },
+  {
+   "slug": "2026-12-14-es-teh",
+   "format": "reels",
+   "seri": "S-D",
+   "jalur": "B",
+   "status": "siap-unggah",
+   "b25": true,
+   "dokumen": "claude/produksi-2026-12-13-es-teh.md",
+   "referensi": "video/2026-12-14-antre-jam-12/final-3d.mp4 + templat pak-teras-gajian (L1)",
+   "diperbarui": "2026-12-13T16:26:09+07:00",
+   "selisih": {
+    "durasi": "30,4 -> 25,3 -> 28,6",
+    "detik_mati": "6% -> tidak diukur -> 10%",
+    "beku": "0,4 -> 0 rentang freezedetect -> 0,3",
+    "sfx": "77 -> 0 -> 104",
+    "g1": "1,00x -> tidak diukur -> 1,31x",
+    "retensi": "6/6 -> tidak diukur -> 6/6",
+    "cek_format": "10/11 -> tidak diukur -> 10/11",
+    "suara": "SiYanto antusias -> tidak ada -> SiYanto antusias"
+   },
+   "qc": {
+    "durasi": 28.6,
+    "retensi": "6/6",
+    "g1": "1,31x",
+    "detik_mati_persen": 10,
+    "beku_terlama": 0.3,
+    "sfx": 104,
+    "lufs": -13.5,
+    "true_peak_db": -3.2,
+    "lra": 1.5,
+    "cek_format": "10/11 (V4 LRA 1,5: narator rata, aturan-permanen 11 Des)",
+    "stempel": "64/72 kata cocok",
+    "cek_tulisan": "naskah dan caption KRITIS 0"
+   },
+   "final": {
+    "berkas": "video/2026-12-14-es-teh/final-3d.mp4",
+    "md5": "fef41d813dce4e15512eef52c7f6b63a",
+    "byte": 14122614,
+    "resolusi": "1080x1920",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/7022ea75ee653a65a5af995cb89c80d188d68181/reels-14-des-es-teh/final-3d.mp4",
+    "folder_media": "reels-14-des-es-teh"
+   },
+   "vo": {
+    "suara": "SiYanto erExAgyOw4s9G388S84z",
+    "sumber": "BbGaVY7umi5cchylgL50 terukur datar, dibuat ulang 1x resep antusias B31, teks sama",
+    "durasi": 28.25,
+    "jeda": "3,5 dtk di 9 batas kalimat, tanpa regang tempo"
+   },
+   "caption": "video/2026-12-14-es-teh/caption.txt",
+   "caption_tiktok": "video/2026-12-14-es-teh/caption-tiktok.txt",
+   "peta_referensi": "video/2026-12-14-es-teh/peta-referensi.md",
+   "usul_tayang": "Sen 14 Des 19.30",
+   "catatan_jujur": [
+    "nama tokoh Pak Teras mengikuti naskah; antre-jam-12 dan B31 memakai Pak Soni",
+    "CTA follow hanya di caption karena kata VO dikunci; B31 memintanya di VO dan layar",
+    "caption tidak di-push: unggah_media.py hanya menerima JPEG/MP4/MOV",
+    "audio dinilai dengan alat ukur, belum didengar",
+    "belum diunggah"
+   ],
+   "felix": null,
+   "pertanyaan": "Unggah es-teh?"
   }
  ],
  "catatan": [
@@ -3654,6 +3716,12 @@
    "agent": "A6",
    "tugas": "Reels 3D antre-jam-12 tayang",
    "bukti": "video/2026-12-14-antre-jam-12/final-3d.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "Reels 3D es-teh (menunggu Felix)",
+   "bukti": "video/2026-12-14-es-teh/final-3d.mp4",
    "status": "selesai"
   }
  ],
