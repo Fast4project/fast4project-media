@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-14T08:26:10+07:00",
+ "diperbarui": "2026-12-14T14:03:01+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3520,11 +3520,11 @@
    "format": "reels",
    "seri": "S-D",
    "jalur": "B",
-   "status": "siap-unggah",
+   "status": "tayang",
    "b25": true,
    "dokumen": "claude/produksi-2026-12-13-es-teh.md",
    "referensi": "video/2026-12-14-antre-jam-12/final-3d.mp4 + templat pak-teras-gajian (L1)",
-   "diperbarui": "2026-12-14T08:26:10+07:00",
+   "diperbarui": "2026-12-14T14:03:01+07:00",
    "selisih": {
     "durasi": "30,4 -> 25,3 -> 34,7",
     "detik_mati": "6% -> tidak diukur -> 6%",
@@ -3574,10 +3574,15 @@
     "durasi 34,7 dtk: sedikit di atas target VO 28-34 B31 karena Felix meminta tempo lebih pelan",
     "caption tidak di-push: unggah_media.py hanya menerima JPEG/MP4/MOV",
     "audio dinilai dengan alat ukur, belum didengar",
-    "belum diunggah"
+    "diunggah 14 Des atas konfirmasi Felix: Unggah semua"
    ],
-   "felix": null,
-   "pertanyaan": "Unggah es-teh?"
+   "felix": "Unggah semua (14 Des)",
+   "pertanyaan": null,
+   "tautan": {
+    "instagram": "https://www.instagram.com/reel/Dg63tt3Iq-F/",
+    "youtube": "https://www.youtube.com/watch?v=3d6_2hkVVRw",
+    "tiktok": "https://www.tiktok.com/@fast4project/video/7719030130143710471"
+   }
   }
  ],
  "catatan": [
@@ -3722,7 +3727,7 @@
   },
   {
    "agent": "A6",
-   "tugas": "Reels 3D es-teh (menunggu Felix)",
+   "tugas": "Reels 3D es-teh (tayang di tiga platform)",
    "bukti": "video/2026-12-14-es-teh/final-3d.mp4",
    "status": "selesai"
   }
