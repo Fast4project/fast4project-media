@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-14T16:45:50+07:00",
+ "diperbarui": "2026-12-14T16:51:42+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3589,11 +3589,11 @@
    "format": "reels",
    "seri": "S-D",
    "jalur": "B",
-   "status": "siap-unggah",
+   "status": "tayang",
    "b25": true,
    "dokumen": "claude/produksi-2026-12-13-harga-teman.md",
    "referensi": "video/2026-12-14-antre-jam-12/final-3d.mp4 + templat pak-teras-gajian (L1)",
-   "diperbarui": "2026-12-14T16:45:50+07:00",
+   "diperbarui": "2026-12-14T16:51:42+07:00",
    "selisih": {
     "durasi": "30,3 -> 27,9 -> 35,75",
     "detik_mati": "6% -> 36% -> 8%",
@@ -3639,10 +3639,16 @@
     "slot dan tenggat dokumen (Sen 11.30 / 12.00) terlewat",
     "Pak Teras diganti Pak Soni dan ajakan follow ditambahkan: pilihan Felix 14 Des",
     "caption tidak di-push: unggah_media.py hanya menerima JPEG/MP4/MOV",
-    "audio dinilai dengan alat ukur, belum didengar"
+    "audio dinilai dengan alat ukur, belum didengar",
+    "diunggah 14 Des atas konfirmasi Felix: Unggah semua"
    ],
-   "felix": null,
-   "pertanyaan": "Mirip referensi? VO antusias? Unggah atau revisi?"
+   "felix": "Unggah semua (14 Des)",
+   "pertanyaan": null,
+   "tautan": {
+    "instagram": "https://www.instagram.com/reel/Dg7K9gBqDJY/",
+    "youtube": "https://www.youtube.com/watch?v=GiepZvLfFAE",
+    "tiktok": null
+   }
   }
  ],
  "catatan": [
@@ -3793,7 +3799,7 @@
   },
   {
    "agent": "A6",
-   "tugas": "Reels 3D harga-teman (siap unggah, menunggu Felix)",
+   "tugas": "Reels 3D harga-teman (tayang)",
    "bukti": "video/2026-12-14-harga-teman/final-3d.mp4",
    "status": "selesai"
   }
