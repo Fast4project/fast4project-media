@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-14T14:03:01+07:00",
+ "diperbarui": "2026-12-14T16:45:50+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3583,6 +3583,66 @@
     "youtube": "https://www.youtube.com/watch?v=3d6_2hkVVRw",
     "tiktok": "https://www.tiktok.com/@fast4project/video/7719030130143710471"
    }
+  },
+  {
+   "slug": "2026-12-14-harga-teman",
+   "format": "reels",
+   "seri": "S-D",
+   "jalur": "B",
+   "status": "siap-unggah",
+   "b25": true,
+   "dokumen": "claude/produksi-2026-12-13-harga-teman.md",
+   "referensi": "video/2026-12-14-antre-jam-12/final-3d.mp4 + templat pak-teras-gajian (L1)",
+   "diperbarui": "2026-12-14T16:45:50+07:00",
+   "selisih": {
+    "durasi": "30,3 -> 27,9 -> 35,75",
+    "detik_mati": "6% -> 36% -> 8%",
+    "beku": "0,4 -> 1,0 -> 0,3",
+    "sfx": "77 -> 0 -> 118",
+    "g1": "1,00x -> 0,63x -> 1,14x",
+    "retensi": "6/6 -> 3/6 -> 6/6",
+    "cek_format": "10/11 -> tidak diukur -> 10/11",
+    "suara": "antusias -> tidak ada -> antusias",
+    "loop": "ya -> tidak dicek -> ya"
+   },
+   "qc": {
+    "durasi": 35.75,
+    "retensi": "6/6",
+    "g1": "1,14x",
+    "detik_mati_persen": 8,
+    "beku_terlama": 0.3,
+    "sfx": 118,
+    "lufs": -13.4,
+    "true_peak_db": -3.1,
+    "lra": 1.9,
+    "cek_format": "10/11 (V4 LRA 1,9: narator rata, aturan-permanen 11 Des)",
+    "cek_tulisan": "naskah dan caption KRITIS 0"
+   },
+   "final": {
+    "berkas": "video/2026-12-14-harga-teman/final-3d.mp4",
+    "md5": "0d866bad713e18afa1cf8adfabf7f538",
+    "byte": 26842870,
+    "resolusi": "1080x1920",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/492d83e904cff10de77ab0d12039cb0454b77273/reels-14-des-harga-teman/final-3d.mp4",
+    "folder_media": "reels-14-des-harga-teman"
+   },
+   "vo": {
+    "suara": "SiYanto erExAgyOw4s9G388S84z",
+    "sumber": "pilihan Felix 14 Des (pilihan-B): stability 0,28, style 0,60, speed 0,86",
+    "durasi": 35.51
+   },
+   "caption": "video/2026-12-14-harga-teman/caption.txt",
+   "caption_tiktok": "video/2026-12-14-harga-teman/caption-tiktok.txt",
+   "peta_referensi": "video/2026-12-14-harga-teman/peta-referensi.md",
+   "usul_tayang": "slot kosong berikutnya (Sen 14 Des 12.00 sudah lewat)",
+   "catatan_jujur": [
+    "slot dan tenggat dokumen (Sen 11.30 / 12.00) terlewat",
+    "Pak Teras diganti Pak Soni dan ajakan follow ditambahkan: pilihan Felix 14 Des",
+    "caption tidak di-push: unggah_media.py hanya menerima JPEG/MP4/MOV",
+    "audio dinilai dengan alat ukur, belum didengar"
+   ],
+   "felix": null,
+   "pertanyaan": "Mirip referensi? VO antusias? Unggah atau revisi?"
   }
  ],
  "catatan": [
@@ -3729,6 +3789,12 @@
    "agent": "A6",
    "tugas": "Reels 3D es-teh (tayang di tiga platform)",
    "bukti": "video/2026-12-14-es-teh/final-3d.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "Reels 3D harga-teman (siap unggah, menunggu Felix)",
+   "bukti": "video/2026-12-14-harga-teman/final-3d.mp4",
    "status": "selesai"
   }
  ],
