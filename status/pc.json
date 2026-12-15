@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-14T16:52:31+07:00",
+ "diperbarui": "2026-12-15T12:00:00+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3649,6 +3649,62 @@
     "youtube": "https://www.youtube.com/watch?v=GiepZvLfFAE",
     "tiktok": "https://www.tiktok.com/@fast4project/video/7719095019738500360"
    }
+  },
+  {
+   "slug": "perbaiki-landing-lynk",
+   "status": "selesai",
+   "diperbarui": "2026-12-15T12:00:00+07:00",
+   "butir": {
+    "1": {
+     "nama": "tombol hero + penutup ke ig.me/m/fast4project",
+     "status": "diubah",
+     "hasil": "kedua tombol ke https://ig.me/m/fast4project; teks tombol tetap; diuji klik dari tampilan publik (diarahkan ke DM fast4project, minta login IG bila belum masuk)"
+    },
+    "2": {
+     "nama": "First Review: flash sale, stok, digital, deskripsi",
+     "status": "diubah",
+     "hasil": "flash sale sudah mati, stok sudah Unlimited, platform digital (Other) tanpa kurir sejak sebelumnya, tidak diubah; deskripsi diganti 3 kalimat persis; harga tetap Rp0; publik: tanpa timer, tanpa stok 0, deskripsi tampil, Book Now ke checkout Rp0"
+    },
+    "3": {
+     "nama": "baris harga di hero",
+     "status": "diubah",
+     "hasil": "'Mulai Rp295.000 · bedah 3 temuan gratis dulu' tampil satu baris di HP 390px, di atas tombol, tanpa gulir"
+    },
+    "4": {
+     "nama": "status Master Deck",
+     "status": "dicek",
+     "hasil": "sudah terbit dan terbuka publik, Rp495.000, deskripsi ada, Book Now sampai checkout; draft-products hanya nama folder gambar; gambar kecil di checkout masih versi lama"
+    },
+    "5": {
+     "nama": "4 tombol Lihat dari tampilan publik",
+     "status": "dicek",
+     "hasil": "Launch Rp295.000, Scale Rp495.000, Showcase Rp795.000, Master Deck Rp495.000; keempatnya ada deskripsi dan sampai checkout (tidak dibayar); nol teks [diisi Felix], nol deskripsi kosong"
+    }
+   },
+   "tangkapan_layar": [
+    "paket/landing-lynk/sebelum-landing-hp.jpg",
+    "paket/landing-lynk/sebelum-landing-penuh.png",
+    "paket/landing-lynk/sebelum-first-review-hp.jpg",
+    "paket/landing-lynk/sebelum-first-review-publik.jpg",
+    "paket/landing-lynk/sebelum-first-review-editor-harga.jpg",
+    "paket/landing-lynk/sesudah-landing-hp-atas.jpg",
+    "paket/landing-lynk/sesudah-landing-hp-bawah.jpg",
+    "paket/landing-lynk/sesudah-landing-penuh.png",
+    "paket/landing-lynk/sesudah-first-review-hp.jpg",
+    "paket/landing-lynk/cek-launch-checkout.jpg",
+    "paket/landing-lynk/cek-masterdeck-publik.jpg",
+    "paket/landing-lynk/cek-masterdeck-checkout.jpg",
+    "paket/landing-lynk/cek-first-review-checkout.jpg"
+   ],
+   "pertanyaan": [
+    {
+     "tanya": "Gambar kecil Master Deck di halaman checkout masih versi lama ('Bangun Deck dari Nol'). Ganti ke gambar baru?",
+     "opsi": [
+      "Ganti ke gambar halaman produk (Rekomendasi)",
+      "Biarkan dulu"
+     ]
+    }
+   ]
   }
  ],
  "catatan": [
@@ -3801,6 +3857,12 @@
    "agent": "A6",
    "tugas": "Reels 3D harga-teman (tayang)",
    "bukti": "video/2026-12-14-harga-teman/final-3d.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A5",
+   "tugas": "perbaiki landing Lynk.id (tombol DM, baris harga, deskripsi First Review) + cek 4 produk",
+   "bukti": "paket/landing-lynk/",
    "status": "selesai"
   }
  ],
