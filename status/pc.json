@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-15T12:00:00+07:00",
+ "diperbarui": "2026-12-15T12:30:00+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3672,8 +3672,8 @@
     },
     "4": {
      "nama": "status Master Deck",
-     "status": "dicek",
-     "hasil": "sudah terbit dan terbuka publik, Rp495.000, deskripsi ada, Book Now sampai checkout; draft-products hanya nama folder gambar; gambar kecil di checkout masih versi lama"
+     "status": "dicek + diubah",
+     "hasil": "sudah terbit dan terbuka publik, Rp495.000, deskripsi ada, Book Now sampai checkout; draft-products hanya nama folder gambar; gambar kecil di checkout masih versi lama; gambar kecil checkout diganti ke gambar halaman produk (jawaban Felix 15 Des: ganti)"
     },
     "5": {
      "nama": "4 tombol Lihat dari tampilan publik",
@@ -3694,17 +3694,10 @@
     "paket/landing-lynk/cek-launch-checkout.jpg",
     "paket/landing-lynk/cek-masterdeck-publik.jpg",
     "paket/landing-lynk/cek-masterdeck-checkout.jpg",
-    "paket/landing-lynk/cek-first-review-checkout.jpg"
+    "paket/landing-lynk/cek-first-review-checkout.jpg",
+    "paket/landing-lynk/sesudah-masterdeck-thumbnail-editor.jpg"
    ],
-   "pertanyaan": [
-    {
-     "tanya": "Gambar kecil Master Deck di halaman checkout masih versi lama ('Bangun Deck dari Nol'). Ganti ke gambar baru?",
-     "opsi": [
-      "Ganti ke gambar halaman produk (Rekomendasi)",
-      "Biarkan dulu"
-     ]
-    }
-   ]
+   "pertanyaan": []
   }
  ],
  "catatan": [
