@@ -3704,7 +3704,7 @@
    "format": "reels",
    "seri": "S-D",
    "jalur": "B",
-   "status": "siap-unggah",
+   "status": "terjadwal",
    "b25": true,
    "dokumen": "claude/produksi-2026-12-14-kembalian.md (VO BARU 16 Des)",
    "referensi": "video/2026-12-14-antre-jam-12/final-3d.mp4 + templat pak-teras-gajian (L1)",
@@ -3758,8 +3758,14 @@
     "audio dinilai dengan alat ukur, belum didengar Felix",
     "papan follow memakai ponsel f4p (seperti harga-teman), bukan papan es-teh"
    ],
-   "felix": null,
-   "pertanyaan": "Unggah semua (IG + YouTube + TikTok)?"
+   "felix": "besok unggah otomatis ya jam 12 siang (16 Des)",
+   "pertanyaan": null,
+   "jadwal": "2026-12-17T12:00:00+07:00",
+   "tautan": {
+    "youtube": "https://www.youtube.com/watch?v=4peUwUzlOWM (privat sampai 12.00)",
+    "tiktok": "terjadwal vidIQ",
+    "instagram": "tugas terjadwal 12.00"
+   }
   }
  ],
  "catatan": [
