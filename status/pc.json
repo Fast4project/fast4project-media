@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-15T12:30:00+07:00",
+ "diperbarui": "2026-12-16T23:00:42+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3698,6 +3698,68 @@
     "paket/landing-lynk/sesudah-masterdeck-thumbnail-editor.jpg"
    ],
    "pertanyaan": []
+  },
+  {
+   "slug": "2026-12-16-kembalian",
+   "format": "reels",
+   "seri": "S-D",
+   "jalur": "B",
+   "status": "siap-unggah",
+   "b25": true,
+   "dokumen": "claude/produksi-2026-12-14-kembalian.md (VO BARU 16 Des)",
+   "referensi": "video/2026-12-14-antre-jam-12/final-3d.mp4 + templat pak-teras-gajian (L1)",
+   "diperbarui": "2026-12-16T23:00:42+07:00",
+   "selisih": {
+    "durasi": "30,3 -> 32,7 -> 35,9",
+    "detik_mati": "6% -> 58% -> 8%",
+    "beku": "0,4 -> 0,5 -> 0,5",
+    "sfx": "77 -> 0 -> 121",
+    "g1": "1,00x -> 0,26x -> 1,12x",
+    "retensi": "6/6 -> 3/6 -> 6/6",
+    "cek_format": "10/11 -> tanpa suara -> 10/11",
+    "suara": "antusias -> tidak ada -> SiYanto Baru dipercepat 1,10",
+    "loop": "ya -> tata letak sama -> ya (beda piksel 4,4%)"
+   },
+   "qc": {
+    "durasi": 35.94,
+    "retensi": "6/6",
+    "g1": "1,12x",
+    "detik_mati_persen": 8,
+    "beku_terlama": 0.5,
+    "sfx": 121,
+    "lufs": -13.4,
+    "true_peak_db": -3.0,
+    "lra": 1.2,
+    "cek_format": "10/11 (V4 LRA 1,2: narator rata, aturan-permanen 11 Des)",
+    "cek_tulisan": "caption KRITIS 0 (SARAN S4/S6)"
+   },
+   "final": {
+    "berkas": "video/2026-12-16-kembalian/final-3d.mp4",
+    "md5": "4c20ace0cc59f007cf743b34f9cbf82b",
+    "byte": 14976540,
+    "resolusi": "1080x1920",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/a52636ec8551843c722e921c98560d53e1bd5274/reels-16-des-kembalian/final-3d.mp4",
+    "folder_media": "reels-16-des-kembalian"
+   },
+   "vo": {
+    "suara": "SiYanto Baru aDuwHAxTL5cbdVtOEV0o",
+    "sumber": "riwayat jU0e0VWmRXO6WIjn9kOb (39,47 dtk) -> atempo 1,10 = 35,89 dtk; stempel diukur ulang dari file yang sudah dipercepat",
+    "durasi": 35.89
+   },
+   "caption_isi": "Laci Pak Soni penuh uang. Justru gara-gara itu, pembelinya pulang.\n\nPakai angka Mie Ayam Teras: jual 15 ribu, bahan 7 ribu, sisa 8 ribu. Pembeli bayar 50 ribu, kembaliannya 35 ribu, tapi isi laci lembaran 100 ribu semua. Tiap hari 3 pembeli batal dan pindah ke warung sebelah. 3 × 8 ribu = 24 ribu sehari. Buka 25 hari, 600 ribu sebulan. Padahal uangnya ada di laci.\n\nMenurutku, tiap pagi tukar 200 ribu jadi uang kecil sebelum buka.\n\nRumus simpan: pembeli batal sehari × sisa per porsi × hari buka = uang hilang sebulan.\n\nDi warungmu pernah kehabisan kembalian? Tulis PERNAH atau BELUM di komentar.\n\nMau tahu yang lain? Follow ya.\n\nMie Ayam Teras: usaha karangan untuk portofolio. Semua angka ilustratif.\n\n#umkm #usahakuliner #tipsusaha #jualanwarung #uangkembalian",
+   "caption_tiktok_isi": "Laci penuh uang, justru pembeli pulang: 3 batal sehari = 600 ribu hilang sebulan (Mie Ayam Teras, usaha karangan, angka ilustratif). #umkm #usahakuliner #tipsusaha",
+   "caption": "video/2026-12-16-kembalian/caption.txt",
+   "caption_tiktok": "video/2026-12-16-kembalian/caption-tiktok.txt",
+   "peta_referensi": "video/2026-12-16-kembalian/peta-referensi.md",
+   "catatan_jujur": [
+    "slot Sel 15 Des 12.00 terlewat; usul tayang slot berikutnya",
+    "MP3 diambil lewat konektor ElevenLabs (kunci API di PC milik akun lama, ditolak 400)",
+    "video dikompres crf 24 (14,3 MB): push 19-27 MB ditolak GitHub 401",
+    "audio dinilai dengan alat ukur, belum didengar Felix",
+    "papan follow memakai ponsel f4p (seperti harga-teman), bukan papan es-teh"
+   ],
+   "felix": null,
+   "pertanyaan": "Unggah semua (IG + YouTube + TikTok)?"
   }
  ],
  "catatan": [
@@ -3856,6 +3918,12 @@
    "agent": "A5",
    "tugas": "perbaiki landing Lynk.id (tombol DM, baris harga, deskripsi First Review) + cek 4 produk",
    "bukti": "paket/landing-lynk/",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "Reels 3D kembalian (siap-unggah)",
+   "bukti": "video/2026-12-16-kembalian/final-3d.mp4",
    "status": "selesai"
   }
  ],
