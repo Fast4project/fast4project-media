@@ -3704,7 +3704,7 @@
    "format": "reels",
    "seri": "S-D",
    "jalur": "B",
-   "status": "terjadwal",
+   "status": "tayang",
    "b25": true,
    "dokumen": "claude/produksi-2026-12-14-kembalian.md (VO BARU 16 Des)",
    "referensi": "video/2026-12-14-antre-jam-12/final-3d.mp4 + templat pak-teras-gajian (L1)",
@@ -3765,6 +3765,12 @@
     "youtube": "https://www.youtube.com/watch?v=4peUwUzlOWM (privat sampai 12.00)",
     "tiktok": "terjadwal vidIQ",
     "instagram": "tugas terjadwal 12.00"
+   },
+   "tayang": {
+    "instagram": "https://www.instagram.com/reel/DhCfOTqBXxG/",
+    "youtube": "https://www.youtube.com/watch?v=4peUwUzlOWM",
+    "tiktok": "https://www.tiktok.com/@fast4project/video/7720133499289668871",
+    "waktu": "2026-12-17 12:00-12:36 WIB"
    }
   },
   {
