@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-17T11:59:45+07:00",
+ "diperbarui": "2026-12-17T17:11:02+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3778,11 +3778,11 @@
    "format": "reels",
    "seri": "S-D",
    "jalur": "B",
-   "status": "siap-unggah",
+   "status": "tayang",
    "b25": true,
    "dokumen": "claude/produksi-2026-12-14-porsi-ditakar.md (VO BARU 17 Des)",
    "referensi": "video/2026-12-14-antre-jam-12/final-3d.mp4 + templat pak-teras-gajian (L1)",
-   "diperbarui": "2026-12-17T11:59:45+07:00",
+   "diperbarui": "2026-12-17T17:11:02+07:00",
    "selisih": {
     "durasi": "30,3 -> 30,3 -> 33,6",
     "detik_mati": "6% -> 58% -> 6%",
@@ -3832,8 +3832,14 @@
     "audio dinilai dengan alat ukur, belum didengar Felix",
     "papan follow memakai ponsel f4p (seperti kembalian), bukan papan es-teh"
    ],
-   "felix": null,
-   "pertanyaan": "Unggah semua (IG + YouTube + TikTok)?"
+   "felix": "Unggah semua (17 Des)",
+   "pertanyaan": null,
+   "tayang": {
+    "instagram": "https://www.instagram.com/reel/DhC7Sr2Mfsw/",
+    "youtube": "https://www.youtube.com/watch?v=IAhqK7QOWRE",
+    "tiktok": "https://www.tiktok.com/@fast4project/video/7720213143997353236",
+    "waktu": "2026-12-17 WIB, langsung"
+   }
   }
  ],
  "catatan": [
@@ -4002,7 +4008,7 @@
   },
   {
    "agent": "A6",
-   "tugas": "Reels 3D porsi-ditakar (siap-unggah)",
+   "tugas": "Reels 3D porsi-ditakar (tayang 3 platform)",
    "bukti": "video/2026-12-17-porsi-ditakar/final-3d.mp4",
    "status": "selesai"
   }
