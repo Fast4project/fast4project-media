@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-16T23:00:42+07:00",
+ "diperbarui": "2026-12-17T11:59:45+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3766,6 +3766,68 @@
     "tiktok": "terjadwal vidIQ",
     "instagram": "tugas terjadwal 12.00"
    }
+  },
+  {
+   "slug": "2026-12-17-porsi-ditakar",
+   "format": "reels",
+   "seri": "S-D",
+   "jalur": "B",
+   "status": "siap-unggah",
+   "b25": true,
+   "dokumen": "claude/produksi-2026-12-14-porsi-ditakar.md (VO BARU 17 Des)",
+   "referensi": "video/2026-12-14-antre-jam-12/final-3d.mp4 + templat pak-teras-gajian (L1)",
+   "diperbarui": "2026-12-17T11:59:45+07:00",
+   "selisih": {
+    "durasi": "30,3 -> 30,3 -> 33,6",
+    "detik_mati": "6% -> 58% -> 6%",
+    "beku": "0,4 -> 1,0 -> 0,3",
+    "sfx": "77 -> 0 -> 112",
+    "g1": "1,00x -> 0,64x -> 1,03x",
+    "retensi": "6/6 -> 3/6 -> 6/6",
+    "cek_format": "10/11 -> tanpa suara -> 10/11",
+    "suara": "antusias -> tidak ada -> SiYanto Baru tanpa atempo",
+    "loop": "ya -> tata letak sama -> ya (beda piksel 2,3%)"
+   },
+   "qc": {
+    "durasi": 33.64,
+    "retensi": "6/6",
+    "g1": "1,03x",
+    "detik_mati_persen": 6,
+    "beku_terlama": 0.3,
+    "sfx": 112,
+    "lufs": -13.4,
+    "true_peak_db": -3.0,
+    "lra": 2.2,
+    "cek_format": "10/11 (V4 LRA 2,2: narator rata, aturan-permanen 11 Des)",
+    "cek_tulisan": "caption KRITIS 0 (SARAN S4/S6)"
+   },
+   "final": {
+    "berkas": "video/2026-12-17-porsi-ditakar/final-3d.mp4",
+    "md5": "a3d7607b172b579782c57c5e66edd7e4",
+    "byte": 13665066,
+    "resolusi": "1080x1920",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/306e10aff44b25eba52380a11a21798397bf68b0/reels-17-des-porsi-ditakar/final-3d.mp4",
+    "folder_media": "reels-17-des-porsi-ditakar"
+   },
+   "vo": {
+    "suara": "SiYanto Baru aDuwHAxTL5cbdVtOEV0o",
+    "sumber": "riwayat cca8z88OJIibb0lXd8lF (33,67 dtk), tanpa atempo; stempel faster-whisper cocok dengan dokumen (satu juta 20,40)",
+    "durasi": 33.67
+   },
+   "caption_isi": "Pembeli Pak Soni makin puas. Justru gara-gara itu, untungnya bocor.\n\nPakai angka Mie Ayam Teras: mie diambil pakai tangan, ayam ditambah sesendok biar kelihatan penuh. Lebihnya seribu per porsi. Sehari 40 porsi = 40 ribu. Buka 25 hari, 1 juta sebulan hilang dari porsi yang nggak ditakar.\n\nMenurutku, pakai satu takaran yang sama buat tiap porsi.\n\nRumus simpan: lebih per porsi × porsi sehari × hari buka = uang bocor sebulan.\n\nDi warungmu porsinya ditakar? Tulis TAKAR atau KIRA di komentar.\n\nMau tahu yang lain? Follow ya.\n\nMie Ayam Teras: usaha karangan untuk portofolio. Semua angka ilustratif.\n\n#umkm #usahakuliner #tipsusaha #jualanwarung #porsijualan",
+   "caption_tiktok_isi": "Pembeli makin puas, untung bocor: lebih seribu per porsi = 1 juta hilang sebulan (Mie Ayam Teras, usaha karangan, angka ilustratif). #umkm #usahakuliner #tipsusaha",
+   "caption": "video/2026-12-17-porsi-ditakar/caption.txt",
+   "caption_tiktok": "video/2026-12-17-porsi-ditakar/caption-tiktok.txt",
+   "peta_referensi": "video/2026-12-17-porsi-ditakar/peta-referensi.md",
+   "catatan_jujur": [
+    "slot Sel 15 Des 19.30 terlewat; usul tayang slot berikutnya (kembalian terjadwal 17 Des 12.00, jangan bersebelahan dengan bahan-kebuang)",
+    "MP3 diambil lewat konektor ElevenLabs (kunci API di PC milik akun lama, ditolak 400)",
+    "video crf 24 (13,0 MB) supaya push GitHub tidak ditolak",
+    "audio dinilai dengan alat ukur, belum didengar Felix",
+    "papan follow memakai ponsel f4p (seperti kembalian), bukan papan es-teh"
+   ],
+   "felix": null,
+   "pertanyaan": "Unggah semua (IG + YouTube + TikTok)?"
   }
  ],
  "catatan": [
@@ -3930,6 +3992,12 @@
    "agent": "A6",
    "tugas": "Reels 3D kembalian (siap-unggah)",
    "bukti": "video/2026-12-16-kembalian/final-3d.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "Reels 3D porsi-ditakar (siap-unggah)",
+   "bukti": "video/2026-12-17-porsi-ditakar/final-3d.mp4",
    "status": "selesai"
   }
  ],
