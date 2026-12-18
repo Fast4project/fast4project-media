@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-17T17:11:02+07:00",
+ "diperbarui": "2026-12-18T17:56:12+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3840,6 +3840,68 @@
     "tiktok": "https://www.tiktok.com/@fast4project/video/7720213143997353236",
     "waktu": "2026-12-17 WIB, langsung"
    }
+  },
+  {
+   "slug": "2026-12-18-laci-campur",
+   "format": "reels",
+   "seri": "S-D",
+   "jalur": "B",
+   "status": "siap-unggah",
+   "b25": true,
+   "dokumen": "claude/produksi-2026-12-18-laci-campur.md",
+   "referensi": "reels-16-des-kembalian/final-3d.mp4 + templat pak-teras-gajian (L1)",
+   "diperbarui": "2026-12-18T17:56:12+07:00",
+   "selisih": {
+    "durasi": "35,9 -> 36,5 -> 35,7",
+    "detik_mati": "8% -> 51% -> 0%",
+    "beku": "0,5 -> 0,9 -> 0,5",
+    "sfx": "121 -> 0 -> 112",
+    "g1": "1,12x -> 0,84x -> 1,24x",
+    "retensi": "6/6 -> 4/6 -> 6/6",
+    "cek_format": "10/11 -> tanpa suara -> 10/11",
+    "suara": "SiYanto Baru dipercepat 1,10 -> tidak ada -> SiYanto Baru atempo 1,02",
+    "loop": "ya (4,4%) -> tata letak sama -> ya (beda piksel 3,5%)"
+   },
+   "qc": {
+    "durasi": 35.73,
+    "retensi": "6/6",
+    "g1": "1,24x",
+    "detik_mati_persen": 0,
+    "beku_terlama": 0.5,
+    "sfx": 112,
+    "lufs": -13.5,
+    "true_peak_db": -3.0,
+    "lra": 1.7,
+    "cek_format": "10/11 (V4 LRA 1,7: narator rata, aturan-permanen 11 Des)",
+    "cek_tulisan": "caption KRITIS 0 (SARAN S4/S6)"
+   },
+   "final": {
+    "berkas": "video/2026-12-18-laci-campur/final-3d.mp4",
+    "md5": "67188034404136697b88a07d78ce94fb",
+    "byte": 14440923,
+    "resolusi": "1080x1920",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/64d6939bafaab552d40b6eee4c6e3cdb9e4ac0b0/reels-18-des-laci-campur/final-3d.mp4",
+    "folder_media": "reels-18-des-laci-campur"
+   },
+   "vo": {
+    "suara": "SiYanto Baru aDuwHAxTL5cbdVtOEV0o",
+    "sumber": "riwayat Kyu78P92y3vCcIQ99R27 (36,46 dtk), atempo 1,02; stempel faster-whisper (satu juta 20,73)",
+    "durasi": 35.73
+   },
+   "caption_isi": "Laci Pak Soni nggak pernah dikunci. Justru yang paling sering ngambil, Pak Soni sendiri.\n\nPakai angka Mie Ayam Teras: pagi ambil 20 ribu buat bensin, siang 10 ribu buat jajan anak, sore 10 ribu buat pulsa. Nggak ada yang dicatat. 20 + 10 + 10 = 40 ribu sehari. Buka 25 hari, 1 juta sebulan. Padahal itu uang belanja bahan besok.\n\nMenurutku, pisahkan uang laci dan dompetmu. Ambil gajimu sekali, pas tutup.\n\nRumus simpan: uang diambil sehari × hari buka = uang belanja yang hilang sebulan.\n\nDi warungmu uang laci dipisah? Tulis PISAH atau CAMPUR di komentar.\n\nMau tahu yang lain? Follow ya.\n\nMie Ayam Teras: usaha karangan untuk portofolio. Semua angka ilustratif.\n\n#umkm #usahakuliner #tipsusaha #jualanwarung #keuanganwarung",
+   "caption_tiktok_isi": "Laci nggak dikunci, justru pemiliknya yang ngambil: 40 ribu sehari = 1 juta sebulan (Mie Ayam Teras, usaha karangan, angka ilustratif). #umkm #usahakuliner #tipsusaha",
+   "caption": "video/2026-12-18-laci-campur/caption.txt",
+   "caption_tiktok": "video/2026-12-18-laci-campur/caption-tiktok.txt",
+   "judul_youtube": "Uang laci dipakai sendiri, 1 juta hilang sebulan #shorts",
+   "peta_referensi": "video/2026-12-18-laci-campur/peta-referensi.md",
+   "catatan_jujur": [
+    "jangan tayang bersebelahan dengan video gaji (pak-teras-gajian)",
+    "audio dinilai dengan alat ukur, belum didengar Felix",
+    "papan follow memakai ponsel f4p (seperti kembalian), bukan papan es-teh",
+    "LACI ≠ DOMPET: dompet dipegang di tangan, bukan ditaruh di kantong"
+   ],
+   "felix": null,
+   "pertanyaan": "Unggah semua (IG + YouTube + TikTok)?"
   }
  ],
  "catatan": [
@@ -4010,6 +4072,12 @@
    "agent": "A6",
    "tugas": "Reels 3D porsi-ditakar (tayang 3 platform)",
    "bukti": "video/2026-12-17-porsi-ditakar/final-3d.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "Reels 3D laci-campur (siap-unggah)",
+   "bukti": "video/2026-12-18-laci-campur/final-3d.mp4",
    "status": "selesai"
   }
  ],
