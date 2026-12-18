@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-18T20:04:07+07:00",
+ "diperbarui": "2026-12-18T20:11:24+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3846,7 +3846,7 @@
    "format": "reels",
    "seri": "S-D",
    "jalur": "B",
-   "status": "tayang-sebagian",
+   "status": "tayang",
    "b25": true,
    "dokumen": "claude/produksi-2026-12-18-laci-campur.md",
    "referensi": "reels-16-des-kembalian/final-3d.mp4 + templat pak-teras-gajian (L1)",
@@ -3904,8 +3904,8 @@
    "pertanyaan": null,
    "tayang": {
     "instagram": "https://www.instagram.com/reel/DhFz1ZLtyF6/",
-    "youtube": null,
-    "tiktok": null
+    "youtube": "https://www.youtube.com/watch?v=hRvyzxD_0kg",
+    "tiktok": "https://www.tiktok.com/@fast4project/video/7720630743927459073"
    }
   }
  ],
