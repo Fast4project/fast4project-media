@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-18T19:11:16+07:00",
+ "diperbarui": "2026-12-18T20:04:07+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3846,7 +3846,7 @@
    "format": "reels",
    "seri": "S-D",
    "jalur": "B",
-   "status": "siap-unggah",
+   "status": "tayang-sebagian",
    "b25": true,
    "dokumen": "claude/produksi-2026-12-18-laci-campur.md",
    "referensi": "reels-16-des-kembalian/final-3d.mp4 + templat pak-teras-gajian (L1)",
@@ -3900,8 +3900,13 @@
     "papan follow f4p sama dengan es-teh (catatan v1 yang bilang beda itu keliru)",
     "v2 atas revisi Felix 18 Des: pembuka satu lembar per gerakan + kamera tenang, lembaran tidak terpotong tiang, dompet masuk kantong celemek"
    ],
-   "felix": null,
-   "pertanyaan": "Unggah semua (IG + YouTube + TikTok)?"
+   "felix": "Unggah semua (18 Des)",
+   "pertanyaan": null,
+   "tayang": {
+    "instagram": "https://www.instagram.com/reel/DhFz1ZLtyF6/",
+    "youtube": null,
+    "tiktok": null
+   }
   }
  ],
  "catatan": [
