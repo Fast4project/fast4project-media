@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-18T17:56:12+07:00",
+ "diperbarui": "2026-12-18T19:11:16+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3850,37 +3850,37 @@
    "b25": true,
    "dokumen": "claude/produksi-2026-12-18-laci-campur.md",
    "referensi": "reels-16-des-kembalian/final-3d.mp4 + templat pak-teras-gajian (L1)",
-   "diperbarui": "2026-12-18T17:56:12+07:00",
+   "diperbarui": "2026-12-18T19:11:16+07:00",
    "selisih": {
     "durasi": "35,9 -> 36,5 -> 35,7",
     "detik_mati": "8% -> 51% -> 0%",
-    "beku": "0,5 -> 0,9 -> 0,5",
+    "beku": "0,5 -> 0,9 -> 0,6",
     "sfx": "121 -> 0 -> 112",
-    "g1": "1,12x -> 0,84x -> 1,24x",
+    "g1": "1,12x -> 0,84x -> 1,05x",
     "retensi": "6/6 -> 4/6 -> 6/6",
     "cek_format": "10/11 -> tanpa suara -> 10/11",
     "suara": "SiYanto Baru dipercepat 1,10 -> tidak ada -> SiYanto Baru atempo 1,02",
-    "loop": "ya (4,4%) -> tata letak sama -> ya (beda piksel 3,5%)"
+    "loop": "ya (4,4%) -> tata letak sama -> ya (beda piksel 2,8%)"
    },
    "qc": {
     "durasi": 35.73,
     "retensi": "6/6",
-    "g1": "1,24x",
+    "g1": "1,05x",
     "detik_mati_persen": 0,
-    "beku_terlama": 0.5,
+    "beku_terlama": 0.6,
     "sfx": 112,
     "lufs": -13.5,
-    "true_peak_db": -3.0,
+    "true_peak_db": -2.9,
     "lra": 1.7,
     "cek_format": "10/11 (V4 LRA 1,7: narator rata, aturan-permanen 11 Des)",
     "cek_tulisan": "caption KRITIS 0 (SARAN S4/S6)"
    },
    "final": {
     "berkas": "video/2026-12-18-laci-campur/final-3d.mp4",
-    "md5": "67188034404136697b88a07d78ce94fb",
-    "byte": 14440923,
+    "md5": "a553d0a2872b0fa17dac1c23c79c9356",
+    "byte": 13670584,
     "resolusi": "1080x1920",
-    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/64d6939bafaab552d40b6eee4c6e3cdb9e4ac0b0/reels-18-des-laci-campur/final-3d.mp4",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/032ebf349f2947e2798725cebd695f1b50330621/reels-18-des-laci-campur/final-3d.mp4",
     "folder_media": "reels-18-des-laci-campur"
    },
    "vo": {
@@ -3897,8 +3897,8 @@
    "catatan_jujur": [
     "jangan tayang bersebelahan dengan video gaji (pak-teras-gajian)",
     "audio dinilai dengan alat ukur, belum didengar Felix",
-    "papan follow memakai ponsel f4p (seperti kembalian), bukan papan es-teh",
-    "LACI ≠ DOMPET: dompet dipegang di tangan, bukan ditaruh di kantong"
+    "papan follow f4p sama dengan es-teh (catatan v1 yang bilang beda itu keliru)",
+    "v2 atas revisi Felix 18 Des: pembuka satu lembar per gerakan + kamera tenang, lembaran tidak terpotong tiang, dompet masuk kantong celemek"
    ],
    "felix": null,
    "pertanyaan": "Unggah semua (IG + YouTube + TikTok)?"
