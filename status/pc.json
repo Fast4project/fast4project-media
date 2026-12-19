@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-19T11:05:50+07:00",
+ "diperbarui": "2026-12-19T11:50:35+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3915,40 +3915,44 @@
    "jalur": "B",
    "status": "siap-unggah",
    "b25": true,
-   "a7": "tidak tersedia, diterima 0/ditolak 0",
+   "a7": "dipakai, diterima 8/ditolak 4",
+   "pengerja": "codex (adegan) + claude (QC, render, 2 perbaikan kecil)",
+   "putaran_revisi": 1,
+   "versi": 2,
    "log_a7": "agent7/2026-12-19-A6-pembulatan.md",
    "dokumen": "claude/produksi-2026-12-19-pembulatan-dan-carousel-6-rumus.md",
    "referensi": "reels-16-des-kembalian/final-3d.mp4 + templat pak-teras-gajian",
-   "diperbarui": "2026-12-19T11:05:50+07:00",
+   "diperbarui": "2026-12-19T11:50:35+07:00",
    "selisih": {
     "urutan": "referensi -> dasar -> hasil; dasar 2D tidak ada di PC, tidak diukur",
     "durasi": "35,9 -> 33,83 (dokumen) -> 32,7",
     "detik_mati": "8% -> - -> 9%",
-    "beku": "0,5 -> - -> 0,1",
-    "sfx": "121 -> 0 -> 123",
-    "g1": "1,12x -> - -> 1,11x",
+    "beku": "0,5 -> - -> 0,7 (freezedetect 0 rentang)",
+    "sfx": "121 -> 0 -> 116",
+    "g1": "1,12x -> - -> 1,10x",
     "retensi": "6/6 -> - -> 6/6"
    },
    "qc": {
     "durasi": 32.7,
     "retensi": "6/6",
-    "g1": "1,11x",
+    "g1": "1,10x",
     "detik_mati_persen": 9,
-    "beku_terlama": 0.1,
-    "sfx": 123,
+    "beku_terlama": 0.7,
+    "freezedetect": "0 rentang (n 0,001, d 0,5)",
+    "sfx": 116,
     "lufs": -13.4,
-    "true_peak_db": -3.0,
+    "true_peak_db": -2.9,
     "lra": 1.4,
-    "loop": "beda piksel 5,2%",
+    "loop": "beda piksel 1,9%",
     "cek_format": "10/11 (V4 LRA 1,4: narator rata, aturan-permanen 11 Des)",
     "cek_tulisan": "caption KRITIS 0 (SARAN S4/S6)"
    },
    "final": {
     "berkas": "video/2026-12-21-pembulatan/final-3d.mp4",
-    "md5": "dbd8e369012c2b5c5755ba605f2deeda",
-    "byte": 14068438,
+    "md5": "f1a5e7492e95cb0a50bb72910a3b2972",
+    "byte": 10233067,
     "resolusi": "1080x1920",
-    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/f2ad25c4204439bfc0e68d672d6acd1a895dbd70/reels-21-des-pembulatan/final-3d.mp4",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/02b8e3cb920e1d5831bcf4affdc4918ef0d45edb/reels-21-des-pembulatan/final-3d.mp4",
     "folder_media": "reels-21-des-pembulatan"
    },
    "vo": {
@@ -3968,6 +3972,8 @@
     "Kartu Rumus Pak Soni belum ada di PC ini"
    ],
    "catatan_jujur": [
+    "v2 atas permintaan Felix lewat Codex: laci bocor, 120 koin tepat (v1 hanya 40), coretan ikut jari, kartu didekatkan",
+    "ukur-retensi mencatat 0,7 dtk gerak rendah di 14,8 (target 0,5), gambar tetap bergerak",
     "VO dipotong 1,1 dtk terakhir: ada suara liar di luar naskah, semua kata naskah utuh",
     "dasar 2D tidak ada di PC",
     "audio dinilai dengan alat ukur, belum didengar Felix",
@@ -3975,7 +3981,7 @@
     "jangan bersebelahan hari dengan kembalian atau laci-campur"
    ],
    "felix": null,
-   "pertanyaan": "Setujui video pembulatan?"
+   "pertanyaan": "Setujui video pembulatan versi 2?"
   }
  ],
  "catatan": [
