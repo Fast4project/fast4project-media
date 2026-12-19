@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-18T20:11:24+07:00",
+ "diperbarui": "2026-12-19T11:05:50+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3907,6 +3907,75 @@
     "youtube": "https://www.youtube.com/watch?v=hRvyzxD_0kg",
     "tiktok": "https://www.tiktok.com/@fast4project/video/7720630743927459073"
    }
+  },
+  {
+   "slug": "2026-12-21-pembulatan",
+   "format": "reels",
+   "seri": "S-D",
+   "jalur": "B",
+   "status": "siap-unggah",
+   "b25": true,
+   "a7": "tidak tersedia, diterima 0/ditolak 0",
+   "log_a7": "agent7/2026-12-19-A6-pembulatan.md",
+   "dokumen": "claude/produksi-2026-12-19-pembulatan-dan-carousel-6-rumus.md",
+   "referensi": "reels-16-des-kembalian/final-3d.mp4 + templat pak-teras-gajian",
+   "diperbarui": "2026-12-19T11:05:50+07:00",
+   "selisih": {
+    "urutan": "referensi -> dasar -> hasil; dasar 2D tidak ada di PC, tidak diukur",
+    "durasi": "35,9 -> 33,83 (dokumen) -> 32,7",
+    "detik_mati": "8% -> - -> 9%",
+    "beku": "0,5 -> - -> 0,1",
+    "sfx": "121 -> 0 -> 123",
+    "g1": "1,12x -> - -> 1,11x",
+    "retensi": "6/6 -> - -> 6/6"
+   },
+   "qc": {
+    "durasi": 32.7,
+    "retensi": "6/6",
+    "g1": "1,11x",
+    "detik_mati_persen": 9,
+    "beku_terlama": 0.1,
+    "sfx": 123,
+    "lufs": -13.4,
+    "true_peak_db": -3.0,
+    "lra": 1.4,
+    "loop": "beda piksel 5,2%",
+    "cek_format": "10/11 (V4 LRA 1,4: narator rata, aturan-permanen 11 Des)",
+    "cek_tulisan": "caption KRITIS 0 (SARAN S4/S6)"
+   },
+   "final": {
+    "berkas": "video/2026-12-21-pembulatan/final-3d.mp4",
+    "md5": "dbd8e369012c2b5c5755ba605f2deeda",
+    "byte": 14068438,
+    "resolusi": "1080x1920",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/f2ad25c4204439bfc0e68d672d6acd1a895dbd70/reels-21-des-pembulatan/final-3d.mp4",
+    "folder_media": "reels-21-des-pembulatan"
+   },
+   "vo": {
+    "suara": "SiYanto Baru aDuwHAxTL5cbdVtOEV0o",
+    "sumber": "riwayat JbLFzn6t9RumY43VM86q (33,81 dtk), tanpa atempo, dipotong di 32,70",
+    "durasi": 32.7
+   },
+   "caption_isi": "Komen HITUNG, aku kirimin Kartu Rumus Pak Soni gratis.\n\nPak Soni nggak pernah ribet soal kembalian. Justru gara-gara itu, warungnya bocor.\n\nPakai angka Mie Ayam Teras: harga Rp13.500 dibulatkan jadi Rp13.000 biar gampang. Cuma 500 per porsi. Sehari laku 120 porsi, hilang 60 ribu. Buka 25 hari, 1,5 juta sebulan.\n\nMenurutku, pasang harga bulat dari awal. Jangan dibulatkan pas bayar.\n\nRumus simpan: selisih per porsi × porsi sehari × hari buka = uang yang hilang sebulan.\n\nMie Ayam Teras dan Pak Soni: tokoh dan usaha karangan untuk portofolio. Semua angka ilustratif.\n\n#umkm #usahakuliner #tipsusaha #jualanwarung #keuanganwarung\n\nKomen HITUNG, aku kirimin Kartu Rumus Pak Soni gratis.",
+   "caption_tiktok_isi": "Harga 13.500 dibulatkan 13.000: 500 × 120 porsi × 25 hari = 1,5 juta sebulan (Mie Ayam Teras, usaha karangan, angka ilustratif). Komen HITUNG buat Kartu Rumus Pak Soni gratis. #umkm #usahakuliner #tipsusaha",
+   "caption": "video/2026-12-21-pembulatan/caption.txt",
+   "caption_tiktok": "video/2026-12-21-pembulatan/caption-tiktok.txt",
+   "judul_youtube": "Harga dibulatkan biar gampang, 1,5 juta hilang sebulan #shorts",
+   "peta_referensi": "video/2026-12-21-pembulatan/peta-referensi.md",
+   "tahan_unggah": [
+    "Felix belum menyetujui",
+    "Auto DM HITUNG belum aktif: Instagram di FavStash perlu disambungkan ulang (izin komentar dan pesan)",
+    "Kartu Rumus Pak Soni belum ada di PC ini"
+   ],
+   "catatan_jujur": [
+    "VO dipotong 1,1 dtk terakhir: ada suara liar di luar naskah, semua kata naskah utuh",
+    "dasar 2D tidak ada di PC",
+    "audio dinilai dengan alat ukur, belum didengar Felix",
+    "teks tambahan di properti: papan HARGA BULAT dan isi kartu SELISIH x PORSI x HARI BUKA, GRATIS",
+    "jangan bersebelahan hari dengan kembalian atau laci-campur"
+   ],
+   "felix": null,
+   "pertanyaan": "Setujui video pembulatan?"
   }
  ],
  "catatan": [
@@ -4083,6 +4152,12 @@
    "agent": "A6",
    "tugas": "Reels 3D laci-campur (siap-unggah)",
    "bukti": "video/2026-12-18-laci-campur/final-3d.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "Reels 3D pembulatan (siap-unggah, ditahan sampai Auto DM HITUNG aktif)",
+   "bukti": "video/2026-12-21-pembulatan/final-3d.mp4",
    "status": "selesai"
   }
  ],
