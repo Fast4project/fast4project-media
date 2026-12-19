@@ -4231,11 +4231,11 @@
   "kartu_berkas": "paket/funnel-hitung/kartu-rumus-pak-soni.pdf (PC)",
   "a7_kartu": "dipakai, diterima 3/ditolak 0",
   "catatan": "Menunggu Felix login Lynk.id. Excel HP dan Google Sheets belum diuji.",
-  "kalkulator_url": null,
+  "kalkulator_url": "https://lynk.id/fast4project/w5xz95o4qzve",
   "kalkulator_berkas": "paket/kalkulator-pak-soni/Kalkulator-Pak-Soni.xlsx (PC)",
   "harga": "Rp29.000 (Felix, 19 Des 2026)",
   "uji_kalkulator": "v2 Excel PC 37 cek lolos; Google Sheets dan HP belum",
-  "status_produk": "gambar v3 dan deskripsi disetujui Felix; formulir Lynk.id terisi, belum diterbitkan; pratinjau landing siap; menunggu persetujuan terbit"
+  "status_produk": "terbit 19 Des 2026; landing disetujui Felix, belum dipasang (menunggu login Lynk)"
  },
  "perangkat": "pc"
 }
