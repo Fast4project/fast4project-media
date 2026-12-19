@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-19T15:08:50+07:00",
+ "diperbarui": "2026-12-19T15:30:56+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -4230,12 +4230,12 @@
   "kartu_url": null,
   "kartu_berkas": "paket/funnel-hitung/kartu-rumus-pak-soni.pdf (PC)",
   "a7_kartu": "dipakai, diterima 3/ditolak 0",
-  "catatan": "Kartu Rumus dan Kalkulator versi 1 ada di PC, belum dibagikan. Menunggu Felix: coba kalkulator, harga, tempat berbagi.",
+  "catatan": "Menunggu Felix login Lynk.id. Excel HP dan Google Sheets belum diuji.",
   "kalkulator_url": null,
   "kalkulator_berkas": "paket/kalkulator-pak-soni/Kalkulator-Pak-Soni.xlsx (PC)",
-  "harga": null,
+  "harga": "Rp29.000 (Felix, 19 Des 2026)",
   "uji_kalkulator": "v2 Excel PC 37 cek lolos; Google Sheets dan HP belum",
-  "status_produk": "versi 2 (gaya paket Lynk.id), menunggu Felix mencoba"
+  "status_produk": "berkas, 5 gambar, dan deskripsi siap; belum dibuat di Lynk.id"
  },
  "perangkat": "pc"
 }
