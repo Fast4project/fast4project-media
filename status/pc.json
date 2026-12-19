@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-19T14:59:45+07:00",
+ "diperbarui": "2026-12-19T15:08:50+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -4234,8 +4234,8 @@
   "kalkulator_url": null,
   "kalkulator_berkas": "paket/kalkulator-pak-soni/Kalkulator-Pak-Soni.xlsx (PC)",
   "harga": null,
-  "uji_kalkulator": "Excel PC 36 cek lolos; Google Sheets dan HP belum",
-  "status_produk": "versi 1, menunggu Felix mencoba"
+  "uji_kalkulator": "v2 Excel PC 37 cek lolos; Google Sheets dan HP belum",
+  "status_produk": "versi 2 (gaya paket Lynk.id), menunggu Felix mencoba"
  },
  "perangkat": "pc"
 }
