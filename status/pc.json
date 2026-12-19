@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-19T11:50:35+07:00",
+ "diperbarui": "2026-12-19T14:31:06+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3913,7 +3913,7 @@
    "format": "reels",
    "seri": "S-D",
    "jalur": "B",
-   "status": "siap-unggah",
+   "status": "disetujui-menunggu-auto-dm",
    "b25": true,
    "a7": "dipakai, diterima 8/ditolak 4",
    "pengerja": "codex (adegan) + claude (QC, render, 2 perbaikan kecil)",
@@ -3980,8 +3980,60 @@
     "teks tambahan di properti: papan HARGA BULAT dan isi kartu SELISIH x PORSI x HARI BUKA, GRATIS",
     "jangan bersebelahan hari dengan kembalian atau laci-campur"
    ],
+   "felix": "setuju v2, 19 Des 2026 (belum izin unggah)",
+   "pertanyaan": null
+  },
+  {
+   "slug": "2026-12-21-carousel-6-rumus",
+   "format": "carousel",
+   "seri": "S-D",
+   "dokumen": "claude/produksi-2026-12-19-pembulatan-dan-carousel-6-rumus.md",
+   "status": "selesai-menunggu-felix",
+   "usul_tayang": "Sen 21 Des 16.00",
+   "diperbarui": "2026-12-19T14:31:06+07:00",
+   "pengerja": "codex (tata letak) + claude (objek 3D, render, QC, perbaikan kecil)",
+   "putaran_revisi": 0,
+   "a7": "dipakai, diterima 5/ditolak 3",
+   "qc": {
+    "ukuran": "8 x 1080x1350",
+    "tabrakan_teks": 0,
+    "batas_teks_x": [
+     90,
+     990
+    ],
+    "kontras_terendah": 6.2,
+    "hitungan": "6/6 benar",
+    "hook_270px": "terbaca",
+    "cek_tulisan": "KRITIS 0",
+    "cek_posisi": "peringatan titik berat 60-63% dan tepi kanan, sama dengan seri nilai-usaha v4; tepi kanan = gradasi latar, bukan teks",
+    "cek_akhir_codex": "tidak ada temuan wajib"
+   },
+   "final": {
+    "folder": "carousel/2026-12-21-6-rumus/unggah/",
+    "lembar_kontak": "carousel/2026-12-21-6-rumus/lembar-kontak.png",
+    "folder_media": "carousel-21-des-6-rumus",
+    "urls": [
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/adb283f34ceb3a806de8515976404214115c4eff/carousel-21-des-6-rumus/slide-01.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/de5581c4ee70918997d8e7d3aa2f319659a92110/carousel-21-des-6-rumus/slide-02.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/d5eb870c60006538a9cf5681dc1441eae41729f4/carousel-21-des-6-rumus/slide-03.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/9356da513fbff06f8622bca27abc9230fa5a2089/carousel-21-des-6-rumus/slide-04.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/d70295d6658eaa26a6b0d0061cd8b1dbdac93b07/carousel-21-des-6-rumus/slide-05.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/6291223cc22137acdd8f9c5f7bcaecfab30625a8/carousel-21-des-6-rumus/slide-06.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/9c23887999a91f32b530c7f8d679b692ea38bf45/carousel-21-des-6-rumus/slide-07.jpg",
+     "https://raw.githubusercontent.com/Fast4project/fast4project-media/fddd527b13e1862e8355eada9081928ea6631cef/carousel-21-des-6-rumus/slide-08.jpg"
+    ],
+    "caption": "Komen HITUNG, aku kirimin Kartu Rumus Pak Soni gratis.\n\nUang warung jarang hilang sekaligus. Biasanya bocor dari hal kecil: laci, pembulatan, takaran, harga yang nggak ikut naik.\n\n6 hitungan Pak Soni yang bisa kamu cek pas tutup warung. Yang paling sering bikin kaget: rumus 3.\n\nPak Soni dan Mie Ayam Teras: tokoh dan usaha karangan untuk portofolio. Semua angka ilustratif. Alat bantu hitung, bukan saran keuangan.\n\n#umkm #usahakuliner #keuanganwarung #tipsusaha #jualanwarung\n\nKomen HITUNG, aku kirimin Kartu Rumus Pak Soni gratis.",
+    "caption_tiktok": "6 rumus uang warung Pak Soni (tokoh dan usaha karangan, angka ilustratif). Komen HITUNG buat Kartu Rumus gratis. #umkm #usahakuliner #keuanganwarung"
+   },
+   "catatan_jujur": [
+    "kode seri S-D di label slide 1 dihapus; kata dan angka lain tetap",
+    "120 porsi di slide 3 vs 100 porsi di slide 4 dan 7 dibiarkan (angka dikunci)",
+    "Kartu Rumus Pak Soni final tidak ada di PC, jadi kesamaan 6 rumus dengan kartu belum dicek",
+    "di-push sebagai JPG, bukan PNG, seperti carousel sebelumnya",
+    "tidak diunggah; menunggu Felix dan Auto DM HITUNG"
+   ],
    "felix": null,
-   "pertanyaan": "Setujui video pembulatan versi 2?"
+   "pertanyaan": "Setujui carousel 6 rumus?"
   }
  ],
  "catatan": [
@@ -4164,6 +4216,12 @@
    "agent": "A6",
    "tugas": "Reels 3D pembulatan (siap-unggah, ditahan sampai Auto DM HITUNG aktif)",
    "bukti": "video/2026-12-21-pembulatan/final-3d.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A1",
+   "tugas": "carousel 6 rumus uang warung lewat Codex (menunggu Felix)",
+   "bukti": "carousel/2026-12-21-6-rumus/unggah/",
    "status": "selesai"
   }
  ],
