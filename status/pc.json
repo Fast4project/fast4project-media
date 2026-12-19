@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-19T14:31:06+07:00",
+ "diperbarui": "2026-12-19T14:50:14+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -3988,7 +3988,7 @@
    "format": "carousel",
    "seri": "S-D",
    "dokumen": "claude/produksi-2026-12-19-pembulatan-dan-carousel-6-rumus.md",
-   "status": "selesai-menunggu-felix",
+   "status": "disetujui-menunggu-auto-dm",
    "usul_tayang": "Sen 21 Des 16.00",
    "diperbarui": "2026-12-19T14:31:06+07:00",
    "pengerja": "codex (tata letak) + claude (objek 3D, render, QC, perbaikan kecil)",
@@ -4028,12 +4028,12 @@
    "catatan_jujur": [
     "kode seri S-D di label slide 1 dihapus; kata dan angka lain tetap",
     "120 porsi di slide 3 vs 100 porsi di slide 4 dan 7 dibiarkan (angka dikunci)",
-    "Kartu Rumus Pak Soni final tidak ada di PC, jadi kesamaan 6 rumus dengan kartu belum dicek",
+    "Kartu Rumus dibuat dari teks carousel ini, isi sama",
     "di-push sebagai JPG, bukan PNG, seperti carousel sebelumnya",
     "tidak diunggah; menunggu Felix dan Auto DM HITUNG"
    ],
-   "felix": null,
-   "pertanyaan": "Setujui carousel 6 rumus?"
+   "felix": "setuju, 19 Des 2026 (belum izin unggah)",
+   "pertanyaan": null
   }
  ],
  "catatan": [
@@ -4226,5 +4226,11 @@
   }
  ],
  "arahan_felix_12des": "Reels ke depan: animasi 3D bertokoh, alur paradoks berputar, VO antusias, volume rata, evaluasi 24/48 jam. Aturan B31: claude/aturan-b31-reels-animasi-3d-tokoh.md di folder PC. Acuan: antre-jam-12.",
+ "sprint-penjualan": {
+  "kartu_url": null,
+  "kartu_berkas": "paket/funnel-hitung/kartu-rumus-pak-soni.pdf (PC)",
+  "a7_kartu": "dipakai, diterima 3/ditolak 0",
+  "catatan": "Kartu Rumus selesai di PC, belum dibagikan; menunggu Felix memilih Lynk.id atau Google Drive. Kalkulator belum dikerjakan."
+ },
  "perangkat": "pc"
 }
