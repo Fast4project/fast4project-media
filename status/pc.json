@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-19T16:23:31+07:00",
+ "diperbarui": "2026-12-19T20:38:19+07:00",
  "jalan": "deskripsi Lynk.id Launch, Scale, Showcase selesai",
  "item": [
   {
@@ -4235,7 +4235,14 @@
   "kalkulator_berkas": "paket/kalkulator-pak-soni/Kalkulator-Pak-Soni.xlsx (PC)",
   "harga": "Rp29.000 (Felix, 19 Des 2026)",
   "uji_kalkulator": "v2 Excel PC 37 cek lolos; Google Sheets dan HP belum",
-  "status_produk": "terbit 19 Des 2026; landing tema Pak Soni tayang 19 Des 2026"
+  "status_produk": "terbit 19 Des 2026; landing tema Pak Soni tayang 19 Des 2026",
+  "tayang_19des": {
+   "reels_ig": "https://www.instagram.com/reel/DhIZ85YBrHu/",
+   "youtube": "https://www.youtube.com/watch?v=Sx4QaNOLAs4",
+   "tiktok": "terkirim, masih diproses",
+   "carousel_ig": "https://www.instagram.com/p/DhIc5KaOl-L/"
+  },
+  "auto_dm": "tidak aktif; HITUNG dibalas manual"
  },
  "perangkat": "pc"
 }
