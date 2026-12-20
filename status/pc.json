@@ -1,6 +1,6 @@
 {
- "diperbarui": "2026-12-20T14:25:22+07:00",
- "jalan": "Buku Belajar Jualan Bareng Pak Soni tayang di Lynk.id, ada di landing",
+ "diperbarui": "2026-12-20T21:23:21+07:00",
+ "jalan": "Reels perang-harga dijadwalkan Sen 21 Des 19.30 di tiga platform",
  "item": [
   {
    "antrian_id": "carousel-2026-11-28-nilai-usaha",
@@ -4060,6 +4060,21 @@
    "diperbarui": "2026-12-20T14:25:22+07:00",
    "permalink": "https://www.instagram.com/p/DhKVrThu9cG/",
    "tiktok": "terkirim lewat vidIQ, tampil belum dipastikan"
+  },
+  {
+   "slug": "2026-12-22-perang-harga",
+   "status": "dijadwalkan",
+   "jadwal": "2026-12-21T19:30+07:00",
+   "felix": "Unggah besok (20 Des)",
+   "diperbarui": "2026-12-20T21:23:21+07:00",
+   "media": "reels-21-des-perang-harga/final-3d.mp4",
+   "qc": {
+    "durasi": 58.5,
+    "retensi": "6/6",
+    "hook": "1,47x",
+    "lufs": -13.5,
+    "true_peak_db": -2.1
+   }
   }
  ],
  "catatan": [
@@ -4067,7 +4082,8 @@
   "UNTUK MANAGER (Felix 27 Nov): pemicu komentar semua brief Agent 6 = penawaran + kata kunci ('Mau <hasil yang diinginkan penjual>? Tulis <KATA> di komentar'), bukan pertanyaan pengetahuan/angka. Penawaran harus nyata, Felix yang mengirim (checklist layar pertama sudah ada (kata kunci video ini: USAHA; penawaran 'jago bikin usaha online') di video/reels-landing-page-gulir/checklist/). Hook: pola titik-impas = pertanyaan milik penonton + pengukur bergerak di frame 0. Aturan: claude/aturan-permanen.md 27 Nov.",
   "UNTUK MANAGER (Felix 27 Nov): Reels tidak menyebut 'angka ilustratif' di suara atau pil besar; cukup label kecil standar di bawah layar.",
   "UNTUK MANAGER (Felix 27 Nov): TEMPLAT TETAP penutup semua Reels berikutnya = isi -> 'Mau tahu selengkapnya, dan yang lain? Follow ya.' -> 'Mau <hasil lazim penjual>? Tulis <KATA> di komentar.' (bank konteks di claude/aturan-permanen.md 27 Nov). Ingatkan di setiap brief Agent 6; penawaran harus nyata dan bisa dikirim Felix; jangan sebut 'angka ilustratif' di suara/pil.",
-  "UNTUK MANAGER (Felix 28 Nov): FORMAT BAKU semua Reels = pola video titik impas. Hook konteks lazim + pembuka relevan ('<Usahamu> harus <kegiatan harian> berapa <satuan>, supaya <taruhan>?'), pengukur dua kutub di frame 0, satu kartu tetap, bab pertanyaan -> bahan -> hitung -> nama+akibat -> follow -> penawaran komentar, 22-28 dtk. Baca claude/format-video-titik-impas.md; langkah di prosedur-manager-agent6-video.md A.3b. Tulis brief Agent 6 dengan format ini."
+  "UNTUK MANAGER (Felix 28 Nov): FORMAT BAKU semua Reels = pola video titik impas. Hook konteks lazim + pembuka relevan ('<Usahamu> harus <kegiatan harian> berapa <satuan>, supaya <taruhan>?'), pengukur dua kutub di frame 0, satu kartu tetap, bab pertanyaan -> bahan -> hitung -> nama+akibat -> follow -> penawaran komentar, 22-28 dtk. Baca claude/format-video-titik-impas.md; langkah di prosedur-manager-agent6-video.md A.3b. Tulis brief Agent 6 dengan format ini.",
+  "UNTUK MANAGER (Felix 20 Des), BERLAKU MULAI SENIN 21 DES: semua perintah pembuatan video Agent 6 memakai pola \"cuci mangkuk\" (B35), sekitar 1 menit. ChatGPT Astra untuk brainstorm dan alur cerita; Claude memilih, merevisi, menggabungkan dengan referensi desain, membangun, dan QC. Carousel Instagram memakai pembagian kerja yang sama. Perintah siap tempel: /manager lanjut A6 buat Reels baru dengan pola \"cuci mangkuk\" (B35). Baca claude/rekap-proses-edit-cuci-mangkuk-2026-12-20.md. Cek topik belum dipakai, minta ChatGPT Astra lewat Codex brainstorm beberapa cerita dan alurnya, pilih dan gabungkan dengan referensi desain, siapkan 6 contoh gambar, lalu berhenti dan minta aku memilih. Jangan unggah."
  ],
  "agen_hari_ini": [
   {
