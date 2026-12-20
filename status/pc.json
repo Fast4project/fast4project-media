@@ -1,6 +1,6 @@
 {
- "diperbarui": "2026-12-20T21:23:21+07:00",
- "jalan": "Reels perang-harga dijadwalkan Sen 21 Des 19.30 di tiga platform",
+ "diperbarui": "2026-12-20T21:36:25+07:00",
+ "jalan": "Reels perang-harga dijadwalkan Sen 21 Des 12.00; Reels THR karyawan diproduksi di PC",
  "item": [
   {
    "antrian_id": "carousel-2026-11-28-nilai-usaha",
@@ -4064,9 +4064,9 @@
   {
    "slug": "2026-12-22-perang-harga",
    "status": "dijadwalkan",
-   "jadwal": "2026-12-21T19:30+07:00",
+   "jadwal": "2026-12-21T12:00+07:00",
    "felix": "Unggah besok (20 Des)",
-   "diperbarui": "2026-12-20T21:23:21+07:00",
+   "diperbarui": "2026-12-20T21:36:25+07:00",
    "media": "reels-21-des-perang-harga/final-3d.mp4",
    "qc": {
     "durasi": 58.5,
@@ -4075,6 +4075,15 @@
     "lufs": -13.5,
     "true_peak_db": -2.1
    }
+  },
+  {
+   "slug": "2026-12-21-thr-karyawan",
+   "status": "dikerjakan",
+   "posisi": "contoh desain, menunggu pilihan Felix",
+   "usul_tayang": "2026-12-21T19:30+07:00",
+   "catatan": "dirombak ke pola B35 di PC, jangan dibuat ulang di cloud",
+   "felix": null,
+   "diperbarui": "2026-12-20T21:36:25+07:00"
   }
  ],
  "catatan": [
