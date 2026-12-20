@@ -1,6 +1,6 @@
 {
- "diperbarui": "2026-12-19T21:20:08+07:00",
- "jalan": "Kalkulator Pak Soni versi HP terpasang",
+ "diperbarui": "2026-12-20T13:47:29+07:00",
+ "jalan": "Buku Belajar Jualan Bareng Pak Soni tayang di Lynk.id, ada di landing",
  "item": [
   {
    "antrian_id": "carousel-2026-11-28-nilai-usaha",
@@ -4242,7 +4242,14 @@
    "tiktok": "https://www.tiktok.com/@fast4project/video/7721008748516478216",
    "carousel_ig": "https://www.instagram.com/p/DhIc5KaOl-L/"
   },
-  "auto_dm": "tidak aktif; HITUNG dibalas manual"
+  "auto_dm": "tidak aktif; HITUNG dibalas manual",
+  "buku-20-des": {
+   "produk": "Belajar Jualan Bareng Pak Soni (Buku Digital)",
+   "status": "selesai",
+   "url": "https://lynk.id/fast4project/vrxw0v93ewp6",
+   "isi": "PDF 116 halaman, 5 gambar, landing v7",
+   "belum_diuji": "pembelian dan pengiriman PDF"
+  }
  },
  "perangkat": "pc"
 }
