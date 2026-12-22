@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-22T10:52:21+07:00",
+ "diperbarui": "2026-12-22T10:56:12+07:00",
  "jalan": "Reels perang-harga dijadwalkan Sen 21 Des 12.00; Reels THR karyawan diproduksi di PC",
  "item": [
   {
@@ -4097,7 +4097,7 @@
    "format": "reels",
    "seri": "S-D",
    "jalur": "B",
-   "status": "siap-unggah",
+   "status": "terjadwal",
    "b35": true,
    "versi": 1,
    "putaran_revisi": 0,
@@ -4105,7 +4105,7 @@
    "log_a7": "agent7/2026-12-22-A6-buka-pagi.md",
    "dokumen": "claude/rombak-2026-12-22-buka-pagi-format-gabungan.md",
    "usul_tayang": "Sel 22 Des 19.30 atau Rab 23 Des 12.00",
-   "diperbarui": "2026-12-22T10:52:21+07:00",
+   "diperbarui": "2026-12-22T10:56:12+07:00",
    "selisih_format_gabungan": {
     "gerobak terus terlihat": "ya, di semua adegan",
     "judul putih-kuning": "ya, 0-5,3 dtk dan 1 dtk terakhir",
@@ -4150,16 +4150,15 @@
    "caption": "video/2026-12-22-buka-pagi/caption.txt",
    "caption_tiktok": "video/2026-12-22-buka-pagi/caption-tiktok.txt",
    "judul_youtube": "Buka lebih pagi malah nombok? Hitung ini dulu #shorts",
-   "tahan_unggah": [
-    "Felix belum menyetujui"
-   ],
+   "tahan_unggah": [],
    "catatan_jujur": [
     "audio dinilai alat ukur, belum didengar Felix",
     "caption ditambah ajakan follow (B18.30), selain itu sama persis dengan dokumen",
     "caption TikTok 195 huruf sebelum tagar, melebihi patokan 150"
    ],
-   "felix": null,
-   "pertanyaan": "Unggah Reels buka pagi?"
+   "felix": "disetujui 22 Des: unggah jam 12.00 hari ini, tiga platform",
+   "pertanyaan": null,
+   "jadwal": "Sel 22 Des 2026 12.00 WIB"
   }
  ],
  "catatan": [
