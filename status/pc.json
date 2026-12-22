@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-20T21:36:25+07:00",
+ "diperbarui": "2026-12-22T10:52:21+07:00",
  "jalan": "Reels perang-harga dijadwalkan Sen 21 Des 12.00; Reels THR karyawan diproduksi di PC",
  "item": [
   {
@@ -4091,6 +4091,75 @@
    "felix": null,
    "diperbarui": "2026-12-20T22:27:49+07:00",
    "qc": "retensi 6/6, 61,2 dtk, -13,5 LUFS"
+  },
+  {
+   "slug": "2026-12-22-buka-pagi",
+   "format": "reels",
+   "seri": "S-D",
+   "jalur": "B",
+   "status": "siap-unggah",
+   "b35": true,
+   "versi": 1,
+   "putaran_revisi": 0,
+   "a7": "dipakai, diterima 5 (1 sebagian)/ditolak 0",
+   "log_a7": "agent7/2026-12-22-A6-buka-pagi.md",
+   "dokumen": "claude/rombak-2026-12-22-buka-pagi-format-gabungan.md",
+   "usul_tayang": "Sel 22 Des 19.30 atau Rab 23 Des 12.00",
+   "diperbarui": "2026-12-22T10:52:21+07:00",
+   "selisih_format_gabungan": {
+    "gerobak terus terlihat": "ya, di semua adegan",
+    "judul putih-kuning": "ya, 0-5,3 dtk dan 1 dtk terakhir",
+    "peragaan uang dan mangkuk": "ya: gas dan uang lembur jatuh ke meja, 5 lalu 18 mangkuk",
+    "papan angka di samping": "ya: ongkos 72.000, laku 5/harusnya 18, nombok 52.000",
+    "18 ditahan sampai detik 32": "ya, muncul 32,9",
+    "tumpukan 72.000 terisi 4.000 per mangkuk": "tidak; diganti papan rumus 72.000 dibagi 4.000 di detik 44-49",
+    "taruhan dibayar": "ya, kostum dipakai di detik 43",
+    "frame akhir = awal": "ya",
+    "durasi": "rencana 50-60, hasil 59,5"
+   },
+   "qc": {
+    "durasi": 59.5,
+    "retensi": "6/6",
+    "g1": "1,35x",
+    "detik_mati_persen": 5,
+    "beku_terlama": 0.1,
+    "freezedetect": "0 rentang (n 0,001, d 0,5)",
+    "sfx": 158,
+    "lufs": -13.5,
+    "true_peak_db": -2.8,
+    "lra": 1.1,
+    "cek_format": "10/11 (V4 LRA 1,1: narator rata, sama seperti video cuci mangkuk)",
+    "cek_tulisan": "naskah dan caption KRITIS 0",
+    "lembar": "video/2026-12-22-buka-pagi/lembar-8.png"
+   },
+   "final": {
+    "berkas": "video/2026-12-22-buka-pagi/final.mp4",
+    "md5": "b84e4bd67d1be81bb6de4f86c773ca72",
+    "byte": 32572973,
+    "resolusi": "1080x1920",
+    "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/63cdef0597207927bfca3c5c4ef710707df58870/reels-2026-12-22-buka-pagi/final.mp4",
+    "folder_media": "reels-2026-12-22-buka-pagi"
+   },
+   "vo": {
+    "suara": "SiYanto Baru",
+    "rekaman": 1,
+    "durasi": 59.3
+   },
+   "caption_isi": "Komen HITUNG, aku kirimin Kartu Rumus Pak Soni gratis.\n\nPak Soni pengen buka dari jam enam pagi biar rezekinya nggak dipatok ayam. Katanya kalau sampai nombok, dia sendiri yang jadi ayamnya.\n\nOngkos tiap pagi: lembur Dodi Rp60.000 + gas Rp12.000 = Rp72.000.\nSisa per mangkuk Rp4.000. Rp72.000 ÷ 4.000 = 18 mangkuk.\nYang laku cuma 5. Tiap pagi nombok Rp52.000.\n\nMenurutku, sebelum buka lebih pagi, hitung dulu ongkos jam tambahannya.\n\nRumus simpan: ongkos jam tambahan ÷ sisa per porsi = porsi yang harus laku di jam itu.\n\nMau tahu selengkapnya, dan yang lain? Follow ya.\n\nMie Ayam Teras, Pak Soni, Dodi, dan Bu Wati: tokoh dan usaha karangan untuk portofolio. Semua angka ilustratif.\n\n#umkm #usahakuliner #tipsusaha #jualanmakanan #jambuka",
+   "caption_tiktok_isi": "Buka lebih pagi, tapi laku 5 mangkuk. Harusnya 18 biar nutup ongkosnya (Mie Ayam Teras, usaha karangan, angka ilustratif). Komen HITUNG buat Kartu Rumus Pak Soni gratis. Follow ya buat yang lain. #umkm #usahakuliner #tipsusaha",
+   "caption": "video/2026-12-22-buka-pagi/caption.txt",
+   "caption_tiktok": "video/2026-12-22-buka-pagi/caption-tiktok.txt",
+   "judul_youtube": "Buka lebih pagi malah nombok? Hitung ini dulu #shorts",
+   "tahan_unggah": [
+    "Felix belum menyetujui"
+   ],
+   "catatan_jujur": [
+    "audio dinilai alat ukur, belum didengar Felix",
+    "caption ditambah ajakan follow (B18.30), selain itu sama persis dengan dokumen",
+    "caption TikTok 195 huruf sebelum tagar, melebihi patokan 150"
+   ],
+   "felix": null,
+   "pertanyaan": "Unggah Reels buka pagi?"
   }
  ],
  "catatan": [
@@ -4280,6 +4349,12 @@
    "agent": "A1",
    "tugas": "carousel 6 rumus uang warung lewat Codex (menunggu Felix)",
    "bukti": "carousel/2026-12-21-6-rumus/unggah/",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "Reels 3D buka pagi, format gabungan (siap-unggah, menunggu Felix)",
+   "bukti": "video/2026-12-22-buka-pagi/final.mp4",
    "status": "selesai"
   }
  ],
