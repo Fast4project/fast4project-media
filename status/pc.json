@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-23T16:06:40+07:00",
+ "diperbarui": "2026-12-23T16:15:43+07:00",
  "jalan": "Reels buka pagi tayang 22 Des 12.00 di tiga platform",
  "item": [
   {
@@ -4241,18 +4241,18 @@
    "seri": "S-D",
    "jalur": "B",
    "status": "dirombak",
-   "versi": 1,
-   "putaran_revisi": 0,
+   "versi": 2,
+   "putaran_revisi": 1,
    "dokumen": "claude/produksi-2026-12-22-pesanan-batal-pola-baku.md",
    "log_a7": "agent7/2026-12-23-A6-pesanan-batal.md",
    "a7": "2 panggilan: papan hitung bertahap dan HP di saku diterima; gabung CTA ditolak",
    "usul_tayang": "Rab 23 Des 19.30",
-   "diperbarui": "2026-12-23T16:06:40+07:00",
+   "diperbarui": "2026-12-23T16:15:43+07:00",
    "selisih_pola": {
     "sumber masalah (satu variabel yang diganti)": "buka pagi: ongkos jam tambahan; video ini: pesanan 50 mangkuk batal tanpa DP",
     "11 babak": "urutan sama",
     "durasi": "52,4 dtk (pola 50-60)",
-    "adegan": "28 adegan, 0,8-3,3 dtk (pola 26, maks 3,9)",
+    "adegan": "28 adegan, maks 4,2 dtk (pola 26, maks 3,9); hook 3 adegan: mangkuk berjatuhan, tenggelam, dikepung dari atas",
     "tokoh": "Pak Soni, Dodi, Bu Wati (maks 3)",
     "tebakan dan jawaban": "113 baru muncul di detik 28,3 (dokumen: sekitar detik 32)",
     "suara": "SiYanto Penjelasan, bukan SiYanto Baru (pilihan Felix)",
@@ -4262,22 +4262,22 @@
    "qc": {
     "durasi": 52.4,
     "retensi": "6/6",
-    "g1": "1,17x",
-    "detik_mati_persen": 2,
+    "g1": "2,25x",
+    "detik_mati_persen": 4,
     "beku_terlama": 0.0,
     "freezedetect": "0 rentang (-60 dB, 0,5 dtk)",
-    "sfx": 128,
-    "lufs": -13.4,
-    "lra": 4.6,
-    "true_peak_db": -1.9,
+    "sfx": 147,
+    "lufs": -13.5,
+    "lra": 4.0,
+    "true_peak_db": -2.4,
     "cek_format": "11/11",
     "cek_tulisan": "naskah dan caption KRITIS 0",
     "lembar": "video/2026-12-23-pesanan-batal/lembar.png"
    },
    "final": {
     "berkas": "video/2026-12-23-pesanan-batal/final.mp4",
-    "md5": "6ad4689ec0a36029b1bc6b9207cbcaba",
-    "byte": 38171986,
+    "md5": "1d55a5e7b824a03020dad7e4ecb7d91f",
+    "byte": 42010608,
     "resolusi": "1080x1920"
    },
    "vo": {
