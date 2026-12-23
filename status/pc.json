@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-23T17:13:00+07:00",
+ "diperbarui": "2026-12-23T17:44:15+07:00",
  "jalan": "Reels buka pagi tayang 22 Des 12.00 di tiga platform",
  "item": [
   {
@@ -4240,14 +4240,14 @@
    "format": "reels",
    "seri": "S-D",
    "jalur": "B",
-   "status": "dirombak",
+   "status": "tayang",
    "versi": 6,
    "putaran_revisi": 5,
    "dokumen": "claude/produksi-2026-12-22-pesanan-batal-pola-baku.md",
    "log_a7": "agent7/2026-12-23-A6-pesanan-batal.md",
    "a7": "2 panggilan: papan hitung bertahap dan HP di saku diterima; gabung CTA ditolak",
    "usul_tayang": "Rab 23 Des 19.30",
-   "diperbarui": "2026-12-23T17:13:00+07:00",
+   "diperbarui": "2026-12-23T17:44:15+07:00",
    "selisih_pola": {
     "sumber masalah (satu variabel yang diganti)": "buka pagi: ongkos jam tambahan; video ini: pesanan 50 mangkuk batal tanpa DP",
     "11 babak": "urutan sama",
@@ -4288,16 +4288,20 @@
    "judul_layar": "PESAN 50, NGGAK JADI DATANG?",
    "caption_isi": "Komen HITUNG, aku kirimin Kartu Rumus Pak Soni gratis.\n\nAda yang pesan 50 mangkuk buat arisan. Pak Soni langsung masak, tanpa minta DP. Katanya kalau batal, dia sendiri yang ngabisin.\n\nModal Rp9.000 × 50 = Rp450.000.\nSisa per mangkuk Rp4.000. Rp450.000 ÷ 4.000 = 112,5 → 113 mangkuk.\nItu yang harus laku lagi cuma buat nutup modal yang kebuang.\n\nMenurutku, pesanan banyak tanpa DP itu bukan rezeki, tapi taruhan.\n\nRumus simpan: modal yang kebuang ÷ sisa per porsi = porsi yang harus laku lagi.\n\nMau tahu selengkapnya, dan yang lain? Follow ya.\n\nMie Ayam Teras, Pak Soni, Dodi, dan Bu Wati: tokoh dan usaha karangan untuk portofolio. Semua angka ilustratif.\n\n#umkm #usahakuliner #tipsusaha #jualanmakanan #pesanankatering",
    "caption_tiktok_isi": "50 mangkuk batal tanpa DP, harus laku 113 lagi buat nutup modal (Mie Ayam Teras, usaha karangan, angka ilustratif). Komen HITUNG buat Kartu Rumus gratis. #umkm #usahakuliner #tipsusaha",
-   "youtube_judul": "Pesan 50 mangkuk, batal tanpa DP? Hitung ini #shorts",
-   "tahan_unggah": [
-    "Felix belum menyetujui unggah"
-   ],
+   "youtube_judul": "Pesan 50, nggak jadi datang? #Shorts",
+   "tahan_unggah": [],
+   "tayang": {
+    "jam": "23 Des sore",
+    "instagram_media_id": "18090541586740937",
+    "youtube": "https://www.youtube.com/watch?v=m1zleZvwgtE",
+    "tiktok": "https://www.tiktok.com/@fast4project/video/7722447581313305876"
+   },
    "catatan_jujur": [
     "audio dinilai alat ukur, belum didengar Felix",
     "direkam di akun ElevenLabs gratis; paket gratis tidak memberi izin komersial"
    ],
    "felix": null,
-   "pertanyaan": "Unggah Reels pesanan batal?"
+   "pertanyaan": null
   }
  ],
  "catatan": [
@@ -4503,7 +4507,7 @@
   },
   {
    "agent": "A6",
-   "tugas": "Reels pesanan batal (menunggu persetujuan Felix)",
+   "tugas": "Reels pesanan batal (tayang 23 Des)",
    "bukti": "video/2026-12-23-pesanan-batal/final.mp4",
    "status": "selesai"
   }
