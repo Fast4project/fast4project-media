@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-23T14:24:47+07:00",
+ "diperbarui": "2026-12-23T15:15:31+07:00",
  "jalan": "Reels buka pagi tayang 22 Des 12.00 di tiga platform",
  "item": [
   {
@@ -4175,14 +4175,14 @@
    "format": "reels",
    "seri": "S-A",
    "jalur": "A",
-   "status": "dirombak",
+   "status": "terjadwal",
    "versi": 3,
    "putaran_revisi": 2,
    "a7": "dipakai di versi 1, diterima 2 (+2 sebagian)/ditolak 4; versi 2 dan 3 tidak dicek ulang",
    "log_a7": "agent7/2026-12-24-A6-beo.md",
    "dokumen": "claude/produksi-2026-12-23-beo-kam24.md",
    "usul_tayang": "Kam 24 Des 19.30",
-   "diperbarui": "2026-12-23T14:24:47+07:00",
+   "diperbarui": "2026-12-23T15:15:31+07:00",
    "selisih_pola": {
     "kejadian 0-3 dtk": "ya: teriakan 'Siapa yang pesan traktor?!', Pak Soni berkostum beo dikejar traktor",
     "repotnya 3-8 dtk": "ya: males nulis, cuma ngomong satu kalimat lewat lima orang",
@@ -4226,17 +4226,14 @@
    "caption_tiktok_isi": "Pesan rapat hilang di orang kelima? Tulis satu kalimat dulu: masalahnya apa, karena apa. Tokoh karangan. #presentasi #tipskerja #rapat #fyp",
    "caption": "video/2026-12-24-beo/caption.txt",
    "caption_tiktok": "video/2026-12-24-beo/caption-tiktok.txt",
-   "tahan_unggah": [
-    "v3 belum disetujui; Felix belum menulis unggah"
-   ],
+   "tahan_unggah": [],
    "catatan_jujur": [
-    "audio dinilai alat ukur, belum didengar Felix",
-    "direkam di akun ElevenLabs gratis; paket gratis tidak memberi izin komersial",
-    "URL publik dan draf yang ada masih berisi video v2; v3 harus diunggah ulang",
-    "upload YouTube privat v2 masih ada di channel"
+    "audio dinilai alat ukur",
+    "direkam di akun ElevenLabs gratis; paket gratis tidak memberi izin komersial"
    ],
-   "felix": null,
-   "pertanyaan": "Unggah Reels beo Kam 24 19.30?"
+   "felix": "Unggah semua Kam 19.30",
+   "pertanyaan": "",
+   "jadwal": "2026-12-24T19:30:00+07:00"
   }
  ],
  "catatan": [
