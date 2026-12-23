@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-23T14:13:02+07:00",
+ "diperbarui": "2026-12-23T14:14:15+07:00",
  "jalan": "Reels buka pagi tayang 22 Des 12.00 di tiga platform",
  "item": [
   {
@@ -4175,14 +4175,14 @@
    "format": "reels",
    "seri": "S-A",
    "jalur": "A",
-   "status": "siap-unggah",
+   "status": "dirombak",
    "versi": 2,
    "putaran_revisi": 1,
    "a7": "dipakai di versi 1, diterima 2 (+2 sebagian)/ditolak 4; versi 2 tidak dicek ulang",
    "log_a7": "agent7/2026-12-24-A6-beo.md",
    "dokumen": "claude/produksi-2026-12-23-beo-kam24.md",
    "usul_tayang": "Kam 24 Des 19.30",
-   "diperbarui": "2026-12-23T14:13:02+07:00",
+   "diperbarui": "2026-12-23T14:14:15+07:00",
    "selisih_pola": {
     "kejadian 0-3 dtk": "ya: Pak Soni berkostum beo, judul di layar",
     "repotnya 3-8 dtk": "ya: habis presentasi 20 slide, yakin isinya gampang diinget",
@@ -4226,15 +4226,16 @@
    "caption_tiktok_isi": "Pesan rapat hilang di orang kelima? Tulis satu kalimat dulu: masalahnya apa, karena apa. Tokoh karangan. #presentasi #tipskerja #rapat #fyp",
    "caption": "video/2026-12-24-beo/caption.txt",
    "caption_tiktok": "video/2026-12-24-beo/caption-tiktok.txt",
-   "tahan_unggah": [],
+   "tahan_unggah": [
+    "jadwal dibatalkan Felix 23 Des; minta musik dari awal, adegan lebih heboh, cerita lebih kuat"
+   ],
    "catatan_jujur": [
     "audio dinilai alat ukur",
     "direkam di akun ElevenLabs gratis; paket gratis tidak memberi izin komersial",
     "keras-pelan diturunkan di beberapa bagian cerita agar cek format 11/11"
    ],
-   "felix": "unggah, jadwal Kam 24 19.30",
+   "felix": "jadwal dibatalkan Felix 23 Des; minta musik dari awal, adegan lebih heboh, cerita lebih kuat",
    "pertanyaan": null,
-   "jadwal": "2026-12-24T19:30:00+07:00",
    "unggah": {
     "instagram": {
      "penjadwal": "FavStash",
