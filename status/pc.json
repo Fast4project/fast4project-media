@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-23T16:41:03+07:00",
+ "diperbarui": "2026-12-23T16:53:52+07:00",
  "jalan": "Reels buka pagi tayang 22 Des 12.00 di tiga platform",
  "item": [
   {
@@ -4241,13 +4241,13 @@
    "seri": "S-D",
    "jalur": "B",
    "status": "dirombak",
-   "versi": 4,
-   "putaran_revisi": 3,
+   "versi": 5,
+   "putaran_revisi": 4,
    "dokumen": "claude/produksi-2026-12-22-pesanan-batal-pola-baku.md",
    "log_a7": "agent7/2026-12-23-A6-pesanan-batal.md",
    "a7": "2 panggilan: papan hitung bertahap dan HP di saku diterima; gabung CTA ditolak",
    "usul_tayang": "Rab 23 Des 19.30",
-   "diperbarui": "2026-12-23T16:41:03+07:00",
+   "diperbarui": "2026-12-23T16:53:52+07:00",
    "selisih_pola": {
     "sumber masalah (satu variabel yang diganti)": "buka pagi: ongkos jam tambahan; video ini: pesanan 50 mangkuk batal tanpa DP",
     "11 babak": "urutan sama",
@@ -4262,13 +4262,13 @@
    "qc": {
     "durasi": 52.4,
     "retensi": "6/6",
-    "g1": "1,22x",
+    "g1": "1,24x",
     "detik_mati_persen": 4,
     "beku_terlama": 0.0,
     "freezedetect": "0 rentang (-60 dB, 0,5 dtk)",
     "sfx": 147,
     "lufs": -13.5,
-    "lra": 4.0,
+    "lra": 4.1,
     "true_peak_db": -2.3,
     "cek_format": "11/11",
     "cek_tulisan": "naskah dan caption KRITIS 0",
@@ -4276,14 +4276,14 @@
    },
    "final": {
     "berkas": "video/2026-12-23-pesanan-batal/final.mp4",
-    "md5": "4d45a965efe9c459fcea4fa411a88598",
-    "byte": 22603046,
+    "md5": "ff36487d480b6310e8737fbba1a78f2c",
+    "byte": 22753340,
     "resolusi": "1080x1920"
    },
    "vo": {
     "suara": "SiYanto Penjelasan",
-    "rekaman": 2,
-    "huruf": 923
+    "rekaman": 3,
+    "huruf": 1815
    },
    "judul_layar": "PESAN 50, NGGAK JADI DATANG?",
    "caption_isi": "Komen HITUNG, aku kirimin Kartu Rumus Pak Soni gratis.\n\nAda yang pesan 50 mangkuk buat arisan. Pak Soni langsung masak, tanpa minta DP. Katanya kalau batal, dia sendiri yang ngabisin.\n\nModal Rp9.000 × 50 = Rp450.000.\nSisa per mangkuk Rp4.000. Rp450.000 ÷ 4.000 = 112,5 → 113 mangkuk.\nItu yang harus laku lagi cuma buat nutup modal yang kebuang.\n\nMenurutku, pesanan banyak tanpa DP itu bukan rezeki, tapi taruhan.\n\nRumus simpan: modal yang kebuang ÷ sisa per porsi = porsi yang harus laku lagi.\n\nMau tahu selengkapnya, dan yang lain? Follow ya.\n\nMie Ayam Teras, Pak Soni, Dodi, dan Bu Wati: tokoh dan usaha karangan untuk portofolio. Semua angka ilustratif.\n\n#umkm #usahakuliner #tipsusaha #jualanmakanan #pesanankatering",
