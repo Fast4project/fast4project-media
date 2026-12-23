@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-23T16:53:52+07:00",
+ "diperbarui": "2026-12-23T17:13:00+07:00",
  "jalan": "Reels buka pagi tayang 22 Des 12.00 di tiga platform",
  "item": [
   {
@@ -4241,13 +4241,13 @@
    "seri": "S-D",
    "jalur": "B",
    "status": "dirombak",
-   "versi": 5,
-   "putaran_revisi": 4,
+   "versi": 6,
+   "putaran_revisi": 5,
    "dokumen": "claude/produksi-2026-12-22-pesanan-batal-pola-baku.md",
    "log_a7": "agent7/2026-12-23-A6-pesanan-batal.md",
    "a7": "2 panggilan: papan hitung bertahap dan HP di saku diterima; gabung CTA ditolak",
    "usul_tayang": "Rab 23 Des 19.30",
-   "diperbarui": "2026-12-23T16:53:52+07:00",
+   "diperbarui": "2026-12-23T17:13:00+07:00",
    "selisih_pola": {
     "sumber masalah (satu variabel yang diganti)": "buka pagi: ongkos jam tambahan; video ini: pesanan 50 mangkuk batal tanpa DP",
     "11 babak": "urutan sama",
@@ -4276,8 +4276,8 @@
    },
    "final": {
     "berkas": "video/2026-12-23-pesanan-batal/final.mp4",
-    "md5": "ff36487d480b6310e8737fbba1a78f2c",
-    "byte": 22753340,
+    "md5": "0d19e8d50d82423d95a2ec43c47f369c",
+    "byte": 22756232,
     "resolusi": "1080x1920"
    },
    "vo": {
