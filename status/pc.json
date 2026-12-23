@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-23T15:15:31+07:00",
+ "diperbarui": "2026-12-23T16:06:40+07:00",
  "jalan": "Reels buka pagi tayang 22 Des 12.00 di tiga platform",
  "item": [
   {
@@ -4234,6 +4234,70 @@
    "felix": "Unggah semua Kam 19.30",
    "pertanyaan": "",
    "jadwal": "2026-12-24T19:30:00+07:00"
+  },
+  {
+   "slug": "2026-12-23-pesanan-batal",
+   "format": "reels",
+   "seri": "S-D",
+   "jalur": "B",
+   "status": "dirombak",
+   "versi": 1,
+   "putaran_revisi": 0,
+   "dokumen": "claude/produksi-2026-12-22-pesanan-batal-pola-baku.md",
+   "log_a7": "agent7/2026-12-23-A6-pesanan-batal.md",
+   "a7": "2 panggilan: papan hitung bertahap dan HP di saku diterima; gabung CTA ditolak",
+   "usul_tayang": "Rab 23 Des 19.30",
+   "diperbarui": "2026-12-23T16:06:40+07:00",
+   "selisih_pola": {
+    "sumber masalah (satu variabel yang diganti)": "buka pagi: ongkos jam tambahan; video ini: pesanan 50 mangkuk batal tanpa DP",
+    "11 babak": "urutan sama",
+    "durasi": "52,4 dtk (pola 50-60)",
+    "adegan": "28 adegan, 0,8-3,3 dtk (pola 26, maks 3,9)",
+    "tokoh": "Pak Soni, Dodi, Bu Wati (maks 3)",
+    "tebakan dan jawaban": "113 baru muncul di detik 28,3 (dokumen: sekitar detik 32)",
+    "suara": "SiYanto Penjelasan, bukan SiYanto Baru (pilihan Felix)",
+    "penutup": "HP di saku yang berbunyi, karena kabel telepon sudah dicabut",
+    "kartu": "Kartu Rumus Pak Soni digambar di adegan komentar"
+   },
+   "qc": {
+    "durasi": 52.4,
+    "retensi": "6/6",
+    "g1": "1,17x",
+    "detik_mati_persen": 2,
+    "beku_terlama": 0.0,
+    "freezedetect": "0 rentang (-60 dB, 0,5 dtk)",
+    "sfx": 128,
+    "lufs": -13.4,
+    "lra": 4.6,
+    "true_peak_db": -1.9,
+    "cek_format": "11/11",
+    "cek_tulisan": "naskah dan caption KRITIS 0",
+    "lembar": "video/2026-12-23-pesanan-batal/lembar.png"
+   },
+   "final": {
+    "berkas": "video/2026-12-23-pesanan-batal/final.mp4",
+    "md5": "6ad4689ec0a36029b1bc6b9207cbcaba",
+    "byte": 38171986,
+    "resolusi": "1080x1920"
+   },
+   "vo": {
+    "suara": "SiYanto Penjelasan",
+    "rekaman": 1,
+    "huruf": 892
+   },
+   "judul_layar": "PESAN 50, NGGAK JADI DATANG?",
+   "caption_isi": "Komen HITUNG, aku kirimin Kartu Rumus Pak Soni gratis.\n\nAda yang pesan 50 mangkuk buat arisan. Pak Soni langsung masak, tanpa minta DP. Katanya kalau batal, dia sendiri yang ngabisin.\n\nModal Rp9.000 × 50 = Rp450.000.\nSisa per mangkuk Rp4.000. Rp450.000 ÷ 4.000 = 112,5 → 113 mangkuk.\nItu yang harus laku lagi cuma buat nutup modal yang kebuang.\n\nMenurutku, pesanan banyak tanpa DP itu bukan rezeki, tapi taruhan.\n\nRumus simpan: modal yang kebuang ÷ sisa per porsi = porsi yang harus laku lagi.\n\nMau tahu selengkapnya, dan yang lain? Follow ya.\n\nMie Ayam Teras, Pak Soni, Dodi, dan Bu Wati: tokoh dan usaha karangan untuk portofolio. Semua angka ilustratif.\n\n#umkm #usahakuliner #tipsusaha #jualanmakanan #pesanankatering",
+   "caption_tiktok_isi": "50 mangkuk batal tanpa DP, harus laku 113 lagi buat nutup modal (Mie Ayam Teras, usaha karangan, angka ilustratif). Komen HITUNG buat Kartu Rumus gratis. #umkm #usahakuliner #tipsusaha",
+   "youtube_judul": "Pesan 50 mangkuk, batal tanpa DP? Hitung ini #shorts",
+   "tahan_unggah": [
+    "Felix belum menyetujui unggah"
+   ],
+   "catatan_jujur": [
+    "audio dinilai alat ukur, belum didengar Felix",
+    "direkam di akun ElevenLabs gratis; paket gratis tidak memberi izin komersial"
+   ],
+   "felix": null,
+   "pertanyaan": "Unggah Reels pesanan batal?"
   }
  ],
  "catatan": [
@@ -4435,6 +4499,12 @@
    "agent": "A6",
    "tugas": "Reels beo v3 (menunggu persetujuan Felix)",
    "bukti": "video/2026-12-24-beo/final.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "Reels pesanan batal (menunggu persetujuan Felix)",
+   "bukti": "video/2026-12-23-pesanan-batal/final.mp4",
    "status": "selesai"
   }
  ],
