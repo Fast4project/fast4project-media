@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-22T12:05:07+07:00",
+ "diperbarui": "2026-12-23T13:46:51+07:00",
  "jalan": "Reels buka pagi tayang 22 Des 12.00 di tiga platform",
  "item": [
   {
@@ -4169,6 +4169,71 @@
    "felix": "disetujui 22 Des: unggah jam 12.00 hari ini, tiga platform",
    "pertanyaan": null,
    "jadwal": "Sel 22 Des 2026 12.00 WIB"
+  },
+  {
+   "slug": "2026-12-24-beo",
+   "format": "reels",
+   "seri": "S-A",
+   "jalur": "A",
+   "status": "siap-unggah",
+   "versi": 1,
+   "putaran_revisi": 0,
+   "a7": "dipakai, diterima 2 (+2 sebagian)/ditolak 4",
+   "log_a7": "agent7/2026-12-24-A6-beo.md",
+   "dokumen": "claude/produksi-2026-12-23-beo-kam24.md",
+   "usul_tayang": "Kam 24 Des 19.30",
+   "diperbarui": "2026-12-23T13:46:51+07:00",
+   "selisih_pola": {
+    "kejadian 0-3 dtk": "ya: Pak Soni berkostum beo, judul di layar",
+    "repotnya 3-9 dtk": "ya: yakin presentasinya gampang diinget, Bu Wati usul bisik lima orang",
+    "kebiasaan yang bikin begitu": "kalimat kabur; muncul di detik 13-21, lebih lambat dari patokan 9-15",
+    "temuan": "kalimat baru utuh sampai orang kelima, detik 21-26 (penanda orang 1-5)",
+    "kerjain sendiri": "papan Masalahnya/Karena terisi di detik 28-30",
+    "pintu": "kalimat follow saja; 'Komen SLIDE' dihapus karena Auto DM belum aktif (dicek 23 Des)",
+    "taruhan": "disebut di detik 9-12 (gelembung beo); hukumannya tampil di awal dan akhir",
+    "loop": "ya: frame akhir = frame awal",
+    "durasi": "rencana 35-40, hasil 35,4"
+   },
+   "qc": {
+    "durasi": 35.4,
+    "retensi": "6/6",
+    "g1": "1,74x",
+    "detik_mati_persen": 19,
+    "beku_terlama": 0.9,
+    "freezedetect": "0 rentang (-60 dB, 0,5 dtk)",
+    "sfx": 62,
+    "lufs": -13.5,
+    "true_peak_db": -2.4,
+    "cek_format": "10/11 (V4 LRA 0,9: narator rata)",
+    "cek_tulisan": "naskah dan caption KRITIS 0",
+    "lembar": "video/2026-12-24-beo/lembar-18.png"
+   },
+   "final": {
+    "berkas": "video/2026-12-24-beo/final.mp4",
+    "md5": "0999c63032bc8488ead0f93207ff0562",
+    "byte": 14652542,
+    "resolusi": "1080x1920"
+   },
+   "vo": {
+    "suara": "SiYanto Penjelasan (pilihan Felix; SiYanto Baru ada di akun lain)",
+    "rekaman": 1,
+    "durasi": 34.4
+   },
+   "judul_layar": "RAPAT SELESAI, MALAH JADI BEO?",
+   "caption_isi": "Rapat selesai, isinya hilang di orang kelima. Coba tulis satu kalimat dulu sebelum buka slide: masalahnya apa, karena apa. Tokoh dan usaha karangan, angka ilustratif. Follow buat cara presentasi yang lain.\n#presentasi #tipspresentasi #kerjakantoran #publicspeaking",
+   "caption_tiktok_isi": "Pesan rapat hilang di orang kelima? Tulis satu kalimat dulu: masalahnya apa, karena apa. Tokoh karangan. #presentasi #tipskerja #rapat #fyp",
+   "caption": "video/2026-12-24-beo/caption.txt",
+   "caption_tiktok": "video/2026-12-24-beo/caption-tiktok.txt",
+   "tahan_unggah": [
+    "Felix belum menulis unggah"
+   ],
+   "catatan_jujur": [
+    "audio dinilai alat ukur, belum didengar Felix",
+    "direkam di akun ElevenLabs gratis; paket gratis tidak memberi izin komersial",
+    "media belum ditaruh di URL publik"
+   ],
+   "felix": null,
+   "pertanyaan": "Unggah Reels beo Kam 24 19.30?"
   }
  ],
  "catatan": [
@@ -4364,6 +4429,12 @@
    "agent": "A6",
    "tugas": "Reels 3D buka pagi, format gabungan (siap-unggah, menunggu Felix)",
    "bukti": "video/2026-12-22-buka-pagi/final.mp4",
+   "status": "selesai"
+  },
+  {
+   "agent": "A6",
+   "tugas": "Reels beo (siap-unggah, menunggu Felix)",
+   "bukti": "video/2026-12-24-beo/final.mp4",
    "status": "selesai"
   }
  ],
