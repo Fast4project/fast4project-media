@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-23T16:24:06+07:00",
+ "diperbarui": "2026-12-23T16:25:04+07:00",
  "jalan": "Reels buka pagi tayang 22 Des 12.00 di tiga platform",
  "item": [
   {
@@ -4247,7 +4247,7 @@
    "log_a7": "agent7/2026-12-23-A6-pesanan-batal.md",
    "a7": "2 panggilan: papan hitung bertahap dan HP di saku diterima; gabung CTA ditolak",
    "usul_tayang": "Rab 23 Des 19.30",
-   "diperbarui": "2026-12-23T16:24:06+07:00",
+   "diperbarui": "2026-12-23T16:25:04+07:00",
    "selisih_pola": {
     "sumber masalah (satu variabel yang diganti)": "buka pagi: ongkos jam tambahan; video ini: pesanan 50 mangkuk batal tanpa DP",
     "11 babak": "urutan sama",
@@ -4262,7 +4262,7 @@
    "qc": {
     "durasi": 52.4,
     "retensi": "6/6",
-    "g1": "1,23x",
+    "g1": "1,22x",
     "detik_mati_persen": 4,
     "beku_terlama": 0.0,
     "freezedetect": "0 rentang (-60 dB, 0,5 dtk)",
