@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-23T14:14:15+07:00",
+ "diperbarui": "2026-12-23T14:24:47+07:00",
  "jalan": "Reels buka pagi tayang 22 Des 12.00 di tiga platform",
  "item": [
   {
@@ -4176,50 +4176,50 @@
    "seri": "S-A",
    "jalur": "A",
    "status": "dirombak",
-   "versi": 2,
-   "putaran_revisi": 1,
-   "a7": "dipakai di versi 1, diterima 2 (+2 sebagian)/ditolak 4; versi 2 tidak dicek ulang",
+   "versi": 3,
+   "putaran_revisi": 2,
+   "a7": "dipakai di versi 1, diterima 2 (+2 sebagian)/ditolak 4; versi 2 dan 3 tidak dicek ulang",
    "log_a7": "agent7/2026-12-24-A6-beo.md",
    "dokumen": "claude/produksi-2026-12-23-beo-kam24.md",
    "usul_tayang": "Kam 24 Des 19.30",
-   "diperbarui": "2026-12-23T14:14:15+07:00",
+   "diperbarui": "2026-12-23T14:24:47+07:00",
    "selisih_pola": {
-    "kejadian 0-3 dtk": "ya: Pak Soni berkostum beo, judul di layar",
-    "repotnya 3-8 dtk": "ya: habis presentasi 20 slide, yakin isinya gampang diinget",
-    "taruhan": "ya: diucapkan di detik 12-15, ditagih di detik 24-28 (Bu Wati nyodorin kostum)",
-    "kebiasaan yang bikin begitu": "ya: kalimat kabur, dibisikkan orang 1-5 sampai jadi traktor (detik 15-24)",
-    "ngeles dan tebakan": "ya: orangnya atau kalimatnya, detik 28-34",
-    "temuan": "kalimat baru utuh sampai orang kelima, detik 37-43",
-    "kerjain sendiri": "papan Masalahnya/Karena, detik 43-49",
-    "pintu": "kalimat follow saja; 'Komen SLIDE' dihapus karena Auto DM belum aktif (dicek 23 Des)",
-    "loop": "ya: frame akhir menyambung ke frame awal",
-    "durasi": "permintaan Felix 50-60 dtk (mengganti 35-40 di dokumen), hasil 54,8"
+    "kejadian 0-3 dtk": "ya: teriakan 'Siapa yang pesan traktor?!', Pak Soni berkostum beo dikejar traktor",
+    "repotnya 3-8 dtk": "ya: males nulis, cuma ngomong satu kalimat lewat lima orang",
+    "peringatan dan taruhan": "ya: Bu Wati bilang kalimatnya kabur, Pak Soni bertaruh jadi beo (detik 8-15)",
+    "kebiasaan yang bikin begitu": "ya: faktor, raket, traktir, sampai orang kelima memesan traktor (detik 16-28)",
+    "puncak": "ya: BRAK, traktor masuk ruang rapat (detik 28)",
+    "bayar taruhan dan tebakan": "ya: kostum beo (detik 30-33), orangnya atau kalimatnya (detik 33-37)",
+    "temuan": "kalimat baru utuh sampai orang kelima (detik 39-45)",
+    "kerjain sendiri": "papan Masalahnya/Karena (detik 45-50)",
+    "pintu": "follow; 'Komen SLIDE' tidak dipakai karena Auto DM belum aktif (dicek 23 Des)",
+    "loop": "ya: traktor kedua datang, menyambung ke frame awal",
+    "durasi": "permintaan Felix 50-60 dtk, hasil 55,1"
    },
    "qc": {
-    "durasi": 54.8,
+    "durasi": 55.1,
     "retensi": "6/6",
-    "g1": "2,03x",
-    "detik_mati_persen": 7,
-    "beku_terlama": 0.4,
+    "g1": "1,67x",
+    "detik_mati_persen": 9,
+    "beku_terlama": 0.5,
     "freezedetect": "0 rentang (-60 dB, 0,5 dtk)",
-    "sfx": 82,
-    "lufs": -13.5,
-    "true_peak_db": -2.3,
+    "sfx": 90,
+    "lufs": -13.4,
+    "true_peak_db": -2.2,
     "cek_format": "11/11",
     "cek_tulisan": "naskah dan caption KRITIS 0",
-    "lembar": "video/2026-12-24-beo/lembar-18.png",
-    "lra": 3.8
+    "lembar": "video/2026-12-24-beo/lembar-18.png"
    },
    "final": {
     "berkas": "video/2026-12-24-beo/final.mp4",
-    "md5": "70b8d323ba01f42c1ebbef45939883e8",
-    "byte": 29358128,
+    "md5": "8363107ea825a4abc06951ab9c76c9d7",
+    "byte": 32622776,
     "resolusi": "1080x1920"
    },
    "vo": {
     "suara": "SiYanto Penjelasan (pilihan Felix; SiYanto Baru ada di akun lain)",
-    "rekaman": 3,
-    "durasi": 53.8
+    "rekaman": 4,
+    "durasi": 54.1
    },
    "judul_layar": "RAPAT SELESAI, MALAH JADI BEO?",
    "caption_isi": "Rapat selesai, isinya hilang di orang kelima. Coba tulis satu kalimat dulu sebelum buka slide: masalahnya apa, karena apa. Tokoh dan usaha karangan, angka ilustratif. Follow buat cara presentasi yang lain.\n#presentasi #tipspresentasi #kerjakantoran #publicspeaking",
@@ -4227,29 +4227,16 @@
    "caption": "video/2026-12-24-beo/caption.txt",
    "caption_tiktok": "video/2026-12-24-beo/caption-tiktok.txt",
    "tahan_unggah": [
-    "jadwal dibatalkan Felix 23 Des; minta musik dari awal, adegan lebih heboh, cerita lebih kuat"
+    "v3 belum disetujui; Felix belum menulis unggah"
    ],
    "catatan_jujur": [
-    "audio dinilai alat ukur",
+    "audio dinilai alat ukur, belum didengar Felix",
     "direkam di akun ElevenLabs gratis; paket gratis tidak memberi izin komersial",
-    "keras-pelan diturunkan di beberapa bagian cerita agar cek format 11/11"
+    "URL publik dan draf yang ada masih berisi video v2; v3 harus diunggah ulang",
+    "upload YouTube privat v2 masih ada di channel"
    ],
-   "felix": "jadwal dibatalkan Felix 23 Des; minta musik dari awal, adegan lebih heboh, cerita lebih kuat",
-   "pertanyaan": null,
-   "unggah": {
-    "instagram": {
-     "penjadwal": "FavStash",
-     "postId": "c4d83e06-3355-45dc-9267-b82bc0672a18"
-    },
-    "youtube": {
-     "postId": "5a615103-9a62-46a2-8774-6e00f164daba",
-     "url": "https://www.youtube.com/watch?v=HYAT3Dy-cO4",
-     "ket": "privat sampai jam tayang"
-    },
-    "tiktok": {
-     "postId": "5a615103-9a62-46a2-8774-6e00f164daba"
-    }
-   }
+   "felix": null,
+   "pertanyaan": "Unggah Reels beo Kam 24 19.30?"
   }
  ],
  "catatan": [
@@ -4449,7 +4436,7 @@
   },
   {
    "agent": "A6",
-   "tugas": "Reels beo (siap-unggah, menunggu Felix)",
+   "tugas": "Reels beo v3 (menunggu persetujuan Felix)",
    "bukti": "video/2026-12-24-beo/final.mp4",
    "status": "selesai"
   }
