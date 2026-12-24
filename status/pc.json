@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-23T17:45:03+07:00",
+ "diperbarui": "2026-12-24T22:49:11+07:00",
  "jalan": "Reels buka pagi tayang 22 Des 12.00 di tiga platform",
  "item": [
   {
@@ -4333,6 +4333,64 @@
    "catatan_jujur": [
     "audio dinilai alat ukur, belum didengar Felix",
     "direkam di akun ElevenLabs gratis; paket gratis tidak memberi izin komersial"
+   ],
+   "felix": null,
+   "pertanyaan": null
+  },
+  {
+   "slug": "2026-12-26-bahan-sama",
+   "format": "reels",
+   "anak_tangga": "TERTARIK",
+   "status": "menunggu felix menonton",
+   "versi": 1,
+   "putaran_revisi": 0,
+   "dokumen": "claude/produksi-2026-12-24-bahan-sama-sab26-v2-teks-layar.md",
+   "log_a7": "agent7/2026-12-26-A6-bahan-sama.md",
+   "a7": "2 panggilan: slide terpotong dan urutan siang-malam diperbaiki; kartu bertumpuk sesaat ditolak",
+   "usul_tayang": "Sab 26 Des 19.30",
+   "diperbarui": "2026-12-24T22:49:11+07:00",
+   "selisih_pola": {
+    "suara": "dokumen: teks layar tanpa suara; hasil: suara, teks, musik, dan efek (pilihan Felix)",
+    "durasi": "dokumen 47 dtk; hasil 42,9 dtk, mengikuti rekaman",
+    "produk terlihat": "dokumen 10 dtk; hasil 7,7 dtk",
+    "slide sebelum dan sesudah": "slide lama tampil kecil berlabel SEBELUM di samping slide baru",
+    "teks layar": "judul kecil per adegan plus teks bawah per kata"
+   },
+   "qc": {
+    "durasi": 42.9,
+    "retensi": "6/6",
+    "g1": "1,35x",
+    "detik_mati_persen": 23,
+    "freezedetect": "0 rentang (-60 dB, 0,5 dtk)",
+    "lufs": -13.4,
+    "lra": 3.2,
+    "true_peak_db": -1.8,
+    "cek_format": "11/11",
+    "cek_tulisan": "naskah dan caption KRITIS 0",
+    "lembar": "video/2026-12-26-bahan-sama/lembar.jpg"
+   },
+   "final": {
+    "berkas": "video/2026-12-26-bahan-sama/final.mp4",
+    "md5": "80caa7155acf84620f7feaa4c4a82142",
+    "byte": 19467521,
+    "resolusi": "1080x1920"
+   },
+   "vo": {
+    "suara": "rancangan baru mirip SiYanto (SiYanto tidak ada di akun yang tersambung)",
+    "rekaman": 1,
+    "huruf": 691
+   },
+   "judul_layar": "BAHANNYA SAMA, KOK BEDA?",
+   "caption_isi": "Calon mitra nanya satu hal, jawabannya ketimbun di slide Pak Soni sendiri. Usahanya beres, yang ditunjukin bikin bingung.\n\nCara yang bisa dicoba malam ini, bahannya nggak usah diganti: judulnya langsung jawab, tulisan panjang pindah ke catatan, satu batang aja yang dikasih warna.\n\nKirim ke temenmu yang slidenya penuh tulisan, dan follow buat cerita Pak Soni berikutnya.\n\nTokoh dan usaha karangan, angka ilustratif.\n\n#presentasi #usahakecil #umkm #slidepresentasi",
+   "caption_tiktok_isi": "Ditanya satu, jawabannya ketimbun di slide sendiri. Kirim ke temenmu yang slidenya penuh tulisan. Tokoh karangan, angka ilustratif. #presentasi #umkm",
+   "youtube_judul": "Bahannya sama, kok beda? #Shorts",
+   "tahan_unggah": [
+    "Felix belum menonton dan belum menulis unggah"
+   ],
+   "tayang": null,
+   "catatan_jujur": [
+    "suara dinilai alat ukur, belum didengar Felix",
+    "dibuat di akun ElevenLabs gratis; paket gratis tidak memberi izin komersial"
    ],
    "felix": null,
    "pertanyaan": null
