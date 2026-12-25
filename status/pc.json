@@ -4403,14 +4403,14 @@
   {
    "slug": "2026-12-28-bedanya-apa",
    "format": "reels",
-   "status": "menunggu-felix",
+   "status": "terjadwal",
    "versi": 2,
    "putaran_revisi": 1,
    "dokumen": "claude/produksi-2026-12-25-bedanya-apa-sen28.md",
    "log_a7": "agent7/2026-12-28-A6-bedanya-apa.md",
    "a7": "2 panggilan",
-   "usul_tayang": "Sen 28 Des 19.30",
-   "diperbarui": "2026-12-25T15:54:17+07:00",
+   "usul_tayang": "Sab 26 Des 19.30",
+   "diperbarui": "2026-12-25T20:06:41+07:00",
    "selisih_pola": {
     "kalimat": "'Toko sering salah alamat' jadi 'Paket toko sering salah alamat', sebelum direkam",
     "durasi": "45,4 dtk, mengikuti rekaman",
@@ -4434,7 +4434,9 @@
    "caption_isi": "Mau slide penawaranmu dibikinin aja? Komen BIKININ, nanti aku chat.\n\nDitanya \"bedanya apa sama yang lain?\", Pak Soni jawabnya mulai dari tahun 2009. Bedanya ada, cuma nggak pernah kesebut.\n\nCara yang bisa dicoba malam ini, cukup selembar kertas: siapa yang kamu bantu, repotnya apa, kamu ngapain. Gabungin jadi satu kalimat, taruh di slide pertama.\n\nMau isi sendiri? Templatenya ada di link bio.\n\nTokoh dan usaha karangan, angka ilustratif.\n\n#presentasi #usahakecil #umkm #slidepresentasi",
    "caption_tiktok_isi": "Mau slide penawaranmu dibikinin aja? Komen BIKININ, nanti aku chat. Tokoh karangan, angka ilustratif. #presentasi #umkm",
    "youtube_judul": "Jawabnya lengkap, tamunya pulang #Shorts",
-   "felix": null,
+   "felix": "25 Des: disetujui tayang Sab 26 Des, maju dari Sen 28",
+   "draf_vidiq": "90be0acc-0ee4-4324-9f59-dc2fc16678db",
+   "catatan_slot": "Slot Sen 28 19.30 jadi kosong. Jangan jadwalkan bedanya-apa lagi.",
    "pertanyaan": null
   }
  ],
