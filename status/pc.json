@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-24T22:49:11+07:00",
+ "diperbarui": "2026-12-25T12:54:54+07:00",
  "jalan": "Reels buka pagi tayang 22 Des 12.00 di tiga platform",
  "item": [
   {
@@ -4347,7 +4347,7 @@
    "dokumen": "claude/produksi-2026-12-24-bahan-sama-sab26-v2-teks-layar.md",
    "log_a7": "agent7/2026-12-26-A6-bahan-sama.md",
    "a7": "2 panggilan: slide terpotong dan urutan siang-malam diperbaiki; kartu bertumpuk sesaat ditolak",
-   "usul_tayang": "Sab 26 Des 19.30",
+   "usul_tayang": "Jum 25 Des 19.30",
    "diperbarui": "2026-12-24T22:49:11+07:00",
    "selisih_pola": {
     "suara": "dokumen: teks layar tanpa suara; hasil: suara, teks, musik, dan efek (pilihan Felix)",
@@ -4394,7 +4394,9 @@
     "dibuat di akun ElevenLabs gratis; paket gratis tidak memberi izin komersial"
    ],
    "felix": null,
-   "pertanyaan": null
+   "pertanyaan": null,
+   "draf_vidiq": "1262527e-c62c-42a3-97b9-04cf1493a525",
+   "catatan_slot": "25 Des 13.00: tiga platform kosong hari ini. Menunggu Felix menyetujui jam 19.30."
   }
  ],
  "catatan": [
