@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-25T12:54:54+07:00",
+ "diperbarui": "2026-12-25T13:03:43+07:00",
  "jalan": "Reels buka pagi tayang 22 Des 12.00 di tiga platform",
  "item": [
   {
@@ -4341,13 +4341,13 @@
    "slug": "2026-12-26-bahan-sama",
    "format": "reels",
    "anak_tangga": "TERTARIK",
-   "status": "menunggu felix menonton",
+   "status": "tayang",
    "versi": 3,
    "putaran_revisi": 1,
    "dokumen": "claude/produksi-2026-12-24-bahan-sama-sab26-v2-teks-layar.md",
    "log_a7": "agent7/2026-12-26-A6-bahan-sama.md",
    "a7": "2 panggilan: slide terpotong dan urutan siang-malam diperbaiki; kartu bertumpuk sesaat ditolak",
-   "usul_tayang": "Jum 25 Des 19.30",
+   "usul_tayang": "sudah tayang Jum 25 Des 13.02",
    "diperbarui": "2026-12-24T22:49:11+07:00",
    "selisih_pola": {
     "suara": "dokumen: teks layar tanpa suara; hasil: suara, teks, musik, dan efek (pilihan Felix)",
@@ -4384,11 +4384,13 @@
    "caption_isi": "Mau slide Pak Soni yang udah dirapihin? Komen SLIDE, nanti aku kirim gratis.\n\nCalon mitra nanya satu hal, jawabannya ketimbun di slide Pak Soni sendiri. Usahanya beres, yang ditunjukin bikin bingung.\n\nCara yang bisa dicoba malam ini, bahannya nggak usah diganti: judulnya langsung jawab, tulisan panjang pindah ke catatan, satu batang aja yang dikasih warna.\n\nYang aku kirim satu slide PowerPoint. Judul dan angkanya tinggal kamu ganti.\n\nTokoh dan usaha karangan, angka ilustratif.\n\n#presentasi #usahakecil #umkm #slidepresentasi",
    "caption_tiktok_isi": "Mau slide Pak Soni yang udah dirapihin? Komen SLIDE, aku kirim gratis. Tokoh karangan, angka ilustratif. #presentasi #umkm",
    "youtube_judul": "Bahannya sama, kok beda? #Shorts",
-   "tahan_unggah": [
-    "Felix belum menonton dan belum menulis unggah",
-    "Ajakan Komen SLIDE (Felix 25 Des): tautan file gratis belum ada, Felix yang mengunggah ke Lynk"
-   ],
-   "tayang": null,
+   "tayang": {
+    "jam": "2026-12-25 13:02 WIB",
+    "instagram_media_id": "17949471318089744",
+    "instagram": "https://www.instagram.com/reel/DhXFi9cBMTO/",
+    "youtube": "https://www.youtube.com/watch?v=KIHvCxUWvY8",
+    "tiktok": "https://www.tiktok.com/@fast4project/video/7723118061242404097"
+   },
    "catatan_jujur": [
     "25 Des: Felix bilang suara mengecil; pelanan 3-5,5 dB dihapus, versi rata belum didengar Felix",
     "dibuat di akun ElevenLabs gratis; paket gratis tidak memberi izin komersial"
@@ -4396,7 +4398,7 @@
    "felix": null,
    "pertanyaan": null,
    "draf_vidiq": "1262527e-c62c-42a3-97b9-04cf1493a525",
-   "catatan_slot": "25 Des 13.00: tiga platform kosong hari ini. Menunggu Felix menyetujui jam 19.30."
+   "catatan_slot": "Slot Jum 25 19.30 tidak dipakai lagi. Slot Sab 26 kosong."
   }
  ],
  "catatan": [
