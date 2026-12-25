@@ -4342,7 +4342,7 @@
    "format": "reels",
    "anak_tangga": "TERTARIK",
    "status": "menunggu felix menonton",
-   "versi": 2,
+   "versi": 3,
    "putaran_revisi": 1,
    "dokumen": "claude/produksi-2026-12-24-bahan-sama-sab26-v2-teks-layar.md",
    "log_a7": "agent7/2026-12-26-A6-bahan-sama.md",
@@ -4371,8 +4371,8 @@
    },
    "final": {
     "berkas": "video/2026-12-26-bahan-sama/final.mp4",
-    "md5": "35e05ef9f41ccfa5c9aa3103fb145c58",
-    "byte": 19471680,
+    "md5": "2a61cdc0b0cd6abf2263a6e12a67ad6c",
+    "byte": 19460036,
     "resolusi": "1080x1920"
    },
    "vo": {
@@ -4381,11 +4381,12 @@
     "huruf": 691
    },
    "judul_layar": "BAHANNYA SAMA, KOK BEDA?",
-   "caption_isi": "Calon mitra nanya satu hal, jawabannya ketimbun di slide Pak Soni sendiri. Usahanya beres, yang ditunjukin bikin bingung.\n\nCara yang bisa dicoba malam ini, bahannya nggak usah diganti: judulnya langsung jawab, tulisan panjang pindah ke catatan, satu batang aja yang dikasih warna.\n\nKirim ke temenmu yang slidenya penuh tulisan, dan follow buat cerita Pak Soni berikutnya.\n\nTokoh dan usaha karangan, angka ilustratif.\n\n#presentasi #usahakecil #umkm #slidepresentasi",
-   "caption_tiktok_isi": "Ditanya satu, jawabannya ketimbun di slide sendiri. Kirim ke temenmu yang slidenya penuh tulisan. Tokoh karangan, angka ilustratif. #presentasi #umkm",
+   "caption_isi": "Mau slide Pak Soni yang udah dirapihin? Komen SLIDE, nanti aku kirim gratis.\n\nCalon mitra nanya satu hal, jawabannya ketimbun di slide Pak Soni sendiri. Usahanya beres, yang ditunjukin bikin bingung.\n\nCara yang bisa dicoba malam ini, bahannya nggak usah diganti: judulnya langsung jawab, tulisan panjang pindah ke catatan, satu batang aja yang dikasih warna.\n\nYang aku kirim satu slide PowerPoint. Judul dan angkanya tinggal kamu ganti.\n\nTokoh dan usaha karangan, angka ilustratif.\n\n#presentasi #usahakecil #umkm #slidepresentasi",
+   "caption_tiktok_isi": "Mau slide Pak Soni yang udah dirapihin? Komen SLIDE, aku kirim gratis. Tokoh karangan, angka ilustratif. #presentasi #umkm",
    "youtube_judul": "Bahannya sama, kok beda? #Shorts",
    "tahan_unggah": [
-    "Felix belum menonton dan belum menulis unggah"
+    "Felix belum menonton dan belum menulis unggah",
+    "Ajakan Komen SLIDE (Felix 25 Des): tautan file gratis belum ada, Felix yang mengunggah ke Lynk"
    ],
    "tayang": null,
    "catatan_jujur": [
