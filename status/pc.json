@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-25T13:03:43+07:00",
+ "diperbarui": "2026-12-25T15:34:15+07:00",
  "jalan": "Reels buka pagi tayang 22 Des 12.00 di tiga platform",
  "item": [
   {
@@ -4399,6 +4399,42 @@
    "pertanyaan": null,
    "draf_vidiq": "1262527e-c62c-42a3-97b9-04cf1493a525",
    "catatan_slot": "Slot Jum 25 19.30 tidak dipakai lagi. Slot Sab 26 kosong."
+  },
+  {
+   "slug": "2026-12-28-bedanya-apa",
+   "format": "reels",
+   "status": "menunggu-felix",
+   "versi": 1,
+   "putaran_revisi": 0,
+   "dokumen": "claude/produksi-2026-12-25-bedanya-apa-sen28.md",
+   "log_a7": "agent7/2026-12-28-A6-bedanya-apa.md",
+   "a7": "2 panggilan",
+   "usul_tayang": "Sen 28 Des 19.30",
+   "diperbarui": "2026-12-25T15:34:15+07:00",
+   "selisih_pola": {
+    "kalimat": "'Toko sering salah alamat' jadi 'Paket toko sering salah alamat', sebelum direkam",
+    "durasi": "47,2 dtk, mengikuti rekaman"
+   },
+   "qc": {
+    "durasi": 47.2,
+    "retensi": "6/6",
+    "freezedetect": "0 rentang",
+    "cek_format": "10/11 (V4: narator sengaja rata)",
+    "cek_tulisan": "KRITIS 0",
+    "lembar": "video/2026-12-28-bedanya-apa/lembar.jpg"
+   },
+   "final": {
+    "berkas": "video/2026-12-28-bedanya-apa/final.mp4",
+    "md5": "94ad3a13213e5125dc9eb26ecffa3ba4",
+    "byte": 18730745,
+    "resolusi": "1080x1920"
+   },
+   "judul_layar": "JAWABNYA LENGKAP, TAMUNYA PULANG",
+   "caption_isi": "Ditanya \"bedanya apa sama yang lain?\", Pak Soni jawabnya mulai dari tahun 2009. Bedanya ada, cuma nggak pernah kesebut.\n\nCara yang bisa dicoba malam ini, cukup selembar kertas: siapa yang kamu bantu, repotnya apa, kamu ngapain. Gabungin jadi satu kalimat, taruh di slide pertama.\n\nKirim ke temenmu yang kalau ditanya usahanya, jawabnya panjang banget. Follow buat cerita Pak Soni berikutnya.\n\nTokoh dan usaha karangan, angka ilustratif.\n\n#presentasi #usahakecil #umkm #slidepresentasi",
+   "caption_tiktok_isi": "Ditanya bedanya apa, jawabnya mulai dari tahun 2009. Kirim ke temenmu yang jawabnya panjang banget. Tokoh karangan, angka ilustratif. #presentasi #umkm",
+   "youtube_judul": "Jawabnya lengkap, tamunya pulang #Shorts",
+   "felix": null,
+   "pertanyaan": null
   }
  ],
  "catatan": [
