@@ -4342,8 +4342,8 @@
    "format": "reels",
    "anak_tangga": "TERTARIK",
    "status": "menunggu felix menonton",
-   "versi": 1,
-   "putaran_revisi": 0,
+   "versi": 2,
+   "putaran_revisi": 1,
    "dokumen": "claude/produksi-2026-12-24-bahan-sama-sab26-v2-teks-layar.md",
    "log_a7": "agent7/2026-12-26-A6-bahan-sama.md",
    "a7": "2 panggilan: slide terpotong dan urutan siang-malam diperbaiki; kartu bertumpuk sesaat ditolak",
@@ -4362,8 +4362,8 @@
     "g1": "1,35x",
     "detik_mati_persen": 23,
     "freezedetect": "0 rentang (-60 dB, 0,5 dtk)",
-    "lufs": -13.4,
-    "lra": 3.2,
+    "lufs": -13.3,
+    "lra": 1.0,
     "true_peak_db": -1.8,
     "cek_format": "10/11 (V4 LRA 1,0: narator rata, aturan-permanen 11 Des; revisi 25 Des, Felix: suara mengecil)",
     "cek_tulisan": "naskah dan caption KRITIS 0",
@@ -4371,8 +4371,8 @@
    },
    "final": {
     "berkas": "video/2026-12-26-bahan-sama/final.mp4",
-    "md5": "80caa7155acf84620f7feaa4c4a82142",
-    "byte": 19467521,
+    "md5": "35e05ef9f41ccfa5c9aa3103fb145c58",
+    "byte": 19471680,
     "resolusi": "1080x1920"
    },
    "vo": {
@@ -4389,7 +4389,7 @@
    ],
    "tayang": null,
    "catatan_jujur": [
-    "suara dinilai alat ukur, belum didengar Felix",
+    "25 Des: Felix bilang suara mengecil; pelanan 3-5,5 dB dihapus, versi rata belum didengar Felix",
     "dibuat di akun ElevenLabs gratis; paket gratis tidak memberi izin komersial"
    ],
    "felix": null,
