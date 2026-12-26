@@ -4410,7 +4410,7 @@
    "log_a7": "agent7/2026-12-28-A6-bedanya-apa.md",
    "a7": "2 panggilan",
    "usul_tayang": "Sab 26 Des 19.30",
-   "diperbarui": "2026-12-25T20:06:41+07:00",
+   "diperbarui": "2026-12-26T19:33:00+07:00",
    "selisih_pola": {
     "kalimat": "'Toko sering salah alamat' jadi 'Paket toko sering salah alamat', sebelum direkam",
     "durasi": "45,4 dtk, mengikuti rekaman",
@@ -4436,8 +4436,15 @@
    "youtube_judul": "Jawabnya lengkap, tamunya pulang #Shorts",
    "felix": "25 Des: disetujui tayang Sab 26 Des, maju dari Sen 28",
    "draf_vidiq": "90be0acc-0ee4-4324-9f59-dc2fc16678db",
-   "catatan_slot": "Slot Sen 28 19.30 jadi kosong. Jangan jadwalkan bedanya-apa lagi.",
-   "pertanyaan": null
+   "catatan_slot": "Slot Sen 28 19.30 jadi kosong. YouTube dan TikTok sudah tayang, jangan diterbitkan ulang. Instagram BELUM tayang.",
+   "tayang": {
+    "jam": "2026-12-26 19:30 WIB (YouTube dan TikTok)",
+    "instagram": null,
+    "youtube": "https://www.youtube.com/watch?v=ny4gITBoKsc",
+    "tiktok": "https://www.tiktok.com/@fast4project/video/7723589292798250246"
+   },
+   "galat_instagram": "26 Des 19.31, Windsor create_video_post, satu kali: butuh izin orang dan tidak ada yang membuka sesi terjadwal. Tidak diulang.",
+   "pertanyaan": "Instagram bedanya-apa belum tayang. Unggah sekarang?"
   }
  ],
  "catatan": [
