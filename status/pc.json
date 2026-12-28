@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-25T15:54:17+07:00",
+ "diperbarui": "2026-12-28T19:34:50+07:00",
  "jalan": "Reels buka pagi tayang 22 Des 12.00 di tiga platform",
  "item": [
   {
@@ -4446,6 +4446,47 @@
    "galat_instagram": "26 Des 19.31, Windsor create_video_post, satu kali: butuh izin orang dan tidak ada yang membuka sesi terjadwal. Tidak diulang.",
    "instagram_jadwal": "Selesai 27 Des 09.23 WIB, media id 17975073518965353.",
    "pertanyaan": null
+  },
+  {
+   "slug": "2026-12-29-tempelan-harga",
+   "format": "reels",
+   "status": "siap-unggah",
+   "versi": 1,
+   "putaran_revisi": 0,
+   "dokumen": "claude/produksi-2026-12-26-tempelan-harga.md",
+   "log_a7": "agent7/2026-12-29-A6-tempelan-harga.md",
+   "a7": "3 panggilan: label lapisan dan ukuran contoh Launch diperbaiki",
+   "usul_tayang": "Sel 29 Des 19.30",
+   "diperbarui": "2026-12-28T19:34:50+07:00",
+   "selisih_pola": {
+    "benda": "menu di dinding, bukan slide",
+    "durasi": "48,9 dtk, pembanding 45,4 dtk",
+    "ajakan": "link bio, bukan komen BIKININ",
+    "label": "Usaha karangan, angka ilustratif (tanpa kata tokoh)"
+   },
+   "qc": {
+    "durasi": 48.9,
+    "retensi": "6/6",
+    "g1": "1,19x",
+    "freezedetect": "0 rentang",
+    "cek_format": "10/11 (V4: narator sengaja rata)",
+    "cek_tulisan": "KRITIS 0",
+    "lembar": "video/2026-12-29-tempelan-harga/lembar.jpg"
+   },
+   "final": {
+    "berkas": "video/2026-12-29-tempelan-harga/final.mp4",
+    "md5": "c0fef74de0836f5f86e187aef7f3624d",
+    "byte": 18843735,
+    "resolusi": "1080x1920"
+   },
+   "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/10866e9eeb770ed4a7f971c50dc9df054c67bf3c/reels-29-des-tempelan-harga/final.mp4",
+   "judul_layar": "RAJIN GANTI HARGA, PEMBELINYA PERGI",
+   "caption_isi": "Pak Soni rajin ganti harga. Selotipnya sampai tujuh lapis, rombongannya keburu pindah.\n\nCara yang bisa dicoba: harga berubah, ganti di filenya, cetak lagi. Satu menu, satu harga, satu lembar.\n\nKirim ke temenmu yang menunya tempelan semua, dan follow buat cerita Pak Soni berikutnya.\n\nUsaha karangan, angka ilustratif.\n\n#menuusaha #usahakecil #umkm #jualanmakanan",
+   "caption_tiktok_isi": "Rajin ganti harga, selotipnya tujuh lapis. Kirim ke temenmu yang menunya tempelan semua. Usaha karangan, angka ilustratif. #umkm #menuusaha",
+   "youtube_judul": "Rajin ganti harga, pembelinya pergi #Shorts",
+   "catatan_slot": "Slot Sel 29 Des 19.30 kosong, dicek 28 Des malam",
+   "felix": "28 Des: memilih judul 1; belum menonton",
+   "pertanyaan": "Unggah Sel 29 Des 19.30?"
   }
  ],
  "catatan": [
