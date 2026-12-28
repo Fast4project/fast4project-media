@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-28T20:30:12+07:00",
+ "diperbarui": "2026-12-28T20:43:14+07:00",
  "jalan": "Reels buka pagi tayang 22 Des 12.00 di tiga platform",
  "item": [
   {
@@ -4450,14 +4450,14 @@
   {
    "slug": "2026-12-29-tempelan-harga",
    "format": "reels",
-   "status": "siap-unggah",
+   "status": "terjadwal",
    "versi": 2,
    "putaran_revisi": 1,
    "dokumen": "claude/produksi-2026-12-26-tempelan-harga.md",
    "log_a7": "agent7/2026-12-29-A6-tempelan-harga.md",
    "a7": "3 panggilan: label lapisan dan ukuran contoh Launch diperbaiki",
    "usul_tayang": "Sel 29 Des 19.30",
-   "diperbarui": "2026-12-28T20:30:12+07:00",
+   "diperbarui": "2026-12-28T20:43:14+07:00",
    "selisih_pola": {
     "benda": "menu di dinding, bukan slide",
     "durasi": "46,6 dtk, pembanding 45,4 dtk",
@@ -4484,9 +4484,10 @@
    "caption_isi": "Pak Soni rajin ganti harga. Selotipnya sampai tujuh lapis, rombongannya keburu pindah.\n\nCara yang bisa dicoba: harga berubah, ganti di filenya, cetak lagi. Satu menu, satu harga, satu lembar.\n\nPaket Launch buat yang menunya udah ada dan tinggal dirapikan, rinciannya di link bio. Masih bingung mau jual apa? Tentuin itu dulu ya.\n\nKirim ke temenmu yang menunya tempelan semua, dan follow buat cerita Pak Soni berikutnya.\n\nUsaha karangan, angka ilustratif.\n\n#menuusaha #usahakecil #umkm #jualanmakanan",
    "caption_tiktok_isi": "Rajin ganti harga, selotipnya tujuh lapis. Kirim ke temenmu yang menunya tempelan semua. Usaha karangan, angka ilustratif. #umkm #menuusaha",
    "youtube_judul": "Rajin ganti harga, pembelinya pergi #Shorts",
-   "catatan_slot": "Slot Sel 29 Des 19.30 kosong, dicek 28 Des malam",
-   "felix": "28 Des malam: minta musik tenang yang terdengar; bagian nggak cocok dipindah ke caption. Belum menonton versi 2",
-   "pertanyaan": "Unggah Sel 29 Des 19.30?"
+   "catatan_slot": "Sel 29 Des 19.30: YouTube dan TikTok terjadwal; Instagram lewat tugas PC, butuh Felix menekan izin. Jangan diterbitkan ulang.",
+   "felix": "28 Des: \"Unggah versi 2\"",
+   "pertanyaan": null,
+   "draf_vidiq": "4d26e2b5-e2d4-4e55-bb6b-5f14d4545419"
   }
  ],
  "catatan": [
