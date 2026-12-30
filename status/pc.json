@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-28T21:14:27+07:00",
+ "diperbarui": "2026-12-30T13:36:20+07:00",
  "jalan": "Reels buka pagi tayang 22 Des 12.00 di tiga platform",
  "item": [
   {
@@ -4450,14 +4450,14 @@
   {
    "slug": "2026-12-29-tempelan-harga",
    "format": "reels",
-   "status": "terjadwal",
+   "status": "tayang",
    "versi": 2,
    "putaran_revisi": 1,
    "dokumen": "claude/produksi-2026-12-26-tempelan-harga.md",
    "log_a7": "agent7/2026-12-29-A6-tempelan-harga.md",
    "a7": "3 panggilan: label lapisan dan ukuran contoh Launch diperbaiki",
    "usul_tayang": "Sel 29 Des 19.30",
-   "diperbarui": "2026-12-28T21:14:27+07:00",
+   "diperbarui": "2026-12-30T13:36:20+07:00",
    "selisih_pola": {
     "benda": "menu di dinding, bukan slide",
     "durasi": "46,6 dtk, pembanding 45,4 dtk",
@@ -4484,10 +4484,53 @@
    "caption_isi": "Pak Soni rajin ganti harga. Selotipnya sampai tujuh lapis, rombongannya keburu pindah.\n\nCara yang bisa dicoba: harga berubah, ganti di filenya, cetak lagi. Satu menu, satu harga, satu lembar.\n\nPaket Launch buat yang menunya udah ada dan tinggal dirapikan, rinciannya di link bio. Masih bingung mau jual apa? Tentuin itu dulu ya.\n\nKirim ke temenmu yang menunya tempelan semua, dan follow buat cerita Pak Soni berikutnya.\n\nUsaha karangan, angka ilustratif.\n\n#menuusaha #usahakecil #umkm #jualanmakanan",
    "caption_tiktok_isi": "Rajin ganti harga, selotipnya tujuh lapis. Kirim ke temenmu yang menunya tempelan semua. Usaha karangan, angka ilustratif. #umkm #menuusaha",
    "youtube_judul": "Rajin ganti harga, pembelinya pergi #Shorts",
-   "catatan_slot": "Sel 29 Des 19.30: Instagram, YouTube, TikTok terjadwal di vidIQ (postId 4d26e2b5-e2d4-4e55-bb6b-5f14d4545419). Jangan diterbitkan ulang.",
+   "catatan_slot": "Instagram dan YouTube tayang 29 Des. TikTok diunggah lewat TikTok Studio, terakhir dilihat masih ditinjau. Jangan diterbitkan ulang.",
    "felix": "28 Des: \"Unggah versi 2\"",
    "pertanyaan": null,
-   "draf_vidiq": "4d26e2b5-e2d4-4e55-bb6b-5f14d4545419"
+   "draf_vidiq": "4d26e2b5-e2d4-4e55-bb6b-5f14d4545419",
+   "permalink": "https://www.instagram.com/reel/DhhQn2jMLAe/",
+   "youtube": "https://www.youtube.com/shorts/ffUvaAjPYOA"
+  },
+  {
+   "slug": "2026-12-31-besok-buka",
+   "format": "reels",
+   "status": "siap-unggah",
+   "versi": 1,
+   "putaran_revisi": 1,
+   "dokumen": "claude/produksi-2026-12-30-besok-buka-kam31.md",
+   "log_a7": "agent7/2026-12-31-A6-besok-buka.md",
+   "a7": "3 panggilan: jam di chat diperbesar, jam buka ditulis besar di atas HP",
+   "usul_tayang": "Kam 31 Des 19.30",
+   "diperbarui": "2026-12-30T13:36:20+07:00",
+   "selisih_pola": {
+    "benda": "jam buka di bio, bukan menu di dinding",
+    "durasi": "46,1 dtk, pembanding 46,6 dtk",
+    "jawaban": "detik 26,7, pembanding 25,1",
+    "ajakan": "link bio, sama"
+   },
+   "qc": {
+    "durasi": 46.1,
+    "retensi": "6/6",
+    "g1": "1,57x",
+    "freezedetect": "0 rentang",
+    "cek_format": "10/11 (V4: narator sengaja rata)",
+    "cek_tulisan": "KRITIS 0",
+    "lembar": "video/2026-12-31-besok-buka/lembar.jpg"
+   },
+   "final": {
+    "berkas": "video/2026-12-31-besok-buka/final.mp4",
+    "md5": "5142f3c6c277a36afe245246fda3c77d",
+    "byte": 23981959,
+    "resolusi": "1080x1920"
+   },
+   "url": "https://raw.githubusercontent.com/Fast4project/fast4project-media/a305ced95376e0902b5f76a4edb14c4fbaef52ae/reels-31-des-besok-buka/final.mp4",
+   "judul_layar": "WARUNGNYA BUKA, KOK SEPI?",
+   "caption_isi": "Tahun baru, Pak Soni buka dari pagi. Yang nyari ada, cuma infonya nggak ketemu.\n\nCara yang bisa dicoba malam ini: tulis satu baris di bio. Besok buka atau libur, dari jam berapa sampai jam berapa.\n\nPaket Showcase buat yang mau website lengkap: beranda, menu, profil, sama kontak. Cuma butuh menu sama jam buka? Paket Launch udah cukup. Rinciannya di link bio.\n\nKirim ke temenmu yang besok tetap buka, dan follow buat cerita Pak Soni berikutnya.\n\nUsaha karangan, angka ilustratif.\n\n#umkm #usahakecil #jambuka #jualanmakanan",
+   "caption_tiktok_isi": "Warungnya buka, yang nyari nggak nemu infonya. Kirim ke temenmu yang besok tetap buka. Usaha karangan, angka ilustratif. #umkm #usahakecil",
+   "youtube_judul": "Warungnya buka, kok sepi? #Shorts",
+   "catatan_slot": "Dicek 30 Des siang: vidIQ 0 terjadwal, Instagram terakhir tayang 29 Des 11.51. Belum diunggah. TikTok lewat TikTok Studio, bukan vidIQ.",
+   "felix": "30 Des: Judul 1. Menunggu kata 'unggah'",
+   "pertanyaan": null
   }
  ],
  "catatan": [
