@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-30T13:47:31+07:00",
+ "diperbarui": "2026-12-31T20:03:24+07:00",
  "jalan": "Reels buka pagi tayang 22 Des 12.00 di tiga platform",
  "item": [
   {
@@ -73,6 +73,17 @@
      "url": "https://www.tiktok.com/@fast4project/video/7722766049522879765"
     }
    }
+  },
+  {
+   "antrian_id": "reels-2027-01-01-makin-laku",
+   "format": "reels",
+   "jadwal": "2026-12-31T19:58+07:00",
+   "status": "tayang",
+   "versi": "v2",
+   "instagram": "https://www.instagram.com/reel/DhnR1THi5lh/",
+   "youtube": "https://www.youtube.com/watch?v=soEagbIAvNk",
+   "tiktok": "tayang 31 Des 19.58",
+   "catatan": "dimajukan dari 1 Jan 19.30, slot itu kosong"
   }
  ],
  "rombak": [
